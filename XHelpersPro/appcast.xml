@@ -3,20 +3,22 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.39</title>
-            <pubDate>Wed, 25 Nov 2026 02:55:54 -0800</pubDate>
+            <title>1.0.40</title>
+            <pubDate>Tue, 01 Dec 2026 07:44:53 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>57</sparkle:version>
-            <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
+            <sparkle:version>58</sparkle:version>
+            <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.39 (57)
+XHelpers Pro 1.0.40 (58)
 
-- Look Up: clicking the question field or Approve, or scrolling GPT-6 Luna's card, no longer closes the definition. Clicking or scrolling anywhere else still closes Look Up, as do Esc and ⌃⌘D.
-- Quick Audio: the file chooser for Play Audio and Add to Queue comes forward on its own when no player window is open.
+- AI Usage: Google's Antigravity joins Codex and Claude Code. Its usage is read through the official Antigravity CLI (agy), whose readings follow you to your other Macs, or from a statusLine export you choose, which stays on this Mac. The menu bar shows up to three meters.
+- AI Usage: a Claude card names the plan from the account's profile, so an upgraded plan shows at once.
+- Look Up: settings for GPT-6 Luna's effort (Medium by default) and OpenAI's Fast mode (on by default). Every answer of Luna's is shown, under the words she explained.
+- Dictation: "C++", "C#" and similar terms keep their symbols when GPT-6 Luna corrects the text.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.39/XHelpersPro-1.0.39-57-macOS.dmg" length="197863176" type="application/octet-stream" sparkle:edSignature="CWYqFp+Sm6ZGhI0aQYPNltQwJoRyPToZU5f5pJKofcIBNW9ZAJakKsTiM3MLY81FRsyzyyaoCI8FFNfrixnrCA=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.40/XHelpersPro-1.0.40-58-macOS.dmg" length="199172054" type="application/octet-stream" sparkle:edSignature="1aO7B30pkr44JhKT3IgE7bJo1TBpOPnSTZPnB7nANdoo+ZjTYI+q04I2/pcKauR7lgnUGlDKtEbZ7ZPu+C5RBA=="/>
         </item>
     </channel>
 </rss>
