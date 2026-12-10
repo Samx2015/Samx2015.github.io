@@ -3,21 +3,20 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.42</title>
-            <pubDate>Thu, 10 Dec 2026 08:22:07 -0800</pubDate>
+            <title>1.0.43</title>
+            <pubDate>Thu, 10 Dec 2026 15:31:19 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>60</sparkle:version>
-            <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>1.0.43</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.42 (60)
+XHelpers Pro 1.0.43 (61)
 
-- AI Usage: maps OpenAI Codex `promax` plans to `Pro 50x` (including cached and synced snapshots) and adds the `50x` top-tier badge styling.
-- Xin Atlas: hosts FSEvents in XHelpers Pro to prevent background queue throttling, coalesces burst drops before rescanning, and eliminates duplicate drop walk work.
-- Speaking Coach: fixes text zoom (`⌘+`, `⌘−`, `⌘0`) across inherited labels, bordered buttons, pickers, Feedback Preview tabs, and popovers.
+- AI Usage & Account Menu: shows an orange sync-warning banner with inline recovery actions (`Account…`, `Check for Updates…`, or `Retry`) in the AI Usage window, menu-bar hover card/tooltips, and the main menu Account row when cross-Mac Xin sync fails or requires sign-in, and triggers an immediate sync after re-signing in.
+- Software Updates: keeps Sparkle's in-progress update windows (downloading, extracting, installing, and ready to install) above normal windows without stealing keyboard focus, so updates do not disappear behind other apps.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.42/XHelpersPro-1.0.42-60-macOS.dmg" length="217279733" type="application/octet-stream" sparkle:edSignature="yxKUy1g3MRhBRu8ZNhsEMVACDg2HHHcfnr6zmUebjANUP5h1K1FipqHCPqPK1AcS+9+ZASAQ9hhg0KwBuFNZDw=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.43/XHelpersPro-1.0.43-61-macOS.dmg" length="217340228" type="application/octet-stream" sparkle:edSignature="EfLDrC/mNEc3MIaLqxMb0SsrwbZqm1i1H2FGV4fWezAv0KPZ8FWIfQtzH+REyNY8o7sls5gpXazwB6UU0igXDw=="/>
         </item>
     </channel>
 </rss>
