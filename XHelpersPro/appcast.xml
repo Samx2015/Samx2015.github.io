@@ -3,24 +3,21 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.41</title>
-            <pubDate>Wed, 09 Dec 2026 23:26:45 -0800</pubDate>
+            <title>1.0.42</title>
+            <pubDate>Thu, 10 Dec 2026 08:22:07 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>59</sparkle:version>
-            <sparkle:shortVersionString>1.0.41</sparkle:shortVersionString>
+            <sparkle:version>60</sparkle:version>
+            <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.41 (59)
+XHelpers Pro 1.0.42 (60)
 
-- Xin Atlas: fast, encrypted local search for files, folders, and apps on your startup disk (⌥Space), with wildcards (`*`, `?`), quoted phrases, `-word` exclusions, Finder-like sortable columns, and a two-step Return flow.
-- Accidental Double Clicks: filters unintended extra clicks from worn mouse buttons per device, with a Mouse Click Test pad to inspect clicks and pick a time window.
-- AI Usage: supports multiple Antigravity CLI accounts, hides Antigravity Claude/GPT quotas by default with a Quotas menu toggle, lets parked Claude accounts sign in again, and opens status menus faster.
-- Dictation: adds a live microphone switcher on the floating recording panel, handles microphones whose sample rate differs from the output, keeps formatted text in the Enter preview, and holds unposted text in the Review panel.
-- Speaking Coach: adds zoom-in (`⌘+`), zoom-out (`⌘−`), and actual-size (`⌘0`) text scale controls across the window and popovers.
-- Displays: persists Blackout Built-in Display across disconnecting and reconnecting or unplugging external displays, adds "Don't show this again" to the disconnect confirmation, and fixes the contrast slider on monitors with hardware contrast.
+- AI Usage: maps OpenAI Codex `promax` plans to `Pro 50x` (including cached and synced snapshots) and adds the `50x` top-tier badge styling.
+- Xin Atlas: hosts FSEvents in XHelpers Pro to prevent background queue throttling, coalesces burst drops before rescanning, and eliminates duplicate drop walk work.
+- Speaking Coach: fixes text zoom (`⌘+`, `⌘−`, `⌘0`) across inherited labels, bordered buttons, pickers, Feedback Preview tabs, and popovers.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.41/XHelpersPro-1.0.41-59-macOS.dmg" length="217148841" type="application/octet-stream" sparkle:edSignature="mGMzO9Q8M8qopfkSqZJscIbU7cJ1l1rgovJyhksQJH2QU5keYPzvETOHG7SmuLrLiSXrwR/+7IkP65DJk/TVBA=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.42/XHelpersPro-1.0.42-60-macOS.dmg" length="217279733" type="application/octet-stream" sparkle:edSignature="yxKUy1g3MRhBRu8ZNhsEMVACDg2HHHcfnr6zmUebjANUP5h1K1FipqHCPqPK1AcS+9+ZASAQ9hhg0KwBuFNZDw=="/>
         </item>
     </channel>
 </rss>
