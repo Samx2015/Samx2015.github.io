@@ -3,20 +3,23 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.43</title>
-            <pubDate>Thu, 10 Dec 2026 15:31:19 -0800</pubDate>
+            <title>1.0.44</title>
+            <pubDate>Fri, 11 Dec 2026 16:47:57 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>61</sparkle:version>
-            <sparkle:shortVersionString>1.0.43</sparkle:shortVersionString>
+            <sparkle:version>62</sparkle:version>
+            <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.43 (61)
+XHelpers Pro 1.0.44 (62)
 
-- AI Usage & Account Menu: shows an orange sync-warning banner with inline recovery actions (`Account…`, `Check for Updates…`, or `Retry`) in the AI Usage window, menu-bar hover card/tooltips, and the main menu Account row when cross-Mac Xin sync fails or requires sign-in, and triggers an immediate sync after re-signing in.
-- Software Updates: keeps Sparkle's in-progress update windows (downloading, extracting, installing, and ready to install) above normal windows without stealing keyboard focus, so updates do not disappear behind other apps.
+- Audio Recorder: adds a strictly local multi-hour microphone recorder and inline replayer (fragmented `.m4a` voice/standard/lossless presets, waveform scrubber, crash-safe active/unsaved recovery, configurable save folder defaulting to `~/Documents/XHelpers`, opt-in floating pill, and clean microphone handoff with Dictation and Speaking Coach).
+- Speaking Coach: adds instant on-device "How to improve" coaching tips per sentence and round plus an optional on-demand AI Coach (On this Mac with Apple Intelligence, or opt-in OpenAI API sending text and numeric measurements only—never audio) with one-click Practice These drills; relaxes live completion and adapts speech thresholds to room noise; lifts unnecessary hardware-matrix lockouts; fixes sample-rate mismatch hangs/deadlocks; and improves sentence-break editing, pitch-graph legibility, large-text layout, keyboard focus, and VoiceOver reading marks.
+- World Calendar: adds read-only Scheduled Reminders alongside My Calendars, and refines month rows, outside-month shading, and Chinese lunar dates.
+- Look Up: increases the companion pop-up default font size by 50% and adds persisted title-bar zoom controls.
+- AI Usage: surfaces refused local CLI sign-ins on usage cards and in Setup.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.43/XHelpersPro-1.0.43-61-macOS.dmg" length="217340228" type="application/octet-stream" sparkle:edSignature="EfLDrC/mNEc3MIaLqxMb0SsrwbZqm1i1H2FGV4fWezAv0KPZ8FWIfQtzH+REyNY8o7sls5gpXazwB6UU0igXDw=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.44/XHelpersPro-1.0.44-62-macOS.dmg" length="218848421" type="application/octet-stream" sparkle:edSignature="KGA9QZzJcVU3UznBVxLjibxfpPOMdi60mipl0Gj9PQwIyv/+hviEq+EuJm7XKRuS9lIKxF2dkk0IiI4CNA6/CA=="/>
         </item>
     </channel>
 </rss>
