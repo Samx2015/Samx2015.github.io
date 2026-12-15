@@ -3,23 +3,21 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.44</title>
-            <pubDate>Fri, 11 Dec 2026 16:47:57 -0800</pubDate>
+            <title>1.0.45</title>
+            <pubDate>Tue, 15 Dec 2026 08:25:10 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>62</sparkle:version>
-            <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
+            <sparkle:version>63</sparkle:version>
+            <sparkle:shortVersionString>1.0.45</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.44 (62)
+XHelpers Pro 1.0.45 (63)
 
-- Audio Recorder: adds a strictly local multi-hour microphone recorder and inline replayer (fragmented `.m4a` voice/standard/lossless presets, waveform scrubber, crash-safe active/unsaved recovery, configurable save folder defaulting to `~/Documents/XHelpers`, opt-in floating pill, and clean microphone handoff with Dictation and Speaking Coach).
-- Speaking Coach: adds instant on-device "How to improve" coaching tips per sentence and round plus an optional on-demand AI Coach (On this Mac with Apple Intelligence, or opt-in OpenAI API sending text and numeric measurements only—never audio) with one-click Practice These drills; relaxes live completion and adapts speech thresholds to room noise; lifts unnecessary hardware-matrix lockouts; fixes sample-rate mismatch hangs/deadlocks; and improves sentence-break editing, pitch-graph legibility, large-text layout, keyboard focus, and VoiceOver reading marks.
-- World Calendar: adds read-only Scheduled Reminders alongside My Calendars, and refines month rows, outside-month shading, and Chinese lunar dates.
-- Look Up: increases the companion pop-up default font size by 50% and adds persisted title-bar zoom controls.
-- AI Usage: surfaces refused local CLI sign-ins on usage cards and in Setup.
+- Dictation: adds optional on-device OpenAI Whisper large-v3-turbo support on Apple silicon Macs with 8 GB or more of memory (user-initiated pinned download from Hugging Face, Dictionary hints, and ~100 languages; never the default).
+- Speaking Coach: adds Review Recording to analyze a chosen local audio file—from a file chooser, Finder drop, or Audio Recorder's "Review in Speaking Coach" menu—for recurring English pronunciation sounds using Parakeet and the optional local sound model, with timestamped Original/Slower/Model comparisons and one-click curated sound drills (strictly local and transient in memory, without modifying the recording or adding to History or AI Coach).
+- Shelf & Shelf Sync: adds "Sync All Local Items…" (in Screen Tools Settings and the Shelf `•••` menu) and an opt-in checkbox to include existing automatic screenshots when enabling automatic-screenshot sync; matches default local Shelf limits to cloud caps (2,000 items and 1 GiB) with oldest-first eviction; and keeps overlay scrollers so Fit Window shows all requested columns.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.44/XHelpersPro-1.0.44-62-macOS.dmg" length="218848421" type="application/octet-stream" sparkle:edSignature="KGA9QZzJcVU3UznBVxLjibxfpPOMdi60mipl0Gj9PQwIyv/+hviEq+EuJm7XKRuS9lIKxF2dkk0IiI4CNA6/CA=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.45/XHelpersPro-1.0.45-63-macOS.dmg" length="219554754" type="application/octet-stream" sparkle:edSignature="3DACP3ZyVl9u72V8dJu/9aUoSy9eqZwmY+oVJYfdn3cU9jn0COxdiEPoQj+EYKxnRDBPNl4MHJhAZr4zkB7OBQ=="/>
         </item>
     </channel>
 </rss>
