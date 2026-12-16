@@ -3,21 +3,22 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.45</title>
-            <pubDate>Tue, 15 Dec 2026 08:25:10 -0800</pubDate>
+            <title>1.0.46</title>
+            <pubDate>Wed, 16 Dec 2026 02:37:39 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>63</sparkle:version>
-            <sparkle:shortVersionString>1.0.45</sparkle:shortVersionString>
+            <sparkle:version>64</sparkle:version>
+            <sparkle:shortVersionString>1.0.46</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:criticalUpdate sparkle:version="64"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.45 (63)
+XHelpers Pro 1.0.46 (64)
 
-- Dictation: adds optional on-device OpenAI Whisper large-v3-turbo support on Apple silicon Macs with 8 GB or more of memory (user-initiated pinned download from Hugging Face, Dictionary hints, and ~100 languages; never the default).
-- Speaking Coach: adds Review Recording to analyze a chosen local audio file—from a file chooser, Finder drop, or Audio Recorder's "Review in Speaking Coach" menu—for recurring English pronunciation sounds using Parakeet and the optional local sound model, with timestamped Original/Slower/Model comparisons and one-click curated sound drills (strictly local and transient in memory, without modifying the recording or adding to History or AI Coach).
-- Shelf & Shelf Sync: adds "Sync All Local Items…" (in Screen Tools Settings and the Shelf `•••` menu) and an opt-in checkbox to include existing automatic screenshots when enabling automatic-screenshot sync; matches default local Shelf limits to cloud caps (2,000 items and 1 GiB) with oldest-first eviction; and keeps overlay scrollers so Fit Window shows all requested columns.
+- License: XHelpers Pro now checks your license with Xintech LLC's license server instead of Lemon Squeezy, which closes on March 31, 2027. Open this version once while connected to the internet: it uses the key and activation already saved on your Mac, so there is nothing to enter. Older versions stop working about 7 days after their last successful check once Lemon Squeezy closes, so please install this update.
+- Manage License: shows how many activations your license uses, lets you release a Mac, and says what to do when the license server can't confirm a license.
+- Dictation: Whisper large-v3-turbo is now the default engine for a new profile on Apple silicon Macs with 8 GB or more of memory, in the languages it supports. Its model still downloads only when you choose to in Voice & Language, and existing profiles keep their engine.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.45/XHelpersPro-1.0.45-63-macOS.dmg" length="219554754" type="application/octet-stream" sparkle:edSignature="3DACP3ZyVl9u72V8dJu/9aUoSy9eqZwmY+oVJYfdn3cU9jn0COxdiEPoQj+EYKxnRDBPNl4MHJhAZr4zkB7OBQ=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.46/XHelpersPro-1.0.46-64-macOS.dmg" length="219712654" type="application/octet-stream" sparkle:edSignature="PtD3YbjeTiRdR7POJRnt2fkYgPhYFzLze0yv75SvBAu0ZEd5wtOSNrhqPohJLPSPHAeZELTvWMVjd+AHqw/MCA=="/>
         </item>
     </channel>
 </rss>
