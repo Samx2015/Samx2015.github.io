@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="fi" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>XHelpers Pro — Lisenssiohje</title>
+    <meta name="description" content="Ohjeita XHelpers Pro -lisensseihin: päivittäminen, jotta Pro pysyy käytössä, kadonneiden avainten löytäminen, Macien vapauttaminen, lisenssiviestit, Xin-tilin linkitykset ja sähköpostin tietosuoja.">
+    <link rel="canonical" href="https://xintechllc.com/XHelpersPro/fi/help/">
+    <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/help/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/help/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://xintechllc.com/XHelpersPro/zh-Hant/help/">
+    <link rel="alternate" hreflang="ja" href="https://xintechllc.com/XHelpersPro/ja/help/">
+    <link rel="alternate" hreflang="de" href="https://xintechllc.com/XHelpersPro/de/help/">
+    <link rel="alternate" hreflang="fr" href="https://xintechllc.com/XHelpersPro/fr/help/">
+    <link rel="alternate" hreflang="es" href="https://xintechllc.com/XHelpersPro/es/help/">
+    <link rel="alternate" hreflang="ko" href="https://xintechllc.com/XHelpersPro/ko/help/">
+    <link rel="alternate" hreflang="pt-BR" href="https://xintechllc.com/XHelpersPro/pt-BR/help/">
+    <link rel="alternate" hreflang="ru" href="https://xintechllc.com/XHelpersPro/ru/help/">
+    <link rel="alternate" hreflang="it" href="https://xintechllc.com/XHelpersPro/it/help/">
+    <link rel="alternate" hreflang="nl" href="https://xintechllc.com/XHelpersPro/nl/help/">
+    <link rel="alternate" hreflang="sv" href="https://xintechllc.com/XHelpersPro/sv/help/">
+    <link rel="alternate" hreflang="da" href="https://xintechllc.com/XHelpersPro/da/help/">
+    <link rel="alternate" hreflang="nb" href="https://xintechllc.com/XHelpersPro/nb/help/">
+    <link rel="alternate" hreflang="fi" href="https://xintechllc.com/XHelpersPro/fi/help/">
+    <link rel="alternate" hreflang="pl" href="https://xintechllc.com/XHelpersPro/pl/help/">
+    <link rel="alternate" hreflang="tr" href="https://xintechllc.com/XHelpersPro/tr/help/">
+    <link rel="alternate" hreflang="ar" href="https://xintechllc.com/XHelpersPro/ar/help/">
+    <link rel="alternate" hreflang="th" href="https://xintechllc.com/XHelpersPro/th/help/">
+    <link rel="alternate" hreflang="vi" href="https://xintechllc.com/XHelpersPro/vi/help/">
+    <link rel="alternate" hreflang="id" href="https://xintechllc.com/XHelpersPro/id/help/">
+    <link rel="alternate" hreflang="ms" href="https://xintechllc.com/XHelpersPro/ms/help/">
+    <link rel="alternate" hreflang="hi" href="https://xintechllc.com/XHelpersPro/hi/help/">
+    <link rel="alternate" hreflang="cs" href="https://xintechllc.com/XHelpersPro/cs/help/">
+    <link rel="alternate" hreflang="uk" href="https://xintechllc.com/XHelpersPro/uk/help/">
+    <link rel="alternate" hreflang="x-default" href="https://xintechllc.com/XHelpersPro/help/">
+    <link rel="icon" href="../../assets/app-icon.png" type="image/png">
+    <link rel="stylesheet" href="../../styles.css?v=20260917-auxiliary">
+    <style>
+/* Additive styles for XHelpers Pro licensing pages.
+   Layered after Websites/Sources/XHelpersPro/styles.css using its custom
+   properties so no edit to styles.css is required. Uses logical properties
+   for right-to-left (ar) and long-string localization safety. */
+
+.lic-skip {
+  position: fixed;
+  inset-inline-start: 1rem;
+  top: 0.75rem;
+  z-index: 1000;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  color: #ffffff;
+  background: var(--teal-dark);
+  transform: translateY(-180%);
+}
+
+.lic-skip:focus {
+  transform: none;
+}
+
+/* Incomplete previews retain the native language list without dead links. */
+.licensing-page .language-menu-list a[aria-disabled="true"] {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.licensing-page .support-section:last-child {
+  border-bottom: 0;
+}
+
+.licensing-page .support-section h2,
+.licensing-page .support-section h3 {
+  scroll-margin-top: 5.5rem;
+}
+
+.licensing-page .support-section h3 {
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 540;
+  line-height: 1.3;
+}
+
+.licensing-page .support-section ul,
+.licensing-page .support-section ol {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.5rem 0 0.85rem;
+  padding-inline-start: 1.35rem;
+}
+
+.lic-lead {
+  color: var(--ink);
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+
+.lic-card {
+  margin: 1rem 0;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.lic-callout {
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--teal-dark);
+  border-radius: 8px;
+  background: var(--panel-soft);
+}
+
+.lic-callout-warn {
+  border-inline-start-color: #b45309;
+  background: #fdf8f0;
+}
+
+.lic-callout p:last-child,
+.lic-card p:last-child {
+  margin-bottom: 0;
+}
+
+.lic-target-note {
+  display: none;
+  margin: 0 0 1rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.lic-target-note:target {
+  display: block;
+}
+
+.licensing-page .support-section .lic-target-note p {
+  color: var(--ink);
+}
+
+.licensing-page .support-section .lic-target-note .lic-target-note-title {
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+}
+
+.lic-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.lic-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.lic-field label {
+  color: var(--ink);
+  font-size: 0.96rem;
+  font-weight: 520;
+}
+
+.lic-input {
+  width: 100%;
+  max-width: 28rem;
+  min-height: 2.85rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid #9eb0ac;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.lic-input::placeholder {
+  color: var(--muted);
+}
+
+.lic-input:focus-visible {
+  border-color: var(--teal-dark);
+  outline: 3px solid rgba(11, 127, 124, 0.35);
+  outline-offset: 1px;
+}
+
+.lic-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--ink);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.lic-checkbox input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+  accent-color: #12615f;
+  cursor: pointer;
+}
+
+.lic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0.85rem 0;
+}
+
+button.button {
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.3;
+  white-space: normal;
+  text-align: center;
+}
+
+a.button {
+  white-space: normal;
+  text-align: center;
+}
+
+.button-secondary {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: var(--panel-soft);
+  text-decoration: none;
+}
+
+.lic-hint,
+.lic-meta {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.lic-code {
+  display: inline-block;
+  padding: 0.08rem 0.38rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--panel-soft);
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.lic-toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.4rem 1.25rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lic-toc a {
+  display: inline-block;
+  padding-block: 0.2rem;
+  color: var(--teal-dark);
+  font-weight: 500;
+}
+
+.lic-toc a:hover,
+.lic-toc a:focus-visible {
+  text-decoration: underline;
+}
+
+.lic-facts {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.85rem 0;
+}
+
+.lic-facts div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.34fr) minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.lic-facts div:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.lic-facts dt {
+  color: var(--ink);
+  font-weight: 540;
+}
+
+.lic-facts dd {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 620px) {
+  .lic-card {
+    padding: 1rem;
+  }
+
+  .lic-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lic-actions .button {
+    width: 100%;
+  }
+
+  .lic-facts div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
+    </style>
+  </head>
+  <body class="support-page app-store-page deskhelper-appstore-page licensing-page">
+    <a class="lic-skip" href="#top">Siirry sisältöön</a>
+    <header class="site-header" aria-label="Päänavigaatio">
+      <a class="brand" href="https://xintechllc.com/XHelpersPro/fi/" aria-label="XHelpers Pro — etusivu">
+        <img src="../../assets/app-icon.png" alt="" width="34" height="34">
+        <span>XHelpers Pro</span>
+      </a>
+      <div class="header-actions">
+        <a class="header-cta" href="https://xintechllc.com/XHelpersPro/download/">Lataa Macille</a>
+<details class="language-menu">
+      <summary lang="fi" dir="ltr" aria-label="Valitse kieli, valittuna Suomi"><span aria-hidden="true">🌐</span><span lang="fi" dir="ltr" class="nx-language-label">Suomi</span></summary>
+      <div lang="fi" class="language-menu-list" aria-label="Kieli">
+        <a href="https://xintechllc.com/XHelpersPro/help/" lang="en">🇺🇸🇬🇧 English</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hans/help/" lang="zh-Hans">🇨🇳 简体中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hant/help/" lang="zh-Hant">🇹🇼🇭🇰 繁體中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/ja/help/" lang="ja">🇯🇵 日本語</a>
+        <a href="https://xintechllc.com/XHelpersPro/de/help/" lang="de">🇩🇪 Deutsch</a>
+        <a href="https://xintechllc.com/XHelpersPro/fr/help/" lang="fr">🇫🇷 Français</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/help/" lang="es">🇪🇸🇲🇽 Español</a>
+        <a href="https://xintechllc.com/XHelpersPro/ko/help/" lang="ko">🇰🇷 한국어</a>
+        <a href="https://xintechllc.com/XHelpersPro/pt-BR/help/" lang="pt-BR">🇧🇷 Português (Brasil)</a>
+        <a href="https://xintechllc.com/XHelpersPro/ru/help/" lang="ru">🇷🇺 Русский</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/help/" lang="it">🇮🇹 Italiano</a>
+        <a href="https://xintechllc.com/XHelpersPro/nl/help/" lang="nl">🇳🇱 Nederlands</a>
+        <a href="https://xintechllc.com/XHelpersPro/sv/help/" lang="sv">🇸🇪 Svenska</a>
+        <a href="https://xintechllc.com/XHelpersPro/da/help/" lang="da">🇩🇰 Dansk</a>
+        <a href="https://xintechllc.com/XHelpersPro/nb/help/" lang="nb">🇳🇴 Norsk Bokmål</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/help/" lang="fi" aria-current="page">🇫🇮 Suomi</a>
+        <a href="https://xintechllc.com/XHelpersPro/pl/help/" lang="pl">🇵🇱 Polski</a>
+        <a href="https://xintechllc.com/XHelpersPro/tr/help/" lang="tr">🇹🇷 Türkçe</a>
+        <a href="https://xintechllc.com/XHelpersPro/ar/help/" lang="ar">🇸🇦🇪🇬 العربية</a>
+        <a href="https://xintechllc.com/XHelpersPro/th/help/" lang="th">🇹🇭 ไทย</a>
+        <a href="https://xintechllc.com/XHelpersPro/vi/help/" lang="vi">🇻🇳 Tiếng Việt</a>
+        <a href="https://xintechllc.com/XHelpersPro/id/help/" lang="id">🇮🇩 Bahasa Indonesia</a>
+        <a href="https://xintechllc.com/XHelpersPro/ms/help/" lang="ms">🇲🇾 Bahasa Melayu</a>
+        <a href="https://xintechllc.com/XHelpersPro/hi/help/" lang="hi">🇮🇳 हिन्दी</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/help/" lang="cs">🇨🇿 Čeština</a>
+        <a href="https://xintechllc.com/XHelpersPro/uk/help/" lang="uk">🇺🇦 Українська</a>
+      </div>
+    </details>
+      </div>
+    </header>
+
+    <main id="top" tabindex="-1">
+      <div class="support-main">
+        <section class="support-section" id="overview">
+          <h1>XHelpers Pro — Lisenssiohje</h1>
+          <p class="lic-lead">Vastauksia sovelluksesi päivittämiseen, avainten palauttamiseen, Macien vapauttamiseen, lisenssiviesteihin, Xin-tilin linkityksiin ja sähköpostipyyntöihin.</p>
+          <nav aria-label="Lisenssiohjeen aiheet">
+            <ul class="lic-toc">
+              <li><a href="#update-to-keep-pro">Päivittäminen, jotta Pro pysyy käytössä</a></li>
+              <li><a href="#lost-key">Kadonneen avaimen löytäminen</a></li>
+              <li><a href="#release-a-mac">Macin vapauttaminen</a></li>
+              <li><a href="#license-ended">Kun lisenssi on päättynyt</a></li>
+              <li><a href="#no-place">Kaikki aktivoinnit käytössä</a></li>
+              <li><a href="#key-not-known">Lisenssiavainta ei löydy</a></li>
+              <li><a href="#xin-account-link">Xin-tilin linkitys</a></li>
+              <li><a href="#change-or-erase-email">Sähköpostiosoitteen poistaminen tai korjaaminen</a></li>
+              <li><a href="#support">Yhteydenotto tukeen</a></li>
+            </ul>
+          </nav>
+        </section>
+
+        <section class="support-section" id="update-to-keep-pro">
+          <h2>Sovelluksen päivittäminen, jotta Pro pysyy käytössä</h2>
+          <p>Lemon Squeezy lopettaa toimintansa 31. maaliskuuta 2027, ja sen lisenssipalvelu lakkaa samalla. Päivitys tarkistaa lisenssisi Xintech LLC:n lisenssipalvelimelta. XHelpers Pro -sovelluksen vanhemmat versiot tarkistavat lisenssin edelleen Lemon Squeezy -palvelun kautta ja lakkaavat toimimasta noin 7 päivän kuluttua viimeisestä onnistuneesta tarkistuksestaan, kun Lemon Squeezy on lopettanut toimintansa.</p>
+          <p>Lisenssisi ja lisenssiavaimesi pysyvät samoina. Sinun ei tarvitse ostaa uudelleen eikä luoda Xin-tiliä. Jos XHelpers Pro on jo aktivoitu tällä Macilla, sinun ei tarvitse syöttää avaintasi uudelleen.</p>
+          <h3>Näin päivität XHelpers Pro -sovelluksen</h3>
+          <ol>
+            <li>Avaa XHelpers Pro -valikko ja valitse <strong>Tarkista päivitykset</strong> tai <a class="text-link" href="https://xintechllc.com/XHelpersPro/download/">lataa XHelpers Pro 1.0.46 tai uudempi</a>.</li>
+            <li>Asenna päivitys ja avaa XHelpers Pro, kun internetyhteys on käytössä. Sovellus tarkistaa lisenssin Xintech LLC:n lisenssipalvelimelta Maciisi jo tallennetun avaimen ja aktivoinnin avulla.</li>
+          </ol>
+          <p>Jos Pro on jo lakannut toimimasta Macillasi, asenna päivitys ja avaa XHelpers Pro. Avaimesi on yhä Macisi Avainnipussa, joten Pro palaa käyttöön ensimmäisessä verkkotarkistuksessa.</p>
+          <p>Aktivoinnin jälkeen XHelpers Pro tarkistaa lisenssisi noin 12 tunnin välein. Se toimii ilman verkkoyhteyttä enintään 7 päivää viimeisestä kelvollisesta tarkistuksesta, mutta ei koskaan määräaikaisen lisenssin päättymispäivän jälkeen. Päivittäminen, lataaminen ja avaimen palauttaminen eivät koskaan edellytä aktiivista lisenssiä.</p>
+          <h3>Macit, joissa on macOS 13</h3>
+          <p>macOS 13 ei ole enää tuettu, ja tämä päivitys edellyttää macOS 14 -versiota tai uudempaa. Maceille, joissa on macOS 13, ei tarjota päivitystä, joten Pro lakkaa toimimasta niissä, kun Lemon Squeezy on lopettanut toimintansa. Lisenssisi pysyy voimassa: se toimii jälleen, kun Macissa on macOS 14 tai uudempi ja päivität XHelpers Pro -sovelluksen.</p>
+        </section>
+
+        <section class="support-section" id="lost-key">
+          <h2>Kadonneen lisenssiavaimen löytäminen</h2>
+          <p>Avaa <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/recover/">avaimen palautussivu</a> ja syötä lisenssiisi liitetty sähköpostiosoite. Jos osoitteella on tallennettuja lisenssejä, Xintech LLC lähettää kaikki kyseiseen osoitteeseen liittyvät lisenssiavaimet (myös päättyneet lisenssit syineen) sähköpostitse kuhunkin lisenssiin tallennettuun osoitteeseen.</p>
+          <ol>
+            <li>Avaa Macillasi XHelpers Pro -valikko ja valitse <strong>Hallitse lisenssiä</strong>.</li>
+            <li>Liitä lisenssiavaimesi palautussähköpostista. Isoilla ja pienillä kirjaimilla ei ole merkitystä.</li>
+            <li>Valitse <strong>Aktivoi</strong>. Aktivointi edellyttää internetyhteyttä.</li>
+          </ol>
+          <p>Xintech LLC:n myöntämät avaimet (esimerkiksi <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) edellyttävät XHelpers Pro -sovelluksen versiota 1.0.46 tai uudempaa ja macOS 14 -versiota tai uudempaa.</p>
+          <p>Jos et enää voi lukea kyseisen sähköpostiosoitteen viestejä tai pyysit meitä poistamaan sen, katso alta kohta <a class="text-link" href="#change-or-erase-email">sähköpostiosoitteen poistaminen tai korjaaminen</a>.</p>
+        </section>
+
+        <section class="support-section" id="release-a-mac">
+          <h2>Macin vapauttaminen</h2>
+          <p>Voit vapauttaa aktivointipaikan joko kyseiseltä Macilta tai etänä palautussähköpostissa linkitetyltä Macit-sivulta.</p>
+          <h3>Itse Macilta</h3>
+          <p>Avaa XHelpers Pro -sovelluksessa <strong>Hallitse lisenssiä</strong> ja valitse <strong>Poista tämän Macin aktivointi…</strong>. Tämä edellyttää internetyhteyttä, jotta Xintech LLC kirjaa vapautuksen ennen kuin avain poistetaan tältä Macilta.</p>
+          <h3>Macit-sivulta (toisen Macin tai sellaisen Macin osalta, jota sinulla ei enää ole)</h3>
+          <ol>
+            <li>Syötä sähköpostiosoitteesi <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/recover/">avaimen palautussivulle</a>.</li>
+            <li>Avaa palautussähköpostissa oleva Macit-sivun linkki. Linkki toimii 1 tunnin ajan.</li>
+            <li>Paina <strong>Show Macs</strong>, niin näet Macit jokaisessa lisenssissä, jolla on kyseinen sähköpostiosoite, mukaan lukien kunkin Macin nimen ja viimeisimmän tarkistuksen päivämäärän. Paina <strong>Release this Mac</strong> sen Macin vieressä, jonka haluat poistaa.</li>
+          </ol>
+          <p>Kun vapautat Macin Macit-sivulta, Pro lakkaa toimimasta kyseisellä Macilla, kun se seuraavan kerran tarkistaa lisenssin Xintech LLC:n lisenssipalvelimelta. Sen avain pysyy tallennettuna kyseiselle Macille, ja voit myöhemmin valita <strong>Aktivoi</strong> kohdassa <strong>Hallitse lisenssiä</strong> käyttääksesi sitä uudelleen, kun jokin paikka on vapaana. <strong>Poista tämän Macin aktivointi…</strong> poistaa avaimen kyseiseltä Macilta, joten sinun on syötettävä se uudelleen, jotta Pro toimii siinä.</p>
+          <p>Macit-sivun linkki lakkaa toimimasta välittömästi, jos lisenssin sähköpostiosoite muutetaan tai poistetaan.</p>
+          <h3 id="automatic-takeover">Passiivisten Macien automaattinen korvaaminen</h3>
+          <p>Oletetaan, että lisenssisi kaikki paikat ovat varattuina, kun painat <strong>Aktivoi</strong> uudella Macilla. Xintech LLC korvaa Macin, joka on ollut pisimpään ottamatta yhteyttä, jos se ei ole ottanut yhteyttä yli 90 päivään. Jos sähköpostiosoitteesi on poistettu lisenssistä, se korvaa kyseisen Macin heti.</p>
+          <p>Jos Mac ei ole ottanut yhteyttä siirron jälkeen, 90 päivää lasketaan 31. maaliskuuta 2027 alkaen tai siitä päivästä alkaen, jona Mac lisättiin Xintech LLC:n lisenssipalvelimelle, sen mukaan, kumpi on myöhempi. Kun XHelpers Pro aktivoituu uudelleen itsestään, se ei koskaan vie toisen Macin paikkaa. Sen voi tehdä vain painamalla <strong>Aktivoi</strong>. Mac, joka on menettänyt paikkansa, voi aktivoitua uudelleen, kun jokin paikka on vapaana.</p>
+        </section>
+
+        <section class="support-section" id="license-ended">
+          <h2>Kun sovellus ilmoittaa lisenssisi päättyneen</h2>
+          <p>Kun lisenssi päättyy, Pro lakkaa toimimasta Maceillasi niiden seuraavassa tarkistuksessa, ja syy näytetään. Avaimesi pysyy tallennettuna, ja XHelpers Pro jatkaa tarkistamista 12 tunnin välein, jotta Pro palaa käyttöön automaattisesti, jos tilapäinen esto poistetaan.</p>
+
+          <h3 id="ended-refunded">Maksu palautettu</h3>
+          <p>Tämän lisenssin tilauksen maksu palautettiin kokonaan, mikä päättää lisenssin pysyvästi. (Osittainen palautus ei päätä lisenssiä.) Jos haluat käyttää XHelpers Pro -sovellusta uudelleen, <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/claim/">lunasta maksuton lisenssi</a>, jos olet oikeutettu siihen, tai <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/buy/">osta uusi lisenssi</a>. Jos uskot, että palautus kirjattiin virheellisesti, lähetä sähköpostia osoitteeseen <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> ja liitä mukaan todiste tilauksestasi.</p>
+
+          <h3 id="ended-disabled">Poistettu käytöstä</h3>
+          <p>Myyjä on poistanut lisenssin käytöstä tai Xintech LLC:n tuki on estänyt sen. Lähetä sähköpostia osoitteeseen <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>, jotta voimme tarkistaa asian. Älä koskaan lähetä meille lisenssiavaintasi sähköpostitse. Jos tuen asettama esto poistetaan, Pro palaa käyttöön seuraavassa 12 tunnin välein tehtävässä tarkistuksessa tai kun valitset <strong>Tarkista lisenssi</strong> kohdassa <strong>Hallitse lisenssiä</strong>.</p>
+
+          <h3 id="ended-disputed">Maksu kiistetty</h3>
+          <p>Tilauksesta on avattu maksukiista tai takaisinveloitus. Avoin kiista keskeyttää lisenssin sen käsittelyn ajaksi. Jos kiista ratkaistaan myyjän eduksi, keskeytys poistetaan ja Pro palaa käyttöön seuraavassa tarkistuksessa. Jos kiista hävitään, lisenssi päättyy pysyvästi. Odota, että avoin kiista ratkeaa, tai lähetä sähköpostia osoitteeseen <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> ja kerro tilauksesi tiedot, jos tarvitset apua.</p>
+
+          <h3 id="ended-expired">Vanhentunut</h3>
+          <p>Tällä lisenssillä oli päättymispäivä, ja se on mennyt. XHelpers Pro ei toimi lisenssin päättymispäivän jälkeen, ei edes ilman verkkoyhteyttä. Pysyvillä lisensseillä ei ole päättymispäivää, eivätkä ne vanhene koskaan. Jotta Pro toimii jatkossakin, <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/claim/">lunasta maksuton pysyvä lisenssi</a>, jos olet oikeutettu siihen, tai <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/buy/">osta pysyvä lisenssi</a> ja aktivoi sitten uusi avain kohdassa <strong>Hallitse lisenssiä</strong>.</p>
+
+          <h3 id="ended-wrong-app">Väärä sovellus</h3>
+          <p>Tämä avain kuuluu toiselle tuotteelle eikä avaa tätä sovellusta. XHelpers Pro hyväksyy vain XHelpers Pro -avaimia (maksullisia tai maksuttomia). Tarkista, että liitit oikean avaimen kohtaan <strong>Hallitse lisenssiä</strong>, tai käytä <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/recover/">avaimen palautussivua</a> saadaksesi luettelon sähköpostiosoitteeseesi rekisteröidyistä avaimista.</p>
+        </section>
+
+        <section class="support-section" id="no-place">
+          <h2>Kun sovellus ilmoittaa kaikkien aktivointien olevan käytössä</h2>
+          <p>Kaikki lisenssisi sallimat Macien aktivointipaikat ovat tällä hetkellä käytössä, eikä yksikään näistä Maceista ole ollut ottamatta yhteyttä niin kauan, että se voitaisiin korvata automaattisesti.</p>
+          <p>Jos tällä Macilla on jo ollut kelvollinen tarkistus, XHelpers Pro säilyttää jäljellä olevan osan sen 7 päivän käyttöajasta ilman verkkoyhteyttä sillä aikaa, kun vapautat paikan.</p>
+          <ol>
+            <li>Jos haluat vapauttaa Macin, jota et enää käytä, valitse kyseisellä Macilla <strong>Poista tämän Macin aktivointi…</strong> tai pyydä sähköposti <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/recover/">avaimen palautussivulta</a>. Vapauta Mac etänä palautussähköpostissa olevan, 1 tunnin ajan toimivan Macit-sivun linkin avulla.</li>
+            <li>Avaa tällä Macilla <strong>Hallitse lisenssiä</strong> ja valitse <strong>Aktivoi</strong> uudelleen.</li>
+          </ol>
+          <p>Jos vanha Mac on kadonnut etkä voi käyttää Macit-sivua (esimerkiksi koska et enää lue kyseistä postilaatikkoa), odota, kunnes se on ollut ottamatta yhteyttä yli 90 päivää. Kun sen jälkeen painat <strong>Aktivoi</strong> uudella Macillasi, vanha Mac korvataan automaattisesti. Katso yllä kohta <a class="text-link" href="#automatic-takeover">passiivisten Macien automaattinen korvaaminen</a>.</p>
+        </section>
+
+        <section class="support-section" id="key-not-known">
+          <h2>Kun sovellus ilmoittaa, ettei Xintech löytänyt avaintasi</h2>
+          <p>Xintech LLC:n lisenssipalvelin ei tunnista tätä avainta, tai avain on korvattu uudemmalla avaimella.</p>
+          <p>Jos tällä Macilla on jo ollut kelvollinen tarkistus, XHelpers Pro säilyttää jäljellä olevan osan sen 7 päivän käyttöajasta ilman verkkoyhteyttä, jotta puuttuva tietue ei katkaise käyttöäsi heti.</p>
+          <ol>
+            <li>Tarkista mahdolliset kirjoitusvirheet ja liitä koko avain uudelleen kohtaan <strong>Hallitse lisenssiä</strong>. Isoilla ja pienillä kirjaimilla ei ole merkitystä.</li>
+            <li>Jos tuki on hiljattain muuttanut lisenssisi sähköpostiosoitteen, lisenssisi sai uuden avaimen eikä vanhaa avainta enää hyväksytä. Hae nykyinen avaimesi <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/recover/">avaimen palautussivulta</a>.</li>
+            <li>Varmista, että käytössäsi on XHelpers Pro -sovelluksen versio 1.0.46 tai uudempi ja macOS 14 tai uudempi. Xintech LLC:n myöntämät avaimet (esimerkiksi <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) eivät toimi vanhemmissa versioissa.</li>
+            <li>Jos palautus ei löydä lisenssiäsi, lähetä sähköpostia osoitteeseen <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> ja liitä mukaan todiste tilauksestasi. Jos kyseessä on osto, lähetä maksutosite. Jos kyseessä on maksuton Xintech LLC:n lunastus, näytä toimitussähköpostimme ilman avainta. Älä koskaan lähetä meille lisenssiavaintasi sähköpostitse.</li>
+          </ol>
+          <p>XHelpers Pro -sovelluksen versio 1.0.46 ja sitä uudemmat versiot hyväksyvät vain XHelpers Pro -lisenssiavaimia. Toisen sovelluksen avain, esimerkiksi DeskHelper Pro- tai DisplayHelper Pro -sovelluksen avain, ei avaa sitä.</p>
+        </section>
+
+        <section class="support-section" id="xin-account-link">
+          <h2>Lisenssin linkittäminen Xin-tiliin</h2>
+          <p>Xin-tili on valinnainen. Voit käyttää 14 päivän kokeilujaksoa ja aktivoida XHelpers Pro -sovelluksen Macillasi kirjautumatta sisään. Lisenssin linkittämistä tarvitaan vain palvelinominaisuuksiin, jotka käyttävät sitä, kuten Hyllyn synkronointiin.</p>
+          <p>Jos lisenssisi on jo linkitetty Xin-tiliisi, nykyinen linkityksesi, Hyllyn synkronoinnin kuukausittainen kiintiö ja voimassaolon päättyminen pysyvät ennallaan. Sinun ei tarvitse linkittää uudelleen.</p>
+          <div class="lic-callout">
+            <p><strong>Päivitä XHelpers Pro ensin.</strong> Kun XHelpers Pro 1.0.46 on julkaistu, sinun on päivitettävä sovellus ennen kuin voit linkittää lisenssin Xin-tiliin tai uusia linkityksen. Vanhemmat versiot näyttävät yleisen ”ei voitu yhdistää” -viestin. <a class="text-link" href="https://xintechllc.com/XHelpersPro/download/">Lataa XHelpers Pro 1.0.46 tai uudempi</a> (macOS 14 tai uudempi), varmista, että lisenssisi on aktiivinen tällä Macilla, ja linkitä tai uusi linkitys sitten sovelluksesta.</p>
+          </div>
+          <ul>
+            <li>Yksi lisenssi linkitetään yhteen Xin-tiliin, ja yksi Xin-tili linkitetään yhteen lisenssiin. Linkittäminen edellyttää nykyistä avainta ja aktiivista aktivointia tällä Macilla.</li>
+            <li>Lisenssin ostaminen, lunastaminen tai palauttaminen ja sen siirto Lemon Squeezy -palvelusta eivät koskaan luo tai siirrä Xin-linkitystä, eivätkä Xin-tilin tietueet tallenna lisenssiavaintasi.</li>
+            <li>Täysi maksun palautus tai hävitty kiista estää uudet linkitykset ja päättää linkityksen, joka on luotu tai uusittu palautuksen jälkeen tai kiistan avaamisen jälkeen.</li>
+          </ul>
+        </section>
+
+        <section class="support-section" id="change-or-erase-email">
+          <h2>Sähköpostiosoitteen poistaminen tai korjaaminen</h2>
+          <p>Xintech LLC käyttää lisenssisi sähköpostiosoitetta vain lunastusten ja ostojen vahvistamiseen, sen varmistamiseen, että kukin osoite saa yhden maksuttoman lisenssin, osoitteen lähettämiseen Stripe -palvelun kassalle, jossa sitä ei voi muuttaa, avainten toimittamiseen ja palauttamiseen sekä Lemon Squeezy -palvelusta siirtymistä koskevien ilmoitusten lähettämiseen.</p>
+
+          <h3>Sähköpostiosoitteen ja Macien nimien poistaminen</h3>
+          <p>Voit lähettää osoitteeseen <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> pyynnön sähköpostiosoitteesi ja Macien nimien poistamisesta lisenssitietueestasi. Lisenssiavaimesi toimii edelleen.</p>
+          <div class="lic-callout lic-callout-warn">
+            <p><strong>Tallenna lisenssiavaimesi turvalliseen paikkaan ennen kuin pyydät poistamista.</strong> Kun sähköpostiosoitteesi on poistettu, avaintasi ei voi enää palauttaa sähköpostitse, etkä voi enää saada Macit-sivun linkkiä sähköpostitse. Kun esität todisteen tilauksestasi tai lunastuksestasi, tuki voi lähettää sinulle linkin sähköpostiosoitteesi vahvistamista varten. Vahvistussivu näyttää uuden avaimen kerran.</p>
+          </div>
+          <p>Poistamisen jälkeen lisenssiisi ei enää koskaan tallenneta sähköpostiosoitetta tai Macien nimiä. Avoimet palautuslinkit, Macit-sivun linkit ja lähettämättömät sähköpostit raukeavat heti. Kun lisenssisi on täynnä ja painat <strong>Aktivoi</strong> uudella Macilla, uusi Mac vie pisimpään yhteyttä ottamatta olleen Macin paikan.</p>
+
+          <h3>Sähköpostiosoitteen korjaaminen tai vaihtaminen</h3>
+          <p>Jos et enää pääse postilaatikkoosi tai kirjoitit tilatessasi väärän sähköpostiosoitteen, lähetä sähköpostia osoitteeseen <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>. Tuki edellyttää riippumatonta todistetta tilauksestasi tai lunastuksestasi, kuten maksutositetta. Xin-tilille kirjautuminen, pelkkä tilausnumero tai pelkkä lisenssiavaimen tietäminen ei riitä.</p>
+          <p>Tuki lähettää uuteen sähköpostiosoitteeseesi vahvistuslinkin, joka on voimassa 24 tuntia. Kun vahvistat osoitteen, Xintech LLC antaa lisenssille uuden lisenssiavaimen, joka lähetetään sähköpostitse uuteen osoitteeseen, eikä vanhaa avainta hyväksytä enää koskaan. Vanhan osoitteen avoimet linkit ja lähettämättömät sähköpostit lakkaavat toimimasta välittömästi. Syötä uusi avain kerran kohtaan <strong>Hallitse lisenssiä</strong> jokaisella Macillasi, jotta kukin Mac säilyttää paikkansa ja Xin-linkityksensä.</p>
+        </section>
+
+        <section class="support-section" id="support">
+          <h2>Yhteydenotto tukeen</h2>
+          <p>Jos tarvitset apua lisenssiin liittyen, lähetä sähköpostia osoitteeseen <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>.</p>
+          <p>Älä koskaan lähetä meille sähköpostitse lisenssiavaintasi, salasanaasi, kirjautumiskoodiasi tai Avainnipusta viemiäsi tietoja. Tuki ei koskaan pyydä sinua lähettämään lisenssiavainta.</p>
+          <p>Kun kirjoitat lisenssiin liittyvästä ongelmasta, kerro:</p>
+          <ul>
+            <li>Mitä tapahtui ja tarkka viesti, jonka sovellus näytti.</li>
+            <li>macOS-versiosi sekä XHelpers Pro -sovelluksen versio ja koontinumero.</li>
+            <li>Sähköpostiosoitteen muutosta tai puuttuvaa lisenssiä varten: riippumaton todiste tilauksesta. Lähetä maksutosite, jos kyseessä on osto, tai toimitussähköpostimme ilman avainta, jos kyseessä on maksuton Xintech LLC:n lunastus.</li>
+          </ul>
+          <p>Muissa sovellusta koskevissa kysymyksissä katso <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/support.html">XHelpers Pro -tuki</a> ja <a class="text-link" href="https://xintechllc.com/XHelpersPro/fi/privacy.html">tietosuojakäytäntö</a>.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Xintech LLC — XHelpers Pro</span>
+      <nav class="footer-links" aria-label="Alatunniste">
+        <a href="https://xintechllc.com/XHelpersPro/fi/">Etusivu</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/recover/">Palauta avain</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/support.html">Tuki</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/privacy.html">Tietosuoja</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/eula.html">EULA</a>
+      </nav>
+    </footer>
+  </body>
+</html>

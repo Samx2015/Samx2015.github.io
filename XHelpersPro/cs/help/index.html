@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="cs" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>Nápověda k licenci XHelpers Pro</title>
+    <meta name="description" content="Nápověda k licencím XHelpers Pro: aktualizace pro zachování Pro, hledání ztracených klíčů, uvolnění Maců, zprávy o licenci, propojení s účtem Xin a ochrana soukromí e-mailové adresy.">
+    <link rel="canonical" href="https://xintechllc.com/XHelpersPro/cs/help/">
+    <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/help/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/help/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://xintechllc.com/XHelpersPro/zh-Hant/help/">
+    <link rel="alternate" hreflang="ja" href="https://xintechllc.com/XHelpersPro/ja/help/">
+    <link rel="alternate" hreflang="de" href="https://xintechllc.com/XHelpersPro/de/help/">
+    <link rel="alternate" hreflang="fr" href="https://xintechllc.com/XHelpersPro/fr/help/">
+    <link rel="alternate" hreflang="es" href="https://xintechllc.com/XHelpersPro/es/help/">
+    <link rel="alternate" hreflang="ko" href="https://xintechllc.com/XHelpersPro/ko/help/">
+    <link rel="alternate" hreflang="pt-BR" href="https://xintechllc.com/XHelpersPro/pt-BR/help/">
+    <link rel="alternate" hreflang="ru" href="https://xintechllc.com/XHelpersPro/ru/help/">
+    <link rel="alternate" hreflang="it" href="https://xintechllc.com/XHelpersPro/it/help/">
+    <link rel="alternate" hreflang="nl" href="https://xintechllc.com/XHelpersPro/nl/help/">
+    <link rel="alternate" hreflang="sv" href="https://xintechllc.com/XHelpersPro/sv/help/">
+    <link rel="alternate" hreflang="da" href="https://xintechllc.com/XHelpersPro/da/help/">
+    <link rel="alternate" hreflang="nb" href="https://xintechllc.com/XHelpersPro/nb/help/">
+    <link rel="alternate" hreflang="fi" href="https://xintechllc.com/XHelpersPro/fi/help/">
+    <link rel="alternate" hreflang="pl" href="https://xintechllc.com/XHelpersPro/pl/help/">
+    <link rel="alternate" hreflang="tr" href="https://xintechllc.com/XHelpersPro/tr/help/">
+    <link rel="alternate" hreflang="ar" href="https://xintechllc.com/XHelpersPro/ar/help/">
+    <link rel="alternate" hreflang="th" href="https://xintechllc.com/XHelpersPro/th/help/">
+    <link rel="alternate" hreflang="vi" href="https://xintechllc.com/XHelpersPro/vi/help/">
+    <link rel="alternate" hreflang="id" href="https://xintechllc.com/XHelpersPro/id/help/">
+    <link rel="alternate" hreflang="ms" href="https://xintechllc.com/XHelpersPro/ms/help/">
+    <link rel="alternate" hreflang="hi" href="https://xintechllc.com/XHelpersPro/hi/help/">
+    <link rel="alternate" hreflang="cs" href="https://xintechllc.com/XHelpersPro/cs/help/">
+    <link rel="alternate" hreflang="uk" href="https://xintechllc.com/XHelpersPro/uk/help/">
+    <link rel="alternate" hreflang="x-default" href="https://xintechllc.com/XHelpersPro/help/">
+    <link rel="icon" href="../../assets/app-icon.png" type="image/png">
+    <link rel="stylesheet" href="../../styles.css?v=20260917-auxiliary">
+    <style>
+/* Additive styles for XHelpers Pro licensing pages.
+   Layered after Websites/Sources/XHelpersPro/styles.css using its custom
+   properties so no edit to styles.css is required. Uses logical properties
+   for right-to-left (ar) and long-string localization safety. */
+
+.lic-skip {
+  position: fixed;
+  inset-inline-start: 1rem;
+  top: 0.75rem;
+  z-index: 1000;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  color: #ffffff;
+  background: var(--teal-dark);
+  transform: translateY(-180%);
+}
+
+.lic-skip:focus {
+  transform: none;
+}
+
+/* Incomplete previews retain the native language list without dead links. */
+.licensing-page .language-menu-list a[aria-disabled="true"] {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.licensing-page .support-section:last-child {
+  border-bottom: 0;
+}
+
+.licensing-page .support-section h2,
+.licensing-page .support-section h3 {
+  scroll-margin-top: 5.5rem;
+}
+
+.licensing-page .support-section h3 {
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 540;
+  line-height: 1.3;
+}
+
+.licensing-page .support-section ul,
+.licensing-page .support-section ol {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.5rem 0 0.85rem;
+  padding-inline-start: 1.35rem;
+}
+
+.lic-lead {
+  color: var(--ink);
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+
+.lic-card {
+  margin: 1rem 0;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.lic-callout {
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--teal-dark);
+  border-radius: 8px;
+  background: var(--panel-soft);
+}
+
+.lic-callout-warn {
+  border-inline-start-color: #b45309;
+  background: #fdf8f0;
+}
+
+.lic-callout p:last-child,
+.lic-card p:last-child {
+  margin-bottom: 0;
+}
+
+.lic-target-note {
+  display: none;
+  margin: 0 0 1rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.lic-target-note:target {
+  display: block;
+}
+
+.licensing-page .support-section .lic-target-note p {
+  color: var(--ink);
+}
+
+.licensing-page .support-section .lic-target-note .lic-target-note-title {
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+}
+
+.lic-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.lic-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.lic-field label {
+  color: var(--ink);
+  font-size: 0.96rem;
+  font-weight: 520;
+}
+
+.lic-input {
+  width: 100%;
+  max-width: 28rem;
+  min-height: 2.85rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid #9eb0ac;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.lic-input::placeholder {
+  color: var(--muted);
+}
+
+.lic-input:focus-visible {
+  border-color: var(--teal-dark);
+  outline: 3px solid rgba(11, 127, 124, 0.35);
+  outline-offset: 1px;
+}
+
+.lic-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--ink);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.lic-checkbox input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+  accent-color: #12615f;
+  cursor: pointer;
+}
+
+.lic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0.85rem 0;
+}
+
+button.button {
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.3;
+  white-space: normal;
+  text-align: center;
+}
+
+a.button {
+  white-space: normal;
+  text-align: center;
+}
+
+.button-secondary {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: var(--panel-soft);
+  text-decoration: none;
+}
+
+.lic-hint,
+.lic-meta {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.lic-code {
+  display: inline-block;
+  padding: 0.08rem 0.38rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--panel-soft);
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.lic-toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.4rem 1.25rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lic-toc a {
+  display: inline-block;
+  padding-block: 0.2rem;
+  color: var(--teal-dark);
+  font-weight: 500;
+}
+
+.lic-toc a:hover,
+.lic-toc a:focus-visible {
+  text-decoration: underline;
+}
+
+.lic-facts {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.85rem 0;
+}
+
+.lic-facts div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.34fr) minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.lic-facts div:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.lic-facts dt {
+  color: var(--ink);
+  font-weight: 540;
+}
+
+.lic-facts dd {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 620px) {
+  .lic-card {
+    padding: 1rem;
+  }
+
+  .lic-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lic-actions .button {
+    width: 100%;
+  }
+
+  .lic-facts div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
+    </style>
+  </head>
+  <body class="support-page app-store-page deskhelper-appstore-page licensing-page">
+    <a class="lic-skip" href="#top">Přejít na obsah</a>
+    <header class="site-header" aria-label="Hlavní navigace">
+      <a class="brand" href="https://xintechllc.com/XHelpersPro/cs/" aria-label="Úvodní stránka XHelpers Pro">
+        <img src="../../assets/app-icon.png" alt="" width="34" height="34">
+        <span>XHelpers Pro</span>
+      </a>
+      <div class="header-actions">
+        <a class="header-cta" href="https://xintechllc.com/XHelpersPro/download/">Stáhnout pro Mac</a>
+<details class="language-menu">
+      <summary lang="cs" dir="ltr" aria-label="Vybrat jazyk, vybráno: Čeština"><span aria-hidden="true">🌐</span><span lang="cs" dir="ltr" class="nx-language-label">Čeština</span></summary>
+      <div lang="cs" class="language-menu-list" aria-label="Jazyk">
+        <a href="https://xintechllc.com/XHelpersPro/help/" lang="en">🇺🇸🇬🇧 English</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hans/help/" lang="zh-Hans">🇨🇳 简体中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hant/help/" lang="zh-Hant">🇹🇼🇭🇰 繁體中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/ja/help/" lang="ja">🇯🇵 日本語</a>
+        <a href="https://xintechllc.com/XHelpersPro/de/help/" lang="de">🇩🇪 Deutsch</a>
+        <a href="https://xintechllc.com/XHelpersPro/fr/help/" lang="fr">🇫🇷 Français</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/help/" lang="es">🇪🇸🇲🇽 Español</a>
+        <a href="https://xintechllc.com/XHelpersPro/ko/help/" lang="ko">🇰🇷 한국어</a>
+        <a href="https://xintechllc.com/XHelpersPro/pt-BR/help/" lang="pt-BR">🇧🇷 Português (Brasil)</a>
+        <a href="https://xintechllc.com/XHelpersPro/ru/help/" lang="ru">🇷🇺 Русский</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/help/" lang="it">🇮🇹 Italiano</a>
+        <a href="https://xintechllc.com/XHelpersPro/nl/help/" lang="nl">🇳🇱 Nederlands</a>
+        <a href="https://xintechllc.com/XHelpersPro/sv/help/" lang="sv">🇸🇪 Svenska</a>
+        <a href="https://xintechllc.com/XHelpersPro/da/help/" lang="da">🇩🇰 Dansk</a>
+        <a href="https://xintechllc.com/XHelpersPro/nb/help/" lang="nb">🇳🇴 Norsk Bokmål</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/help/" lang="fi">🇫🇮 Suomi</a>
+        <a href="https://xintechllc.com/XHelpersPro/pl/help/" lang="pl">🇵🇱 Polski</a>
+        <a href="https://xintechllc.com/XHelpersPro/tr/help/" lang="tr">🇹🇷 Türkçe</a>
+        <a href="https://xintechllc.com/XHelpersPro/ar/help/" lang="ar">🇸🇦🇪🇬 العربية</a>
+        <a href="https://xintechllc.com/XHelpersPro/th/help/" lang="th">🇹🇭 ไทย</a>
+        <a href="https://xintechllc.com/XHelpersPro/vi/help/" lang="vi">🇻🇳 Tiếng Việt</a>
+        <a href="https://xintechllc.com/XHelpersPro/id/help/" lang="id">🇮🇩 Bahasa Indonesia</a>
+        <a href="https://xintechllc.com/XHelpersPro/ms/help/" lang="ms">🇲🇾 Bahasa Melayu</a>
+        <a href="https://xintechllc.com/XHelpersPro/hi/help/" lang="hi">🇮🇳 हिन्दी</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/help/" lang="cs" aria-current="page">🇨🇿 Čeština</a>
+        <a href="https://xintechllc.com/XHelpersPro/uk/help/" lang="uk">🇺🇦 Українська</a>
+      </div>
+    </details>
+      </div>
+    </header>
+
+    <main id="top" tabindex="-1">
+      <div class="support-main">
+        <section class="support-section" id="overview">
+          <h1>Nápověda k licenci XHelpers Pro</h1>
+          <p class="lic-lead">Odpovědi na otázky k aktualizaci aplikace, obnovení klíčů, uvolnění Maců, zprávám o licenci, propojení s účtem Xin a žádostem týkajícím se e-mailové adresy.</p>
+          <nav aria-label="Témata nápovědy k licenci">
+            <ul class="lic-toc">
+              <li><a href="#update-to-keep-pro">Aktualizace pro zachování Pro</a></li>
+              <li><a href="#lost-key">Hledání ztraceného klíče</a></li>
+              <li><a href="#release-a-mac">Uvolnění Macu</a></li>
+              <li><a href="#license-ended">Když licence skončila</a></li>
+              <li><a href="#no-place">Všechny aktivace jsou využity</a></li>
+              <li><a href="#key-not-known">Licenční klíč nebyl nalezen</a></li>
+              <li><a href="#xin-account-link">Propojení s účtem Xin</a></li>
+              <li><a href="#change-or-erase-email">Vymazání nebo oprava e-mailové adresy</a></li>
+              <li><a href="#support">Kontaktování podpory</a></li>
+            </ul>
+          </nav>
+        </section>
+
+        <section class="support-section" id="update-to-keep-pro">
+          <h2>Aktualizace aplikace pro zachování Pro</h2>
+          <p>Lemon Squeezy ukončí provoz 31. března 2027 a spolu s ním skončí i jeho licenční služba. Aktualizace kontroluje vaši licenci u licenčního serveru společnosti Xintech LLC. Starší verze XHelpers Pro dál kontrolují licenci u Lemon Squeezy a po ukončení provozu Lemon Squeezy přestanou fungovat přibližně 7 dní po poslední úspěšné kontrole.</p>
+          <p>Vaše licence a licenční klíč zůstávají stejné. Nemusíte licenci kupovat znovu ani si zakládat účet Xin. Pokud je aplikace XHelpers Pro na tomto Macu již aktivována, nemusíte klíč zadávat znovu.</p>
+          <h3>Jak aktualizovat XHelpers Pro</h3>
+          <ol>
+            <li>Otevřete menu XHelpers Pro a zvolte <strong>Zkontrolovat aktualizace</strong>, nebo <a class="text-link" href="https://xintechllc.com/XHelpersPro/download/">stáhněte XHelpers Pro 1.0.46 nebo novější</a>.</li>
+            <li>Nainstalujte aktualizaci a otevřete XHelpers Pro s připojením k internetu. Aplikace provede kontrolu u licenčního serveru společnosti Xintech LLC pomocí klíče a aktivace, které jsou již uložené na vašem Macu.</li>
+          </ol>
+          <p>Pokud Pro na vašem Macu již nefunguje, nainstalujte aktualizaci a otevřete XHelpers Pro. Váš klíč je stále v Klíčence vašeho Macu, takže se Pro znovu zapne při první kontrole online.</p>
+          <p>Po aktivaci kontroluje XHelpers Pro vaši licenci přibližně každých 12 hodin. Bez připojení k internetu funguje až 7 dní od poslední platné kontroly, nikdy však po datu skončení licence s omezenou platností. Aktualizace, stažení a obnovení klíče nikdy nezávisí na aktivní licenci.</p>
+          <h3>Macy se systémem macOS 13</h3>
+          <p>macOS 13 již není podporován a tato aktualizace vyžaduje macOS 14 nebo novější. Macům se systémem macOS 13 se aktualizace nenabízí, takže tam Pro po ukončení provozu Lemon Squeezy přestane fungovat. Vaše licence zůstává platná: znovu bude fungovat, jakmile na Macu poběží macOS 14 nebo novější a aktualizujete XHelpers Pro.</p>
+        </section>
+
+        <section class="support-section" id="lost-key">
+          <h2>Hledání ztraceného licenčního klíče</h2>
+          <p>Otevřete <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/recover/">stránku pro obnovení klíče</a> a zadejte e-mailovou adresu přiřazenou k vaší licenci. Pokud jsou k této adrese evidovány licence, zašle společnost Xintech LLC e-mailem všechny licenční klíče k této adrese (včetně skončených licencí s uvedením důvodu) na adresu uloženou u každé licence.</p>
+          <ol>
+            <li>Otevřete na Macu menu XHelpers Pro a zvolte <strong>Spravovat licenci</strong>.</li>
+            <li>Vložte licenční klíč z e-mailu pro obnovení. Na velikosti písmen nezáleží.</li>
+            <li>Zvolte <strong>Aktivovat</strong>. Aktivace vyžaduje připojení k internetu.</li>
+          </ol>
+          <p>Klíče vydané společností Xintech LLC (například <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) vyžadují XHelpers Pro 1.0.46 nebo novější v systému macOS 14 nebo novějším.</p>
+          <p>Pokud už nemůžete číst e-maily na této adrese nebo jste nás požádali o její vymazání, viz níže <a class="text-link" href="#change-or-erase-email">vymazání nebo oprava e-mailové adresy</a>.</p>
+        </section>
+
+        <section class="support-section" id="release-a-mac">
+          <h2>Uvolnění Macu</h2>
+          <p>Místo pro aktivaci můžete uvolnit buď přímo na daném Macu, nebo na dálku ze stránky s Macy, na kterou vede odkaz v e-mailu pro obnovení.</p>
+          <h3>Přímo z daného Macu</h3>
+          <p>Otevřete v XHelpers Pro <strong>Spravovat licenci</strong> a zvolte <strong>Deaktivovat tento Mac…</strong>. Vyžaduje to připojení k internetu, aby společnost Xintech LLC zaznamenala uvolnění před odstraněním klíče z tohoto Macu.</p>
+          <h3>Ze stránky s Macy (pro jiný Mac nebo Mac, který už nemáte)</h3>
+          <ol>
+            <li>Zadejte svou e-mailovou adresu na <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/recover/">stránce pro obnovení klíče</a>.</li>
+            <li>Otevřete odkaz na stránku s Macy v e-mailu pro obnovení. Tento odkaz funguje 1 hodinu.</li>
+            <li>Stiskněte <strong>Show Macs</strong> a zobrazí se Macy u každé licence s touto e-mailovou adresou, včetně názvu každého Macu a data jeho poslední kontroly. U Macu, který chcete odebrat, stiskněte <strong>Release this Mac</strong>.</li>
+          </ol>
+          <p>Když Mac uvolníte ze stránky s Macy, Pro na něm přestane fungovat při jeho příští kontrole u licenčního serveru společnosti Xintech LLC. Jeho klíč zůstane na tomto Macu uložený a později můžete zvolit <strong>Aktivovat</strong> v části <strong>Spravovat licenci</strong> a znovu ho používat, pokud bude volné místo. <strong>Deaktivovat tento Mac…</strong> klíč z daného Macu odstraní, takže abyste tam mohli používat Pro, musíte ho zadat znovu.</p>
+          <p>Odkaz na stránku s Macy okamžitě přestane fungovat, pokud se e-mailová adresa licence změní nebo vymaže.</p>
+          <h3 id="automatic-takeover">Automatické převzetí neaktivních Maců</h3>
+          <p>Předpokládejme, že jsou při stisknutí <strong>Aktivovat</strong> na novém Macu obsazena všechna místa vaší licence. Společnost Xintech LLC nahradí Mac, který se nejdéle neozval, pokud se neohlásil déle než 90 dní. Pokud byla vaše e-mailová adresa z licence vymazána, nahradí tento Mac okamžitě.</p>
+          <p>U Macu, který se od přechodu neohlásil, se 90 dní počítá od 31. března 2027 nebo ode dne, kdy byl Mac přidán na licenční server společnosti Xintech LLC, podle toho, co nastane později. Když se aplikace XHelpers Pro znovu aktivuje sama, nikdy nezabere místo jiného Macu. To může jen stisknutí <strong>Aktivovat</strong>. Mac, který o své místo přišel, se může znovu aktivovat, jakmile bude volné místo.</p>
+        </section>
+
+        <section class="support-section" id="license-ended">
+          <h2>Když aplikace hlásí, že vaše licence skončila</h2>
+          <p>Když licence skončí, Pro na vašich Macích přestane fungovat při jejich příští kontrole a zobrazí se důvod. Váš klíč zůstane uložený a XHelpers Pro dál provádí kontrolu každých 12 hodin, aby se Pro automaticky znovu zapnulo, pokud bude dočasné blokování zrušeno.</p>
+
+          <h3 id="ended-refunded">Vrácení peněz</h3>
+          <p>Za objednávku této licence byly vráceny všechny peníze, což licenci trvale ukončuje. (Částečné vrácení peněz licenci neukončí.) Chcete-li XHelpers Pro znovu používat, <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/claim/">získejte licenci zdarma</a>, pokud na ni máte nárok, nebo si <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/buy/">kupte novou licenci</a>. Pokud se domníváte, že toto vrácení peněz bylo zaznamenáno omylem, napište na <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> a přiložte doklad o objednávce.</p>
+
+          <h3 id="ended-disabled">Zakázáno</h3>
+          <p>Licenci zakázal prodejce nebo ji zablokovala podpora společnosti Xintech LLC. Napište na <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>, abychom ji mohli prověřit. Nikdy nám neposílejte svůj licenční klíč e-mailem. Pokud bude blokování podporou zrušeno, Pro se znovu zapne při příští 12hodinové kontrole nebo když zvolíte <strong>Zkontrolovat licenci</strong> v části <strong>Spravovat licenci</strong>.</p>
+
+          <h3 id="ended-disputed">Rozporovaná platba</h3>
+          <p>U objednávky byl zahájen spor o platbu nebo zpětné zúčtování platby. Otevřený spor licenci po dobu přezkoumání pozastaví. Pokud je spor rozhodnut ve prospěch prodejce, pozastavení se zruší a Pro se znovu zapne při příští kontrole. Pokud je spor prohrán, licence trvale končí. Počkejte, až se otevřený spor vyřeší, nebo pokud potřebujete pomoc, napište na <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> s podrobnostmi o objednávce.</p>
+
+          <h3 id="ended-expired">Platnost vypršela</h3>
+          <p>Tato licence měla datum skončení a toto datum již uplynulo. Aplikace XHelpers Pro nefunguje po datu skončení licence, a to ani offline. Doživotní licence nemají datum skončení a jejich platnost nikdy nevyprší. Chcete-li Pro dál používat, <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/claim/">získejte doživotní licenci zdarma</a>, pokud na ni máte nárok, nebo si <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/buy/">kupte doživotní licenci</a> a poté nový klíč aktivujte v části <strong>Spravovat licenci</strong>.</p>
+
+          <h3 id="ended-wrong-app">Jiná aplikace</h3>
+          <p>Tento klíč patří k jinému produktu a tuto aplikaci neodemkne. XHelpers Pro přijímá pouze klíče XHelpers Pro (placené nebo bezplatné). Zkontrolujte, zda jste v části <strong>Spravovat licenci</strong> vložili správný klíč, nebo použijte <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/recover/">stránku pro obnovení klíče</a> a zobrazte si klíče registrované na vaši e-mailovou adresu.</p>
+        </section>
+
+        <section class="support-section" id="no-place">
+          <h2>Když aplikace hlásí, že jsou všechny aktivace využity</h2>
+          <p>Všechna místa pro aktivaci Maců, která vaše licence povoluje, jsou právě obsazena a žádný z těchto Maců se neozýval dost dlouho na to, aby mohl být automaticky nahrazen.</p>
+          <p>Pokud u tohoto Macu již proběhla platná kontrola, zachová si XHelpers Pro zbývající část svých 7 offline dní, zatímco uvolníte místo.</p>
+          <ol>
+            <li>Chcete-li uvolnit Mac, který už nepoužíváte, zvolte na něm <strong>Deaktivovat tento Mac…</strong> nebo si vyžádejte e-mail na <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/recover/">stránce pro obnovení klíče</a>. Pomocí odkazu na stránku s Macy z e-mailu pro obnovení, který platí 1 hodinu, uvolněte Mac na dálku.</li>
+            <li>Otevřete na tomto Macu <strong>Spravovat licenci</strong> a znovu zvolte <strong>Aktivovat</strong>.</li>
+          </ol>
+          <p>Pokud jste starý Mac ztratili a nemůžete použít stránku s Macy (například proto, že už tuto e-mailovou schránku nečtete), počkejte, až se neozve déle než 90 dní. Stisknutí <strong>Aktivovat</strong> na novém Macu ho pak automaticky nahradí. Viz výše <a class="text-link" href="#automatic-takeover">automatické převzetí neaktivních Maců</a>.</p>
+        </section>
+
+        <section class="support-section" id="key-not-known">
+          <h2>Když aplikace hlásí, že společnost Xintech nenašla váš klíč</h2>
+          <p>Licenční server společnosti Xintech LLC tento klíč nezná, nebo byl klíč nahrazen novějším klíčem.</p>
+          <p>Pokud u tohoto Macu již proběhla platná kontrola, zachová si XHelpers Pro zbývající část svých 7 offline dní, aby vás chybějící záznam hned neodřízl.</p>
+          <ol>
+            <li>Zkontrolujte překlepy a znovu vložte celý klíč v části <strong>Spravovat licenci</strong>. Na velikosti písmen nezáleží.</li>
+            <li>Pokud podpora nedávno změnila e-mailovou adresu vaší licence, vaše licence dostala nový klíč a starý klíč se už nepřijímá. Použijte <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/recover/">stránku pro obnovení klíče</a> a získejte aktuální klíč.</li>
+            <li>Ujistěte se, že používáte XHelpers Pro 1.0.46 nebo novější v systému macOS 14 nebo novějším. Klíče vydané společností Xintech LLC (například <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) ve starších verzích nefungují.</li>
+            <li>Pokud obnovení vaši licenci nenajde, napište na <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> a přiložte doklad o objednávce. U nákupu pošlete doklad o platbě. U bezplatného nároku uplatněného u společnosti Xintech LLC ukažte náš doručovací e-mail bez klíče. Nikdy nám neposílejte svůj licenční klíč e-mailem.</li>
+          </ol>
+          <p>XHelpers Pro 1.0.46 a novější přijímají pouze licenční klíče XHelpers Pro. Klíč pro jinou aplikaci, například DeskHelper Pro nebo DisplayHelper Pro, ji neodemkne.</p>
+        </section>
+
+        <section class="support-section" id="xin-account-link">
+          <h2>Propojení licence s účtem Xin</h2>
+          <p>Účet Xin je volitelný. Zkušební období na 14 dní můžete využít a XHelpers Pro na svém Macu aktivovat bez přihlášení. Propojení licence je potřeba jen pro serverové funkce, které ji využívají, například Synchronizaci poličky.</p>
+          <p>Pokud je vaše licence již propojena s vaším účtem Xin, vaše stávající propojení, měsíční příděl Synchronizace poličky a konec platnosti zůstanou beze změny. Znovu propojovat nemusíte.</p>
+          <div class="lic-callout">
+            <p><strong>Nejprve aktualizujte XHelpers Pro.</strong> Jakmile vyjde XHelpers Pro 1.0.46, musíte aplikaci aktualizovat, než budete moci propojit licenci s účtem Xin nebo obnovit propojení. Starší verze zobrazí obecnou zprávu „nepodařilo se propojit“. <a class="text-link" href="https://xintechllc.com/XHelpersPro/download/">Stáhněte XHelpers Pro 1.0.46 nebo novější</a> (macOS 14 nebo novější), ověřte, že je vaše licence na tomto Macu aktivní, a poté propojte nebo obnovte propojení z aplikace.</p>
+          </div>
+          <ul>
+            <li>Jedna licence se propojuje s jedním účtem Xin a jeden účet Xin s jednou licencí. Propojení vyžaduje aktuální klíč a aktivní aktivaci na tomto Macu.</li>
+            <li>Nákup, získání nebo obnovení licence ani její přechod z Lemon Squeezy nikdy nevytvoří ani nepřesune propojení s účtem Xin a záznamy účtů Xin neuchovávají váš licenční klíč.</li>
+            <li>Plné vrácení peněz nebo prohraný spor zastaví nová propojení a ukončí propojení, které bylo vytvořeno nebo obnoveno po vrácení peněz nebo po zahájení sporu.</li>
+          </ul>
+        </section>
+
+        <section class="support-section" id="change-or-erase-email">
+          <h2>Vymazání nebo oprava e-mailové adresy</h2>
+          <p>Společnost Xintech LLC používá e-mailovou adresu vaší licence pouze k potvrzování nároků a nákupů, k zajištění, aby každá adresa získala jen jednu bezplatnou licenci, k jejímu předání do pokladny Stripe, kde ji nelze změnit, k doručování a obnovení klíčů a k zasílání oznámení o přechodu z Lemon Squeezy.</p>
+
+          <h3>Vymazání e-mailové adresy a názvů Maců</h3>
+          <p>Na adrese <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> můžete požádat o vymazání své e-mailové adresy a názvů Maců ze záznamu vaší licence. Váš licenční klíč bude fungovat dál.</p>
+          <div class="lic-callout lic-callout-warn">
+            <p><strong>Než požádáte o vymazání, uložte si licenční klíč na bezpečné místo.</strong> Po vymazání e-mailové adresy už klíč nelze obnovit e-mailem a odkaz na stránku s Macy už e-mailem nedostanete. S dokladem o objednávce nebo nároku vám podpora může poslat odkaz pro potvrzení vaší e-mailové adresy. Potvrzovací stránka jednou zobrazí nový klíč.</p>
+          </div>
+          <p>Po vymazání už vaše licence nikdy neuloží e-mailovou adresu ani názvy Maců. Otevřené odkazy pro obnovení, odkazy na stránku s Macy a neodeslané e-maily okamžitě zanikají. Když je vaše licence plně obsazená, stisknutí <strong>Aktivovat</strong> na novém Macu zabere místo Macu, který se nejdéle neozval.</p>
+
+          <h3>Oprava nebo změna e-mailové adresy</h3>
+          <p>Pokud jste ztratili přístup ke své e-mailové schránce nebo jste při objednávce zadali chybnou e-mailovou adresu, napište na <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>. Podpora vyžaduje nezávislý doklad o objednávce nebo nároku, například doklad o platbě. Přihlášení k účtu Xin, samotné číslo objednávky ani samotná znalost licenčního klíče nestačí.</p>
+          <p>Podpora pošle na vaši novou e-mailovou adresu potvrzovací odkaz platný 24 hodin. Jakmile adresu potvrdíte, přidělí společnost Xintech LLC licenci nový licenční klíč zaslaný e-mailem na novou adresu a starý klíč už nikdy nebude přijat. Otevřené odkazy a neodeslané e-maily pro starou adresu okamžitě přestanou fungovat. Zadejte nový klíč jednou v části <strong>Spravovat licenci</strong> na každém ze svých Maců, aby si každý Mac zachoval své místo a propojení s účtem Xin.</p>
+        </section>
+
+        <section class="support-section" id="support">
+          <h2>Kontaktování podpory</h2>
+          <p>S licencí vám pomůžeme, když napíšete na <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>.</p>
+          <p>Nikdy nám e-mailem neposílejte svůj licenční klíč, heslo, přihlašovací kód ani export z Klíčenky. Podpora vás nikdy nepožádá o zaslání licenčního klíče.</p>
+          <p>Když píšete kvůli problému s licencí, uveďte:</p>
+          <ul>
+            <li>Co se stalo a přesné znění zprávy, kterou aplikace zobrazila.</li>
+            <li>Verzi systému macOS a verzi a číslo sestavení XHelpers Pro.</li>
+            <li>U změny e-mailové adresy nebo chybějící licence: nezávislý doklad o objednávce. U nákupu pošlete doklad o platbě, u bezplatného nároku uplatněného u společnosti Xintech LLC náš doručovací e-mail zobrazený bez klíče.</li>
+          </ul>
+          <p>S dalšími otázkami k aplikaci viz <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/support.html">Podpora XHelpers Pro</a> a <a class="text-link" href="https://xintechllc.com/XHelpersPro/cs/privacy.html">Zásady ochrany soukromí</a>.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Xintech LLC — XHelpers Pro</span>
+      <nav class="footer-links" aria-label="Zápatí">
+        <a href="https://xintechllc.com/XHelpersPro/cs/">Úvodní stránka</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/recover/">Obnovit klíč</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/support.html">Podpora</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/privacy.html">Soukromí</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/eula.html">EULA</a>
+      </nav>
+    </footer>
+  </body>
+</html>

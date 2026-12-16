@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>Aiuto licenza di XHelpers Pro</title>
+    <meta name="description" content="Aiuto per le licenze di XHelpers Pro: aggiornare per mantenere Pro, trovare chiavi perse, liberare Mac, messaggi sulla licenza, collegamenti all’account Xin e privacy dell’indirizzo email.">
+    <link rel="canonical" href="https://xintechllc.com/XHelpersPro/it/help/">
+    <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/help/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/help/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://xintechllc.com/XHelpersPro/zh-Hant/help/">
+    <link rel="alternate" hreflang="ja" href="https://xintechllc.com/XHelpersPro/ja/help/">
+    <link rel="alternate" hreflang="de" href="https://xintechllc.com/XHelpersPro/de/help/">
+    <link rel="alternate" hreflang="fr" href="https://xintechllc.com/XHelpersPro/fr/help/">
+    <link rel="alternate" hreflang="es" href="https://xintechllc.com/XHelpersPro/es/help/">
+    <link rel="alternate" hreflang="ko" href="https://xintechllc.com/XHelpersPro/ko/help/">
+    <link rel="alternate" hreflang="pt-BR" href="https://xintechllc.com/XHelpersPro/pt-BR/help/">
+    <link rel="alternate" hreflang="ru" href="https://xintechllc.com/XHelpersPro/ru/help/">
+    <link rel="alternate" hreflang="it" href="https://xintechllc.com/XHelpersPro/it/help/">
+    <link rel="alternate" hreflang="nl" href="https://xintechllc.com/XHelpersPro/nl/help/">
+    <link rel="alternate" hreflang="sv" href="https://xintechllc.com/XHelpersPro/sv/help/">
+    <link rel="alternate" hreflang="da" href="https://xintechllc.com/XHelpersPro/da/help/">
+    <link rel="alternate" hreflang="nb" href="https://xintechllc.com/XHelpersPro/nb/help/">
+    <link rel="alternate" hreflang="fi" href="https://xintechllc.com/XHelpersPro/fi/help/">
+    <link rel="alternate" hreflang="pl" href="https://xintechllc.com/XHelpersPro/pl/help/">
+    <link rel="alternate" hreflang="tr" href="https://xintechllc.com/XHelpersPro/tr/help/">
+    <link rel="alternate" hreflang="ar" href="https://xintechllc.com/XHelpersPro/ar/help/">
+    <link rel="alternate" hreflang="th" href="https://xintechllc.com/XHelpersPro/th/help/">
+    <link rel="alternate" hreflang="vi" href="https://xintechllc.com/XHelpersPro/vi/help/">
+    <link rel="alternate" hreflang="id" href="https://xintechllc.com/XHelpersPro/id/help/">
+    <link rel="alternate" hreflang="ms" href="https://xintechllc.com/XHelpersPro/ms/help/">
+    <link rel="alternate" hreflang="hi" href="https://xintechllc.com/XHelpersPro/hi/help/">
+    <link rel="alternate" hreflang="cs" href="https://xintechllc.com/XHelpersPro/cs/help/">
+    <link rel="alternate" hreflang="uk" href="https://xintechllc.com/XHelpersPro/uk/help/">
+    <link rel="alternate" hreflang="x-default" href="https://xintechllc.com/XHelpersPro/help/">
+    <link rel="icon" href="../../assets/app-icon.png" type="image/png">
+    <link rel="stylesheet" href="../../styles.css?v=20260917-auxiliary">
+    <style>
+/* Additive styles for XHelpers Pro licensing pages.
+   Layered after Websites/Sources/XHelpersPro/styles.css using its custom
+   properties so no edit to styles.css is required. Uses logical properties
+   for right-to-left (ar) and long-string localization safety. */
+
+.lic-skip {
+  position: fixed;
+  inset-inline-start: 1rem;
+  top: 0.75rem;
+  z-index: 1000;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  color: #ffffff;
+  background: var(--teal-dark);
+  transform: translateY(-180%);
+}
+
+.lic-skip:focus {
+  transform: none;
+}
+
+/* Incomplete previews retain the native language list without dead links. */
+.licensing-page .language-menu-list a[aria-disabled="true"] {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.licensing-page .support-section:last-child {
+  border-bottom: 0;
+}
+
+.licensing-page .support-section h2,
+.licensing-page .support-section h3 {
+  scroll-margin-top: 5.5rem;
+}
+
+.licensing-page .support-section h3 {
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 540;
+  line-height: 1.3;
+}
+
+.licensing-page .support-section ul,
+.licensing-page .support-section ol {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.5rem 0 0.85rem;
+  padding-inline-start: 1.35rem;
+}
+
+.lic-lead {
+  color: var(--ink);
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+
+.lic-card {
+  margin: 1rem 0;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.lic-callout {
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--teal-dark);
+  border-radius: 8px;
+  background: var(--panel-soft);
+}
+
+.lic-callout-warn {
+  border-inline-start-color: #b45309;
+  background: #fdf8f0;
+}
+
+.lic-callout p:last-child,
+.lic-card p:last-child {
+  margin-bottom: 0;
+}
+
+.lic-target-note {
+  display: none;
+  margin: 0 0 1rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.lic-target-note:target {
+  display: block;
+}
+
+.licensing-page .support-section .lic-target-note p {
+  color: var(--ink);
+}
+
+.licensing-page .support-section .lic-target-note .lic-target-note-title {
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+}
+
+.lic-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.lic-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.lic-field label {
+  color: var(--ink);
+  font-size: 0.96rem;
+  font-weight: 520;
+}
+
+.lic-input {
+  width: 100%;
+  max-width: 28rem;
+  min-height: 2.85rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid #9eb0ac;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.lic-input::placeholder {
+  color: var(--muted);
+}
+
+.lic-input:focus-visible {
+  border-color: var(--teal-dark);
+  outline: 3px solid rgba(11, 127, 124, 0.35);
+  outline-offset: 1px;
+}
+
+.lic-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--ink);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.lic-checkbox input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+  accent-color: #12615f;
+  cursor: pointer;
+}
+
+.lic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0.85rem 0;
+}
+
+button.button {
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.3;
+  white-space: normal;
+  text-align: center;
+}
+
+a.button {
+  white-space: normal;
+  text-align: center;
+}
+
+.button-secondary {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: var(--panel-soft);
+  text-decoration: none;
+}
+
+.lic-hint,
+.lic-meta {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.lic-code {
+  display: inline-block;
+  padding: 0.08rem 0.38rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--panel-soft);
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.lic-toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.4rem 1.25rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lic-toc a {
+  display: inline-block;
+  padding-block: 0.2rem;
+  color: var(--teal-dark);
+  font-weight: 500;
+}
+
+.lic-toc a:hover,
+.lic-toc a:focus-visible {
+  text-decoration: underline;
+}
+
+.lic-facts {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.85rem 0;
+}
+
+.lic-facts div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.34fr) minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.lic-facts div:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.lic-facts dt {
+  color: var(--ink);
+  font-weight: 540;
+}
+
+.lic-facts dd {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 620px) {
+  .lic-card {
+    padding: 1rem;
+  }
+
+  .lic-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lic-actions .button {
+    width: 100%;
+  }
+
+  .lic-facts div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
+    </style>
+  </head>
+  <body class="support-page app-store-page deskhelper-appstore-page licensing-page">
+    <a class="lic-skip" href="#top">Vai al contenuto</a>
+    <header class="site-header" aria-label="Navigazione principale">
+      <a class="brand" href="https://xintechllc.com/XHelpersPro/it/" aria-label="Pagina iniziale di XHelpers Pro">
+        <img src="../../assets/app-icon.png" alt="" width="34" height="34">
+        <span>XHelpers Pro</span>
+      </a>
+      <div class="header-actions">
+        <a class="header-cta" href="https://xintechllc.com/XHelpersPro/download/">Scarica per Mac</a>
+<details class="language-menu">
+      <summary lang="it" dir="ltr" aria-label="Scegli la lingua, selezione attuale: Italiano"><span aria-hidden="true">🌐</span><span lang="it" dir="ltr" class="nx-language-label">Italiano</span></summary>
+      <div lang="it" class="language-menu-list" aria-label="Lingua">
+        <a href="https://xintechllc.com/XHelpersPro/help/" lang="en">🇺🇸🇬🇧 English</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hans/help/" lang="zh-Hans">🇨🇳 简体中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hant/help/" lang="zh-Hant">🇹🇼🇭🇰 繁體中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/ja/help/" lang="ja">🇯🇵 日本語</a>
+        <a href="https://xintechllc.com/XHelpersPro/de/help/" lang="de">🇩🇪 Deutsch</a>
+        <a href="https://xintechllc.com/XHelpersPro/fr/help/" lang="fr">🇫🇷 Français</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/help/" lang="es">🇪🇸🇲🇽 Español</a>
+        <a href="https://xintechllc.com/XHelpersPro/ko/help/" lang="ko">🇰🇷 한국어</a>
+        <a href="https://xintechllc.com/XHelpersPro/pt-BR/help/" lang="pt-BR">🇧🇷 Português (Brasil)</a>
+        <a href="https://xintechllc.com/XHelpersPro/ru/help/" lang="ru">🇷🇺 Русский</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/help/" lang="it" aria-current="page">🇮🇹 Italiano</a>
+        <a href="https://xintechllc.com/XHelpersPro/nl/help/" lang="nl">🇳🇱 Nederlands</a>
+        <a href="https://xintechllc.com/XHelpersPro/sv/help/" lang="sv">🇸🇪 Svenska</a>
+        <a href="https://xintechllc.com/XHelpersPro/da/help/" lang="da">🇩🇰 Dansk</a>
+        <a href="https://xintechllc.com/XHelpersPro/nb/help/" lang="nb">🇳🇴 Norsk Bokmål</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/help/" lang="fi">🇫🇮 Suomi</a>
+        <a href="https://xintechllc.com/XHelpersPro/pl/help/" lang="pl">🇵🇱 Polski</a>
+        <a href="https://xintechllc.com/XHelpersPro/tr/help/" lang="tr">🇹🇷 Türkçe</a>
+        <a href="https://xintechllc.com/XHelpersPro/ar/help/" lang="ar">🇸🇦🇪🇬 العربية</a>
+        <a href="https://xintechllc.com/XHelpersPro/th/help/" lang="th">🇹🇭 ไทย</a>
+        <a href="https://xintechllc.com/XHelpersPro/vi/help/" lang="vi">🇻🇳 Tiếng Việt</a>
+        <a href="https://xintechllc.com/XHelpersPro/id/help/" lang="id">🇮🇩 Bahasa Indonesia</a>
+        <a href="https://xintechllc.com/XHelpersPro/ms/help/" lang="ms">🇲🇾 Bahasa Melayu</a>
+        <a href="https://xintechllc.com/XHelpersPro/hi/help/" lang="hi">🇮🇳 हिन्दी</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/help/" lang="cs">🇨🇿 Čeština</a>
+        <a href="https://xintechllc.com/XHelpersPro/uk/help/" lang="uk">🇺🇦 Українська</a>
+      </div>
+    </details>
+      </div>
+    </header>
+
+    <main id="top" tabindex="-1">
+      <div class="support-main">
+        <section class="support-section" id="overview">
+          <h1>Aiuto licenza di XHelpers Pro</h1>
+          <p class="lic-lead">Risposte sull’aggiornamento dell’app, sul recupero delle chiavi, sulla liberazione dei Mac, sui messaggi della licenza, sui collegamenti all’account Xin e sulle richieste relative all’indirizzo email.</p>
+          <nav aria-label="Argomenti dell’aiuto per la licenza">
+            <ul class="lic-toc">
+              <li><a href="#update-to-keep-pro">Aggiornare per mantenere Pro</a></li>
+              <li><a href="#lost-key">Trovare una chiave persa</a></li>
+              <li><a href="#release-a-mac">Liberare un Mac</a></li>
+              <li><a href="#license-ended">Quando una licenza è terminata</a></li>
+              <li><a href="#no-place">Tutte le attivazioni in uso</a></li>
+              <li><a href="#key-not-known">Chiave di licenza non trovata</a></li>
+              <li><a href="#xin-account-link">Collegamento all’account Xin</a></li>
+              <li><a href="#change-or-erase-email">Cancellare o correggere il tuo indirizzo email</a></li>
+              <li><a href="#support">Contattare l’assistenza</a></li>
+            </ul>
+          </nav>
+        </section>
+
+        <section class="support-section" id="update-to-keep-pro">
+          <h2>Aggiornare l’app per mantenere Pro</h2>
+          <p>Lemon Squeezy chiude il 31 marzo 2027 e con la chiusura si interrompe anche il suo servizio licenze. L’aggiornamento verifica la tua licenza con il server delle licenze di Xintech LLC. Le versioni precedenti di XHelpers Pro continuano a effettuare il controllo con Lemon Squeezy e, dopo la chiusura di Lemon Squeezy, smettono di funzionare circa 7 giorni dopo l’ultimo controllo riuscito.</p>
+          <p>La tua licenza e la tua chiave di licenza restano le stesse. Non devi acquistare di nuovo né creare un account Xin. Se XHelpers Pro è già attivato su questo Mac, non devi inserire di nuovo la chiave.</p>
+          <h3>Come aggiornare XHelpers Pro</h3>
+          <ol>
+            <li>Apri il menu XHelpers Pro e scegli <strong>Controlla aggiornamenti</strong>, oppure <a class="text-link" href="https://xintechllc.com/XHelpersPro/download/">scarica XHelpers Pro 1.0.46 o versioni successive</a>.</li>
+            <li>Installa l’aggiornamento e apri XHelpers Pro con il Mac connesso a Internet. L’app effettua il controllo con il server delle licenze di Xintech LLC usando la chiave e l’attivazione già salvate sul tuo Mac.</li>
+          </ol>
+          <p>Se Pro ha già smesso di funzionare sul tuo Mac, installa l’aggiornamento e apri XHelpers Pro. La tua chiave è ancora nel portachiavi del tuo Mac, quindi Pro si riattiva al primo controllo online.</p>
+          <p>Dopo l’attivazione, XHelpers Pro controlla la tua licenza circa ogni 12 ore. Funziona offline fino a 7 giorni dopo l’ultimo controllo valido, ma mai oltre la data di fine di una licenza con scadenza. L’aggiornamento, il download e il recupero di una chiave non dipendono mai da una licenza attiva.</p>
+          <h3>Mac con macOS 13</h3>
+          <p>macOS 13 non è più supportato e questo aggiornamento richiede macOS 14 o versioni successive. Ai Mac con macOS 13 l’aggiornamento non viene proposto, quindi su quei Mac Pro smette di funzionare dopo la chiusura di Lemon Squeezy. La tua licenza resta valida: torna a funzionare quando il Mac esegue macOS 14 o versioni successive e aggiorni XHelpers Pro.</p>
+        </section>
+
+        <section class="support-section" id="lost-key">
+          <h2>Trovare una chiave di licenza persa</h2>
+          <p>Apri la <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/recover/">pagina di recupero della chiave</a> e inserisci l’indirizzo email associato alla tua licenza. Se a quell’indirizzo corrispondono licenze registrate, Xintech LLC invia via email ogni chiave di licenza associata a quell’indirizzo (incluse le licenze terminate, con il relativo motivo) all’indirizzo registrato su ciascuna licenza.</p>
+          <ol>
+            <li>Apri il menu XHelpers Pro sul tuo Mac e scegli <strong>Gestisci licenza</strong>.</li>
+            <li>Incolla la chiave di licenza presa dall’email di recupero. Maiuscole e minuscole non contano.</li>
+            <li>Scegli <strong>Attiva</strong>. L’attivazione richiede una connessione a Internet.</li>
+          </ol>
+          <p>Le chiavi emesse da Xintech LLC (ad esempio <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) richiedono XHelpers Pro 1.0.46 o versioni successive su macOS 14 o versioni successive.</p>
+          <p>Se non puoi più leggere quell’indirizzo email o ci hai chiesto di cancellarlo, vedi <a class="text-link" href="#change-or-erase-email">cancellare o correggere il tuo indirizzo email</a> qui sotto.</p>
+        </section>
+
+        <section class="support-section" id="release-a-mac">
+          <h2>Liberare un Mac</h2>
+          <p>Puoi liberare un posto di attivazione da quel Mac oppure a distanza dalla pagina dei Mac, il cui link si trova in un’email di recupero.</p>
+          <h3>Dal Mac stesso</h3>
+          <p>Apri <strong>Gestisci licenza</strong> in XHelpers Pro e scegli <strong>Disattiva questo Mac…</strong>. Serve una connessione a Internet, in modo che Xintech LLC registri la liberazione prima di rimuovere la chiave da questo Mac.</p>
+          <h3>Dalla pagina dei Mac (per un altro Mac o un Mac che non hai più)</h3>
+          <ol>
+            <li>Inserisci il tuo indirizzo email nella <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/recover/">pagina di recupero della chiave</a>.</li>
+            <li>Apri il link alla pagina dei Mac nell’email di recupero. Quel link funziona per 1 ora.</li>
+            <li>Premi <strong>Show Macs</strong> per vedere i Mac di ogni licenza associata a quell’indirizzo email, con il nome di ciascun Mac e la data dell’ultimo controllo. Premi <strong>Release this Mac</strong> accanto al Mac che vuoi rimuovere.</li>
+          </ol>
+          <p>Quando liberi un Mac dalla pagina dei Mac, Pro smette di funzionare su quel Mac al suo successivo controllo con il server delle licenze di Xintech LLC. La sua chiave resta salvata su quel Mac e in seguito puoi scegliere <strong>Attiva</strong> in <strong>Gestisci licenza</strong> per usarla di nuovo, se c’è un posto libero. <strong>Disattiva questo Mac…</strong> rimuove la chiave da quel Mac, quindi per usare Pro lì devi inserirla di nuovo.</p>
+          <p>Un link alla pagina dei Mac smette subito di funzionare se l’indirizzo email della licenza viene modificato o cancellato.</p>
+          <h3 id="automatic-takeover">Sostituzione automatica dei Mac inattivi</h3>
+          <p>Supponiamo che tutti i posti della tua licenza siano occupati quando premi <strong>Attiva</strong> su un nuovo Mac. Xintech LLC sostituisce il Mac rimasto in silenzio più a lungo, se non ha effettuato il controllo da più di 90 giorni. Se il tuo indirizzo email è stato cancellato dalla licenza, sostituisce quel Mac immediatamente.</p>
+          <p>Per un Mac che non ha effettuato il controllo dal trasferimento, i 90 giorni si contano dal 31 marzo 2027 o dal giorno in cui il Mac è stato aggiunto al server delle licenze di Xintech LLC, a seconda di quale data sia successiva. Quando XHelpers Pro si riattiva da solo, non prende mai il posto di un altro Mac. Può farlo solo la pressione di <strong>Attiva</strong>. Un Mac che ha perso il suo posto può riattivarsi quando c’è un posto libero.</p>
+        </section>
+
+        <section class="support-section" id="license-ended">
+          <h2>Quando l’app dice che la tua licenza è terminata</h2>
+          <p>Quando una licenza termina, Pro smette di funzionare sui tuoi Mac al loro controllo successivo e mostra il motivo. La tua chiave resta salvata e XHelpers Pro continua a effettuare il controllo ogni 12 ore, così Pro si riattiva automaticamente se un blocco temporaneo viene revocato.</p>
+
+          <h3 id="ended-refunded">Rimborsata</h3>
+          <p>L’ordine di questa licenza è stato rimborsato completamente, il che termina la licenza in modo definitivo. (Un rimborso parziale non termina una licenza.) Per usare di nuovo XHelpers Pro, <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/claim/">riscatta una licenza gratuita</a> se ne hai diritto oppure <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/buy/">acquista una nuova licenza</a>. Se pensi che questo rimborso sia stato registrato per errore, invia un’email a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> con una prova del tuo ordine.</p>
+
+          <h3 id="ended-disabled">Disabilitata</h3>
+          <p>La licenza è stata disabilitata dal venditore o bloccata dall’assistenza di Xintech LLC. Invia un’email a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> perché possiamo esaminarla. Non inviarci mai via email la tua chiave di licenza. Se un blocco dell’assistenza viene revocato, Pro si riattiva al successivo controllo, che avviene ogni 12 ore, o quando scegli <strong>Verifica licenza</strong> in <strong>Gestisci licenza</strong>.</p>
+
+          <h3 id="ended-disputed">Contestata</h3>
+          <p>Sull’ordine è stata aperta una contestazione del pagamento o uno storno di addebito. Una contestazione aperta sospende la licenza durante la revisione. Se la contestazione viene decisa a favore del venditore, la sospensione viene revocata e Pro si riattiva al controllo successivo. Se la contestazione viene persa, la licenza termina in modo definitivo. Attendi che la contestazione aperta si concluda oppure invia un’email a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> con i dettagli del tuo ordine se hai bisogno di aiuto.</p>
+
+          <h3 id="ended-expired">Scaduta</h3>
+          <p>Questa licenza aveva una data di fine e quella data è passata. XHelpers Pro non funziona oltre la data di fine di una licenza, nemmeno offline. Le licenze a vita non hanno una data di fine e non scadono mai. Per continuare a usare Pro, <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/claim/">riscatta una licenza gratuita a vita</a> se ne hai diritto oppure <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/buy/">acquista una licenza a vita</a>, quindi attiva la nuova chiave in <strong>Gestisci licenza</strong>.</p>
+
+          <h3 id="ended-wrong-app">App sbagliata</h3>
+          <p>Questa chiave appartiene a un altro prodotto e non sblocca questa app. XHelpers Pro accetta solo chiavi di XHelpers Pro (a pagamento o gratuite). Verifica di aver incollato la chiave giusta in <strong>Gestisci licenza</strong> oppure usa la <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/recover/">pagina di recupero della chiave</a> per ottenere l’elenco delle chiavi registrate al tuo indirizzo email.</p>
+        </section>
+
+        <section class="support-section" id="no-place">
+          <h2>Quando l’app dice che tutte le attivazioni sono in uso</h2>
+          <p>Tutti i posti di attivazione per Mac consentiti dalla tua licenza sono attualmente in uso e nessuno di quei Mac è rimasto in silenzio abbastanza a lungo da essere sostituito automaticamente.</p>
+          <p>Se questo Mac aveva già un controllo valido, XHelpers Pro conserva quanto resta dei suoi 7 giorni offline mentre liberi un posto.</p>
+          <ol>
+            <li>Per liberare un Mac che non usi più, scegli <strong>Disattiva questo Mac…</strong> su quel Mac oppure richiedi un’email dalla <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/recover/">pagina di recupero della chiave</a>. Usa il link alla pagina dei Mac, valido 1 ora, contenuto nell’email di recupero per liberare il Mac a distanza.</li>
+            <li>Apri <strong>Gestisci licenza</strong> su questo Mac e scegli di nuovo <strong>Attiva</strong>.</li>
+          </ol>
+          <p>Se un vecchio Mac è andato perso e non puoi usare la pagina dei Mac (ad esempio perché non leggi più quella casella di posta), attendi che sia rimasto in silenzio per più di 90 giorni. A quel punto, premendo <strong>Attiva</strong> sul tuo nuovo Mac, il vecchio Mac viene sostituito automaticamente. Vedi <a class="text-link" href="#automatic-takeover">sostituzione automatica dei Mac inattivi</a> più sopra.</p>
+        </section>
+
+        <section class="support-section" id="key-not-known">
+          <h2>Quando l’app dice che Xintech non ha trovato la tua chiave</h2>
+          <p>Il server delle licenze di Xintech LLC non riconosce questa chiave, oppure la chiave è stata sostituita da una chiave più recente.</p>
+          <p>Se questo Mac aveva già un controllo valido, XHelpers Pro conserva quanto resta dei suoi 7 giorni offline, così un record mancante non ti blocca subito.</p>
+          <ol>
+            <li>Controlla che non ci siano errori di battitura e incolla di nuovo la chiave completa in <strong>Gestisci licenza</strong>. Maiuscole e minuscole non contano.</li>
+            <li>Se l’assistenza ha modificato di recente l’indirizzo email della tua licenza, la tua licenza ha ricevuto una nuova chiave e la vecchia chiave non viene più accettata. Usa la <a class="text-link" href="https://xintechllc.com/XHelpersPro/it/recover/">pagina di recupero della chiave</a> per ottenere la chiave attuale.</li>
+            <li>Assicurati di usare XHelpers Pro 1.0.46 o versioni successive su macOS 14 o versioni successive. Le chiavi emesse da Xintech LLC (ad esempio <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) non funzionano nelle versioni precedenti.</li>
+            <li>Se il recupero non trova la tua licenza, invia un’email a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> con una prova del tuo ordine. Per un acquisto, invia una prova di pagamento. Per un riscatto gratuito di Xintech LLC, mostra la nostra email di consegna senza la chiave. Non inviarci mai via email la tua chiave di licenza.</li>
+          </ol>
+          <p>XHelpers Pro 1.0.46 e versioni successive accettano solo chiavi di licenza di XHelpers Pro. Una chiave per un’altra app, come DeskHelper Pro o DisplayHelper Pro, non lo sblocca.</p>
+        </section>
+
+        <section class="support-section" id="xin-account-link">
+          <h2>Collegare la tua licenza a un account Xin</h2>
+          <p>Un account Xin è facoltativo. Puoi usare la prova di 14 giorni e attivare XHelpers Pro sul tuo Mac senza accedere. Collegare la tua licenza serve solo per le funzioni basate sul server che la usano, come Sincronizzazione vassoio.</p>
+          <p>Se la tua licenza è già collegata al tuo account Xin, il tuo collegamento esistente, la quota mensile di Sincronizzazione vassoio e la scadenza restano invariati. Non devi collegarla di nuovo.</p>
+          <div class="lic-callout">
+            <p><strong>Aggiorna prima XHelpers Pro.</strong> Una volta uscito XHelpers Pro 1.0.46, devi aggiornare prima di poter collegare una licenza a un account Xin o rinnovare il collegamento. Le versioni precedenti mostrano un generico messaggio “impossibile collegare”. <a class="text-link" href="https://xintechllc.com/XHelpersPro/download/">Scarica XHelpers Pro 1.0.46 o versioni successive</a> (macOS 14 o versioni successive), verifica che la tua licenza sia attiva su questo Mac, quindi collega o rinnova dall’app.</p>
+          </div>
+          <ul>
+            <li>Una licenza si collega a un solo account Xin e un account Xin si collega a una sola licenza. Il collegamento richiede la chiave attuale e un’attivazione attiva su questo Mac.</li>
+            <li>L’acquisto, il riscatto o il recupero di una licenza, così come il suo trasferimento da Lemon Squeezy, non creano né spostano mai un collegamento Xin, e i record dell’account Xin non conservano la tua chiave di licenza.</li>
+            <li>Un rimborso completo o una contestazione persa bloccano i nuovi collegamenti e terminano un collegamento creato o rinnovato dopo il rimborso o dopo l’apertura della contestazione.</li>
+          </ul>
+        </section>
+
+        <section class="support-section" id="change-or-erase-email">
+          <h2>Cancellare o correggere il tuo indirizzo email</h2>
+          <p>Xintech LLC usa l’indirizzo email della tua licenza solo per confermare riscatti e acquisti, garantire che ogni indirizzo riceva una sola licenza gratuita, inviarlo al checkout di Stripe, dove non può essere modificato, consegnare e recuperare le chiavi e inviare comunicazioni sul trasferimento da Lemon Squeezy.</p>
+
+          <h3>Cancellare il tuo indirizzo email e i nomi dei Mac</h3>
+          <p>Puoi chiedere a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> di cancellare il tuo indirizzo email e i nomi dei Mac dal record della tua licenza. La tua chiave di licenza continua a funzionare.</p>
+          <div class="lic-callout lic-callout-warn">
+            <p><strong>Prima di chiedere la cancellazione, salva la tua chiave di licenza in un luogo sicuro.</strong> Una volta cancellato il tuo indirizzo email, la tua chiave non può più essere recuperata via email e non puoi più ricevere via email un link alla pagina dei Mac. Con una prova del tuo ordine o del tuo riscatto, l’assistenza può inviarti un link per confermare il tuo indirizzo email. La pagina di conferma mostra una nuova chiave una sola volta.</p>
+          </div>
+          <p>Dopo la cancellazione, la tua licenza non conserva mai più un indirizzo email né nomi di Mac. I link di recupero ancora validi, i link alla pagina dei Mac e le email non ancora inviate cessano subito. Quando la tua licenza è al completo, premendo <strong>Attiva</strong> su un nuovo Mac, questo prende il posto del Mac rimasto in silenzio più a lungo.</p>
+
+          <h3>Correggere o modificare il tuo indirizzo email</h3>
+          <p>Se hai perso l’accesso alla tua casella di posta o hai digitato un indirizzo email sbagliato durante l’ordine, invia un’email a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>. L’assistenza richiede una prova indipendente del tuo ordine o del tuo riscatto, ad esempio una prova di pagamento. Un accesso all’account Xin, il solo numero d’ordine o la sola conoscenza della chiave di licenza non bastano.</p>
+          <p>L’assistenza invia un link di conferma valido 24 ore al tuo nuovo indirizzo email. Dopo la conferma, Xintech LLC assegna alla licenza una nuova chiave di licenza inviata via email al nuovo indirizzo, e la vecchia chiave non viene mai più accettata. I link ancora validi e le email non ancora inviate per il vecchio indirizzo smettono subito di funzionare. Inserisci una volta la nuova chiave in <strong>Gestisci licenza</strong> su ciascuno dei tuoi Mac per mantenere il posto di ogni Mac e il suo collegamento Xin.</p>
+        </section>
+
+        <section class="support-section" id="support">
+          <h2>Contattare l’assistenza</h2>
+          <p>Per assistenza sulla licenza, invia un’email a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a>.</p>
+          <p>Non inviarci mai via email la tua chiave di licenza, la tua password, un codice di accesso o un’esportazione del portachiavi. L’assistenza non ti chiede mai di inviare una chiave di licenza.</p>
+          <p>Quando scrivi per un problema di licenza, includi:</p>
+          <ul>
+            <li>Cosa è successo e il messaggio esatto mostrato dall’app.</li>
+            <li>La tua versione di macOS e la versione e il numero di build di XHelpers Pro.</li>
+            <li>Per una modifica dell’indirizzo email o una licenza mancante: una prova indipendente dell’ordine. Invia una prova di pagamento per un acquisto, oppure la nostra email di consegna mostrata senza la chiave per un riscatto gratuito di Xintech LLC.</li>
+          </ul>
+          <p>Per altre domande sull’app, consulta l’<a class="text-link" href="https://xintechllc.com/XHelpersPro/it/support.html">Assistenza di XHelpers Pro</a> e l’<a class="text-link" href="https://xintechllc.com/XHelpersPro/it/privacy.html">Informativa sulla privacy</a>.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Xintech LLC — XHelpers Pro</span>
+      <nav class="footer-links" aria-label="Piè di pagina">
+        <a href="https://xintechllc.com/XHelpersPro/it/">Home</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/recover/">Recupera chiave</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/support.html">Assistenza</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/privacy.html">Privacy</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/eula.html">EULA</a>
+      </nav>
+    </footer>
+  </body>
+</html>

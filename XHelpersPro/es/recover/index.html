@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>Recupera tu clave de licencia de XHelpers Pro</title>
+    <meta name="description" content="Recupera tus claves de licencia de XHelpers Pro por correo electrónico y recibe un enlace válido durante 1 hora para liberar un Mac.">
+    <link rel="canonical" href="https://xintechllc.com/XHelpersPro/es/recover/">
+    <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/recover/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/recover/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://xintechllc.com/XHelpersPro/zh-Hant/recover/">
+    <link rel="alternate" hreflang="ja" href="https://xintechllc.com/XHelpersPro/ja/recover/">
+    <link rel="alternate" hreflang="de" href="https://xintechllc.com/XHelpersPro/de/recover/">
+    <link rel="alternate" hreflang="fr" href="https://xintechllc.com/XHelpersPro/fr/recover/">
+    <link rel="alternate" hreflang="es" href="https://xintechllc.com/XHelpersPro/es/recover/">
+    <link rel="alternate" hreflang="ko" href="https://xintechllc.com/XHelpersPro/ko/recover/">
+    <link rel="alternate" hreflang="pt-BR" href="https://xintechllc.com/XHelpersPro/pt-BR/recover/">
+    <link rel="alternate" hreflang="ru" href="https://xintechllc.com/XHelpersPro/ru/recover/">
+    <link rel="alternate" hreflang="it" href="https://xintechllc.com/XHelpersPro/it/recover/">
+    <link rel="alternate" hreflang="nl" href="https://xintechllc.com/XHelpersPro/nl/recover/">
+    <link rel="alternate" hreflang="sv" href="https://xintechllc.com/XHelpersPro/sv/recover/">
+    <link rel="alternate" hreflang="da" href="https://xintechllc.com/XHelpersPro/da/recover/">
+    <link rel="alternate" hreflang="nb" href="https://xintechllc.com/XHelpersPro/nb/recover/">
+    <link rel="alternate" hreflang="fi" href="https://xintechllc.com/XHelpersPro/fi/recover/">
+    <link rel="alternate" hreflang="pl" href="https://xintechllc.com/XHelpersPro/pl/recover/">
+    <link rel="alternate" hreflang="tr" href="https://xintechllc.com/XHelpersPro/tr/recover/">
+    <link rel="alternate" hreflang="ar" href="https://xintechllc.com/XHelpersPro/ar/recover/">
+    <link rel="alternate" hreflang="th" href="https://xintechllc.com/XHelpersPro/th/recover/">
+    <link rel="alternate" hreflang="vi" href="https://xintechllc.com/XHelpersPro/vi/recover/">
+    <link rel="alternate" hreflang="id" href="https://xintechllc.com/XHelpersPro/id/recover/">
+    <link rel="alternate" hreflang="ms" href="https://xintechllc.com/XHelpersPro/ms/recover/">
+    <link rel="alternate" hreflang="hi" href="https://xintechllc.com/XHelpersPro/hi/recover/">
+    <link rel="alternate" hreflang="cs" href="https://xintechllc.com/XHelpersPro/cs/recover/">
+    <link rel="alternate" hreflang="uk" href="https://xintechllc.com/XHelpersPro/uk/recover/">
+    <link rel="alternate" hreflang="x-default" href="https://xintechllc.com/XHelpersPro/recover/">
+    <link rel="icon" href="../../assets/app-icon.png" type="image/png">
+    <link rel="stylesheet" href="../../styles.css?v=20260917-auxiliary">
+    <style>
+/* Additive styles for XHelpers Pro licensing pages.
+   Layered after Websites/Sources/XHelpersPro/styles.css using its custom
+   properties so no edit to styles.css is required. Uses logical properties
+   for right-to-left (ar) and long-string localization safety. */
+
+.lic-skip {
+  position: fixed;
+  inset-inline-start: 1rem;
+  top: 0.75rem;
+  z-index: 1000;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  color: #ffffff;
+  background: var(--teal-dark);
+  transform: translateY(-180%);
+}
+
+.lic-skip:focus {
+  transform: none;
+}
+
+/* Incomplete previews retain the native language list without dead links. */
+.licensing-page .language-menu-list a[aria-disabled="true"] {
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.licensing-page .support-section:last-child {
+  border-bottom: 0;
+}
+
+.licensing-page .support-section h2,
+.licensing-page .support-section h3 {
+  scroll-margin-top: 5.5rem;
+}
+
+.licensing-page .support-section h3 {
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 540;
+  line-height: 1.3;
+}
+
+.licensing-page .support-section ul,
+.licensing-page .support-section ol {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.5rem 0 0.85rem;
+  padding-inline-start: 1.35rem;
+}
+
+.lic-lead {
+  color: var(--ink);
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+
+.lic-card {
+  margin: 1rem 0;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.lic-callout {
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--teal-dark);
+  border-radius: 8px;
+  background: var(--panel-soft);
+}
+
+.lic-callout-warn {
+  border-inline-start-color: #b45309;
+  background: #fdf8f0;
+}
+
+.lic-callout p:last-child,
+.lic-card p:last-child {
+  margin-bottom: 0;
+}
+
+.lic-target-note {
+  display: none;
+  margin: 0 0 1rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.lic-target-note:target {
+  display: block;
+}
+
+.licensing-page .support-section .lic-target-note p {
+  color: var(--ink);
+}
+
+.licensing-page .support-section .lic-target-note .lic-target-note-title {
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+}
+
+.lic-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.lic-field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.lic-field label {
+  color: var(--ink);
+  font-size: 0.96rem;
+  font-weight: 520;
+}
+
+.lic-input {
+  width: 100%;
+  max-width: 28rem;
+  min-height: 2.85rem;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid #9eb0ac;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.lic-input::placeholder {
+  color: var(--muted);
+}
+
+.lic-input:focus-visible {
+  border-color: var(--teal-dark);
+  outline: 3px solid rgba(11, 127, 124, 0.35);
+  outline-offset: 1px;
+}
+
+.lic-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: var(--ink);
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.lic-checkbox input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-top: 0.15rem;
+  accent-color: #12615f;
+  cursor: pointer;
+}
+
+.lic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0.85rem 0;
+}
+
+button.button {
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.3;
+  white-space: normal;
+  text-align: center;
+}
+
+a.button {
+  white-space: normal;
+  text-align: center;
+}
+
+.button-secondary {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: var(--panel-soft);
+  text-decoration: none;
+}
+
+.lic-hint,
+.lic-meta {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.lic-code {
+  display: inline-block;
+  padding: 0.08rem 0.38rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--panel-soft);
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.lic-toc {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.4rem 1.25rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lic-toc a {
+  display: inline-block;
+  padding-block: 0.2rem;
+  color: var(--teal-dark);
+  font-weight: 500;
+}
+
+.lic-toc a:hover,
+.lic-toc a:focus-visible {
+  text-decoration: underline;
+}
+
+.lic-facts {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.85rem 0;
+}
+
+.lic-facts div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.34fr) minmax(0, 1fr);
+  gap: 0.5rem 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.lic-facts div:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.lic-facts dt {
+  color: var(--ink);
+  font-weight: 540;
+}
+
+.lic-facts dd {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 620px) {
+  .lic-card {
+    padding: 1rem;
+  }
+
+  .lic-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lic-actions .button {
+    width: 100%;
+  }
+
+  .lic-facts div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+}
+
+    </style>
+  </head>
+  <body class="support-page app-store-page deskhelper-appstore-page licensing-page">
+    <a class="lic-skip" href="#top">Saltar al contenido</a>
+    <header class="site-header" aria-label="Navegación principal">
+      <a class="brand" href="https://xintechllc.com/XHelpersPro/es/" aria-label="Inicio de XHelpers Pro">
+        <img src="../../assets/app-icon.png" alt="" width="34" height="34">
+        <span>XHelpers Pro</span>
+      </a>
+      <div class="header-actions">
+        <a class="header-cta" href="https://xintechllc.com/XHelpersPro/download/">Descargar para Mac</a>
+<details class="language-menu">
+      <summary lang="es" dir="ltr" aria-label="Elegir idioma, Español seleccionado"><span aria-hidden="true">🌐</span><span lang="es" dir="ltr" class="nx-language-label">Español</span></summary>
+      <div lang="es" class="language-menu-list" aria-label="Idioma">
+        <a href="https://xintechllc.com/XHelpersPro/recover/" lang="en">🇺🇸🇬🇧 English</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hans/recover/" lang="zh-Hans">🇨🇳 简体中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/zh-Hant/recover/" lang="zh-Hant">🇹🇼🇭🇰 繁體中文</a>
+        <a href="https://xintechllc.com/XHelpersPro/ja/recover/" lang="ja">🇯🇵 日本語</a>
+        <a href="https://xintechllc.com/XHelpersPro/de/recover/" lang="de">🇩🇪 Deutsch</a>
+        <a href="https://xintechllc.com/XHelpersPro/fr/recover/" lang="fr">🇫🇷 Français</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/recover/" lang="es" aria-current="page">🇪🇸🇲🇽 Español</a>
+        <a href="https://xintechllc.com/XHelpersPro/ko/recover/" lang="ko">🇰🇷 한국어</a>
+        <a href="https://xintechllc.com/XHelpersPro/pt-BR/recover/" lang="pt-BR">🇧🇷 Português (Brasil)</a>
+        <a href="https://xintechllc.com/XHelpersPro/ru/recover/" lang="ru">🇷🇺 Русский</a>
+        <a href="https://xintechllc.com/XHelpersPro/it/recover/" lang="it">🇮🇹 Italiano</a>
+        <a href="https://xintechllc.com/XHelpersPro/nl/recover/" lang="nl">🇳🇱 Nederlands</a>
+        <a href="https://xintechllc.com/XHelpersPro/sv/recover/" lang="sv">🇸🇪 Svenska</a>
+        <a href="https://xintechllc.com/XHelpersPro/da/recover/" lang="da">🇩🇰 Dansk</a>
+        <a href="https://xintechllc.com/XHelpersPro/nb/recover/" lang="nb">🇳🇴 Norsk Bokmål</a>
+        <a href="https://xintechllc.com/XHelpersPro/fi/recover/" lang="fi">🇫🇮 Suomi</a>
+        <a href="https://xintechllc.com/XHelpersPro/pl/recover/" lang="pl">🇵🇱 Polski</a>
+        <a href="https://xintechllc.com/XHelpersPro/tr/recover/" lang="tr">🇹🇷 Türkçe</a>
+        <a href="https://xintechllc.com/XHelpersPro/ar/recover/" lang="ar">🇸🇦🇪🇬 العربية</a>
+        <a href="https://xintechllc.com/XHelpersPro/th/recover/" lang="th">🇹🇭 ไทย</a>
+        <a href="https://xintechllc.com/XHelpersPro/vi/recover/" lang="vi">🇻🇳 Tiếng Việt</a>
+        <a href="https://xintechllc.com/XHelpersPro/id/recover/" lang="id">🇮🇩 Bahasa Indonesia</a>
+        <a href="https://xintechllc.com/XHelpersPro/ms/recover/" lang="ms">🇲🇾 Bahasa Melayu</a>
+        <a href="https://xintechllc.com/XHelpersPro/hi/recover/" lang="hi">🇮🇳 हिन्दी</a>
+        <a href="https://xintechllc.com/XHelpersPro/cs/recover/" lang="cs">🇨🇿 Čeština</a>
+        <a href="https://xintechllc.com/XHelpersPro/uk/recover/" lang="uk">🇺🇦 Українська</a>
+      </div>
+    </details>
+      </div>
+    </header>
+
+    <main id="top" tabindex="-1">
+      <div class="support-main">
+        <section class="support-section" id="recover-key">
+          <h1>Recupera tu clave de licencia de XHelpers Pro</h1>
+          <p class="lic-lead">Introduce la dirección de correo electrónico de tu licencia. Te enviaremos por correo electrónico tus claves de licencia y un enlace para liberar los Mac que ya no usas.</p>
+          <div class="lic-card">
+            <div class="lic-callout lic-callout-warn lic-target-note" id="busy" role="alert">
+              <p class="lic-target-note-title">Demasiadas solicitudes en este momento</p>
+              <p>Han llegado demasiadas solicitudes desde esta red recientemente, o el envío de correos electrónicos está saturado hoy. No se envió nada por esta solicitud. Espera un rato y vuelve a intentarlo.</p>
+            </div>
+            <div class="lic-callout lic-callout-warn lic-target-note" id="invalid" role="alert">
+              <p class="lic-target-note-title">Comprueba tu dirección de correo electrónico</p>
+              <p>No pudimos leer esa dirección de correo electrónico. Comprueba que no tenga errores de escritura ni caracteres de más y vuelve a intentarlo.</p>
+            </div>
+            <form class="lic-form" method="post" action="https://license.xintechllc.com/xhelpers/licensing/v1/recover" accept-charset="utf-8">
+              <input type="hidden" name="lang" value="es">
+              <div class="lic-field">
+                <label for="recover-email">Dirección de correo electrónico</label>
+                <input
+                  class="lic-input"
+                  id="recover-email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  maxlength="254"
+                  autocomplete="email"
+                  inputmode="email"
+                  spellcheck="false"
+                  autocapitalize="off"
+                  required
+                  placeholder="name@example.com"
+                >
+                <p class="lic-hint">Introduce la dirección que usaste al comprar o canjear tu licencia de XHelpers Pro.</p>
+              </div>
+              <div class="lic-actions">
+                <button class="button button-primary" type="submit">Enviarme mis claves de licencia por correo</button>
+              </div>
+            </form>
+            <p class="lic-meta">Por privacidad, esta página siempre muestra la misma respuesta, tanto si existe una licencia para la dirección de correo electrónico que introduces como si no. Lee la <a class="text-link" href="https://xintechllc.com/XHelpersPro/es/privacy.html">Política de privacidad</a>.</p>
+          </div>
+        </section>
+
+        <section class="support-section" id="what-we-send">
+          <h2>Qué incluye el correo de recuperación</h2>
+          <ul>
+            <li>Todas las claves de licencia de XHelpers Pro asociadas a esa dirección de correo electrónico, incluidas las licencias terminadas, con su motivo.</li>
+            <li>Un enlace, válido durante 1 hora, a una página que muestra los Mac de cada licencia y te permite liberar un Mac.</li>
+            <li>Las claves se envían por correo electrónico solo a la dirección exacta guardada en cada licencia.</li>
+          </ul>
+          <p>Las claves emitidas por Xintech LLC (por ejemplo, <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) requieren XHelpers Pro 1.0.46 o posterior en macOS 14 o posterior.</p>
+        </section>
+
+        <section class="support-section" id="lost-email">
+          <h2>¿Perdiste el acceso a tu dirección de correo electrónico?</h2>
+          <p>Si perdiste el acceso a tu buzón, introdujiste una dirección incorrecta al hacer el pedido o nos pediste que suprimiéramos tu dirección de correo electrónico, la recuperación por correo electrónico no puede enviarte tu clave. Lee <a class="text-link" href="https://xintechllc.com/XHelpersPro/es/help/#change-or-erase-email">cambiar o suprimir tu dirección de correo electrónico</a> o escribe a <a class="text-link" href="mailto:admin@xintechllc.com"><bdi dir="ltr">admin@xintechllc.com</bdi></a> con un comprobante de tu pedido o canje. Nunca nos envíes tu clave de licencia por correo electrónico.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Xintech LLC — XHelpers Pro</span>
+      <nav class="footer-links" aria-label="Pie de página">
+        <a href="https://xintechllc.com/XHelpersPro/es/">Inicio</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/help/">Ayuda con la licencia</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/support.html">Soporte</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/privacy.html">Privacidad</a>
+        <a href="https://xintechllc.com/XHelpersPro/es/eula.html">EULA</a>
+      </nav>
+    </footer>
+  </body>
+</html>
