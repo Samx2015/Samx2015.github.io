@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>DeskHelper Pro 隐私政策</title>
-    <meta name="description" content="DeskHelper Pro 关于本地显示控制、可选 Wi-Fi 切换、更新检查、反馈邮件、诊断、许可证和支持联系的隐私政策。">
+    <meta name="description" content="DeskHelper Pro 的隐私政策，涵盖本地显示控制、窗口快捷键、可选的 Wi-Fi 切换、Finder 上下文菜单、Safes、指针配置文件、按键/按钮重映射、Audio Mixer、更新检查、诊断、许可证和支持联系。">
     <link rel="canonical" href="https://xintechllc.com/DeskHelperPro/zh-Hans/privacy.html">
     <link rel="alternate" hreflang="en" href="https://xintechllc.com/DeskHelperPro/privacy.html">
     <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/DeskHelperPro/zh-Hans/privacy.html">
@@ -103,12 +103,16 @@
     <main id="top">
       <div class="support-main">
         <section class="support-section" id="overview">
-          <h1>DeskHelper Pro 隐私政策</h1>
-          <p class="effective-date">生效日期：2026 年 6 月 13 日</p>
+          <h1>隐私政策</h1>
+          <p class="effective-date">生效日期：2026 年 12 月 16 日</p>
           <p>
-        DeskHelper Pro 是一款本地优先的 macOS 菜单栏工具，用于在 Mac 镜像设置中控制内建显示屏，
-        并可选择帮助 Mac 切换到信号更强的已保存 Wi-Fi。
-      </p>
+            DeskHelper Pro 是一款本地优先的 macOS 菜单栏工具，用于显示控制、窗口快捷键、可选的 Wi-Fi 切换、Finder 上下文菜单操作、本地 Safes、指针配置文件、按键/按钮重映射和音频控制。
+          </p>
+          <ul>
+            <li>没有 DeskHelper Pro 登录或用户资料。</li>
+            <li>没有事件跟踪、会话跟踪、广告像素或使用情况遥测。</li>
+            <li>除非你选择明确的网络操作，否则显示、窗口、Finder、Safe、指针、重映射、音频和反馈操作都在本地运行。</li>
+          </ul>
           <p class="notice">
         本译文仅为方便阅读而提供。<a href="../privacy.html" hreflang="en">英文版本</a>是本政策的权威版本。
       </p>
@@ -116,119 +120,179 @@
 
         <section class="support-section" id="collection">
           <h2>数据收集</h2>
-                  <p>
-                    DeskHelper Pro 不会通过显示管理功能收集、存储、出售、分享或传输个人信息。除非你主动通过
-                    支持邮件发送信息或激活许可证，否则 Xintech LLC 不会从 App 收到关于你的显示器、设置、使用情况或设备的信息。
-                  </p>
-                  <ul>
-                    <li>无需 DeskHelper Pro 账号。</li>
-                    <li>不包含分析、跟踪、广告或崩溃报告 SDK。</li>
-                    <li>不会向 Xintech LLC 发送后台遥测。</li>
-                  </ul>
+          <p>
+            DeskHelper Pro 不会通过其显示管理、窗口排列、Finder 操作、Safe、指针、重映射或 Audio Mixer 功能收集、存储、出售、分享或传输个人信息。除非你主动通过支持邮件发送信息、检查更新或激活许可证，否则 Xintech LLC 不会从 App 收到关于你的显示器、文件、设置、使用情况、设备、键盘输入、鼠标输入或音频的信息。
+          </p>
+          <ul>
+            <li>无需 DeskHelper Pro 账号。</li>
+            <li>不包含分析、跟踪 SDK、广告 SDK 或崩溃报告 SDK。</li>
+            <li>不会向 Xintech LLC 发送后台遥测。</li>
+          </ul>
         </section>
 
         <section class="support-section" id="local-data">
           <h2>本地数据</h2>
-                  <p>
-                    DeskHelper Pro 可能会在你的 Mac 上保存少量本地偏好设置和有限的本地诊断日志。这些数据仅用于让
-                    App 在多次启动之间保持一致行为，并在你选择报告问题时准备错误报告草稿。
-                  </p>
-                  <p>本地偏好设置可能包括：</p>
-                  <ul>
-                    <li>自动黑屏是否开启。</li>
-                    <li>启动时是否启用内建屏幕镜像。</li>
-                    <li>DeskHelper Pro 菜单操作的自定义键盘快捷键。</li>
-                    <li>Auto Wi-Fi Switch 是否开启及其信号强度阈值。</li>
-                    <li>用于记住镜像首选外接显示器的本地显示器标识符。</li>
-                    <li>用于错误报告草稿的一小段 DeskHelper Pro 诊断消息日志。</li>
-                    <li>用于管理试用权限的试用开始和试用到期标记，保存在本地和钥匙串中。</li>
-                    <li>如果你激活许可证，许可证密钥和 Lemon Squeezy 许可证实例标识符会保存在 Mac 钥匙串中。</li>
-                    <li>非秘密的许可证时间戳，例如上次成功验证时间，用于离线宽限行为。</li>
-                  </ul>
-                  <p>
-                    App 使用 macOS 显示 API 检查显示器布局、检测镜像、调整内建显示屏亮度、在你选择“调暗显示器直到按键”时临时调暗活动显示器、
-                    在你启用时管理登录时启动，并在需要时恢复固定的安全亮度值。对于临时调暗，DeskHelper Pro 只检查是否有按键按下，以便恢复显示器；
-                    它不会记录按键名称、输入的文本或键盘历史。DeskHelper Pro 不会保存你之前的亮度。
-                  </p>
+          <p>
+            DeskHelper Pro 可能会在你的 Mac 上保存少量本地偏好设置数据和有限的本地诊断日志。这些数据用于让 App 在多次启动之间保持一致行为，并在你选择报告问题时准备错误报告草稿。
+          </p>
+          <p>本地偏好设置可能包括：</p>
+          <ul>
+            <li>菜单设置，例如自动黑屏、镜像、显示调整、键盘快捷键、键盘背光、Wi-Fi 切换和登录时启动偏好设置。</li>
+            <li>窗口排列快捷键、App 聚焦快捷键、已排列窗口的聚焦状态、Active Window Highlight 外观和冲突助手偏好设置。</li>
+            <li>Finder 上下文菜单偏好设置，包括启用了哪些操作，以及你选择了哪个编辑器、终端或兼容 App。</li>
+            <li>Safe 工作流程偏好设置、本地文件夹选择和有限的本地诊断消息。DeskHelper Pro 绝不会存储 Safe 密码。</li>
+            <li>指针和滚动配置文件、按键/按钮重映射规则以及 Audio Mixer 偏好设置。DeskHelper Pro 不会存储输入的文本、Safe 密码或录制的音频。</li>
+            <li>试用标记、许可证验证时间戳，以及在你激活许可证时存储在 Mac 钥匙串中的许可证密钥和激活 ID。</li>
+          </ul>
+          <p>
+            DeskHelper Pro 使用 macOS 显示 API 进行显示控制，使用 CoreWLAN API 进行可选的 Wi-Fi 切换，使用 macOS 辅助功能 API 进行窗口控制，使用本地输入 API 实现指针和重映射功能，在获得权限后使用系统音频 API 实现 Audio Mixer，并使用 macOS Finder 扩展 API 实现 Finder 上下文菜单操作。Finder 和 Safe 操作仅在你选择 DeskHelper Pro 操作时读取本地所选项目，DeskHelper Pro 不会将 Finder 路径、文件内容、Safe 内容、输入事件、音频或密码上传给 Xintech LLC。
+          </p>
         </section>
 
         <section class="support-section" id="finder">
           <h2>Finder 上下文菜单和 Safes</h2>
-                  <p>Finder 操作只会在你主动选择后运行。DeskHelper Pro 可以新建文件和文件夹、粘贴、复制路径、用本地应用打开所选项目、将所选项目加密为 .safe 文件、添加到现有 Safe，或将 Safe 解密到你选择的文件夹。</p>
-                  <p>Safe 加密和解密只会读取该操作所选的本地文件或 .safe 归档。密码绝不会被保存、记录、上传或发送给 Xintech LLC。</p>
+          <p>
+            DeskHelper Pro 内置一个 Finder 扩展。如果你在 macOS 设置中启用它，Finder 可以针对所选文件、文件夹或 Finder 窗口显示 DeskHelper Pro 操作。
+          </p>
+          <ul>
+            <li>仅在你选择 DeskHelper Pro Finder 操作后才会读取 Finder 所选项目。</li>
+            <li>New File、New Folder、Paste、Move Here、Copy Path 和 Open 操作在你的 Mac 上本地运行。</li>
+            <li>Open 操作会将所选路径传递给你选择的本地 App，例如 TextEdit、Terminal、Codex、Claude、VSCode 或其他兼容 App。</li>
+            <li>Encrypt to New Safe 会读取所选的本地文件或文件夹，并在你选择密码和目标位置后写入单个加密的 .safe 文件。</li>
+            <li>Add to Existing Safe 会读取所选的本地项目和所选的 .safe 文件，然后在操作成功后重写一个替换用的 Safe。</li>
+            <li>Decrypt Safe 会读取所选的 .safe 文件，并仅将所选内容恢复到你选择的文件夹。</li>
+            <li>受支持的 .7z、.zip 和 .dmg 归档流程同样在本地运行，并且密码仅用于你启动的操作。</li>
+          </ul>
+          <p>
+            Safe 加密和解密是本地操作。DeskHelper Pro 绝不会存储或记录 Safe 密码，也不会将 Finder 路径或文件内容上传给 Xintech LLC。
+          </p>
         </section>
 
-        <section class="support-section" id="wifi">
-          <h2>Wi-Fi 状态和位置权限</h2>
-                  <p>
-                    Auto Wi-Fi Switch 是可选功能。启用后，DeskHelper Pro 使用公开的 macOS CoreWLAN API 读取当前
-                    Wi-Fi 名称、接入点地址、信号强度和频段，并扫描可能作为更好替代的已保存自动加入网络。
-                  </p>
-                  <p>
-                    macOS 可能要求位置权限，App 才能查看 Wi-Fi 网络名称和接入点地址。DeskHelper Pro 仅将该权限用于菜单和
-                    Auto Wi-Fi Switch 所需的 Wi-Fi 详情。App 不收集位置历史，不向 Xintech LLC 发送 Wi-Fi 详情，也不读取、存储或传输 Wi-Fi 密码。
-                  </p>
+        <section class="support-section" id="window-input-audio">
+          <h2>窗口、指针、重映射和音频工具</h2>
+          <ul>
+            <li>窗口排列、已排列窗口聚焦、App 聚焦快捷键、移动到显示器操作和 Active Window Highlight 仅在你启用或触发这些功能后才会作用于本地窗口。</li>
+            <li>指针配置文件和滚动设置会存储本地设备标识符和偏好设置值，以便 DeskHelper Pro 将设置应用到目标鼠标或指点设备。</li>
+            <li>Key & Button Remapping 使用本地键盘或鼠标事件来执行你配置的映射。它不会存储输入的文本，也不会建立你按键的历史记录。</li>
+            <li>Audio Mixer 使用 macOS 系统音频捕获权限在本地调整各 App 的音量。DeskHelper Pro 不会录制、保存、上传、转录或分析你的音频内容。</li>
+          </ul>
         </section>
 
         <section class="support-section" id="network">
           <h2>网络活动</h2>
-                  <p>
-                    DeskHelper Pro 的常规显示控制不需要网络连接。当自动更新检查开启，或你从菜单选择“检查更新...”时，
-                    App 可能会访问公开的 Sparkle 更新 feed。
-                  </p>
-                  <p>
-                    更新检查仅用于了解是否有新版本。它不会用于广告、分析、账号跟踪或使用情况跟踪。
-                  </p>
-                  <p>
-                    如果你选择“激活许可证...”，DeskHelper Pro 会联系 Lemon Squeezy 来激活、验证或停用许可证。
-                    许可证请求会发送你的许可证密钥，以及基于 Mac 本地电脑名称的实例名称，例如“DeskHelper Pro on Sam's Mac”，以便你以后识别并停用该 Mac。
-                  </p>
-                  <p>
-                    Lemon Squeezy 可能返回验证许可证所需的许可证、产品、订单和客户元数据。DeskHelper Pro 只存储许可证密钥、本地许可证实例标识符、
-                    本地试用标记和本地验证时间戳。许可证请求不会用于分析、广告或使用情况跟踪。
-                  </p>
+          <p>
+            DeskHelper Pro 的常规显示控制、窗口快捷键、Finder 上下文菜单、Safes、指针配置文件、重映射和 Audio Mixer 不需要网络连接。
+          </p>
+          <p>
+            当自动更新检查开启，或你选择“检查更新”时，更新检查可能会访问公开的 Sparkle 更新 feed。
+          </p>
+          <p>
+            在 Lemon Squeezy 于 2027 年 3 月 31 日关闭之前，Xintech LLC 会将所有 XHelpers Pro 和 DeskHelper Pro 许可证记录从 Lemon Squeezy 复制到其自有服务器 DOL，该服务器位于美国（West Central US）的 Microsoft Azure 上。此后，Xintech LLC 自行存储这些许可证，并为已更新的 App 检查许可证。在 Lemon Squeezy 关闭之前，DOL 会继续从 Lemon Squeezy 读取变更。DOL 不会将激活回传给 Lemon Squeezy。
+          </p>
+          <p>
+            DeskHelper Pro 会联系 Lemon Squeezy 来激活、检查或停用你的许可证。在 Lemon Squeezy 于 2027 年 3 月 31 日关闭后，DeskHelper Pro 仍会继续向 Lemon Squeezy 的地址发送这些请求。App 可能会发送你的密钥、激活 ID 以及基于你 Mac 计算机名称的名称，以便你以后识别该 Mac。许可证请求绝不会用于分析、广告或使用情况跟踪。
+          </p>
+          <p>
+            DeskHelper Pro 更新会安装 XHelpers Pro。你的密钥不会自动转移。请在 XHelpers Pro 中输入一次你的 DeskHelper Pro 密钥。你无需再次购买。早期版本的 XHelpers Pro 也以同样的方式将许可证请求发送到 Lemon Squeezy。安装 XHelpers Pro 许可更新后，XHelpers Pro 只会联系 DOL 进行激活、检查和停用。
+          </p>
+          <p>
+            更新后的 XHelpers Pro 会向 DOL 发送你的密钥、App 名称和版本、请求 ID 以及这台 Mac 的激活 ID。激活时还会发送 Mac 的名称。当你按下“激活”时，App 会发送该操作的 ID、它在这台 Mac 上保存的所有激活 ID 以及一个新 ID。DOL 只使用其中一个激活 ID，并从请求中丢弃其他 ID。服务器还会收到你的 IP 地址和时间。
+          </p>
+          <p>
+            DOL 会保留许可证编号、密钥、电子邮件地址、产品和变体、任何 Mac 数量上限以及任何结束日期。它会记录许可证的来源、订单或申领，以及该许可证在免费优惠中占用的名额序号（如有）。它会记录因退款、争议或卖家或支持团队的决定而实施的任何封禁。
+          </p>
+          <p>
+            对于每笔订单或购买，DOL 会保留卖家、订单号、购买参考号、状态、产品和变体、数量、日期、免费码的使用情况、退款、争议和许可证编号。订单会保存电子邮件地址，直到该地址转移到许可证或被抹除。
+          </p>
+          <p>
+            DOL 会记录导入的数据何时发生变更、哪项服务控制该地址、是否已被抹除、任何未完成的变更，以及记录需要审核的原因。对于支持团队的操作，它会记录谁在何时出于何种原因做了什么。
+          </p>
+          <p>
+            对于每次激活，DOL 会保留激活 ID 的哈希值，并丢弃 ID 本身。它会存储 Mac 的名称、首次见到该 Mac 的时间，以及最后一次向 DOL 检查的日期（如有）。它会记录该激活是处于活跃状态、已释放、已被替换，还是在 Lemon Squeezy 中缺失。对于每次成功按下“激活”，它都会保留操作 ID，以便重试时使用同一激活。
+          </p>
+          <p>
+            DOL 使用最后一次检查来管理 Mac 数量上限，并确定哪些人仍需要更新提醒。提醒会发送给拥有尚未向 DOL 检查过的活跃 Mac 的许可证持有人。
+          </p>
+          <p>
+            DOL 使用保存在许可证存储之外的加密密钥，对许可证密钥、电子邮件地址和 Mac 名称进行加密。它还会保留密钥和地址的查找码。Mac 的名称可能包含人名。应请求，DOL 会将加密的 Mac 名称与电子邮件地址一并抹除。DOL 会立即丢弃从 Lemon Squeezy 或 Stripe 收到或读取的所有其他数据，包括客户姓名和收据链接。许可证服务不保留任何客户姓名、邮政地址、付款详情、IP 地址或许可证检查记录。
+          </p>
+          <p>
+            来自 App、Xintech LLC 的许可页面以及其电子邮件中链接的、发往许可证服务的请求，不会记录在 Xintech LLC 的运行请求日志中。DOL 仅在内存中短时间使用请求的 IP 地址，以限制单个客户端可发出的请求数量，且不会存储该地址。相同规则也适用于购买重定向以及来自 Lemon Squeezy 和 Stripe 的通知。
+          </p>
+          <p>
+            Xintech LLC 仅将你的许可电子邮件地址用于发送和找回密钥、确认申领和购买、确保每个地址只能获得一个免费许可证、在 Stripe 结账时锁定已确认的地址，以及发送有关迁移的通知。DOL 通过 Amazon Web Services 位于美国（US East）的电子邮件服务发送这些邮件。对于每封等待发送的邮件，DOL 会记录其涉及哪个许可证或请求，并在发送时查找地址。你无需账户。DOL 签发的密钥需要 XHelpers Pro 许可更新。
+          </p>
+          <p>
+            在找回功能迁移到 Xintech LLC 之前，密钥通过 Lemon Squeezy 找回。迁移后，请在 Xintech LLC 的页面上输入你的电子邮件地址来找回密钥。该页面不会显示该地址是否拥有许可证。DOL 只会将匹配的密钥通过电子邮件发送到每个许可证上登记的地址。任何能够访问该邮箱的人都可以使用邮件中的链接查看 Mac 名称和最后一次检查，并释放 Mac。
+          </p>
+          <p>
+            在 Xintech LLC 网站开放申领后，如需申领免费的 XHelpers Pro 许可证，请输入你的电子邮件地址。打开邮件中的链接并按下申领按钮。如果你获得新的 XHelpers Pro 密钥，页面会显示该密钥，DOL 也会通过电子邮件将其发送给你。如果你已拥有有效的免费终身许可证，DOL 会再次通过电子邮件发送该密钥。公开优惠将于 2027 年 9 月 18 日 00:00（UTC）或申领达到 100,000 次后结束，以先到者为准。此后，XTimers 用户确认自己使用 XTimers 后仍可申领。
+          </p>
+          <p>
+            公开优惠结束后，一旦购买迁移到 Stripe Managed Payments，Stripe 即为卖家。它根据自己的隐私政策收集付款和账单信息。购买 XHelpers Pro 之前，你需要确认你的电子邮件地址。结账链接会向 Stripe 发送一个随机购买参考号和你已确认的地址。任何拥有该链接的人都可以看到该地址。该地址在结账时无法更改。
+          </p>
+          <p>
+            Xintech LLC 通过 DOL 从 Stripe 接收订单详情。在为购买签发密钥之前，DOL 会验证结账链接、参考号、电子邮件地址、产品、数量、价格和付款状态。DOL 还会检查退款和争议。如果 Stripe 告知 Xintech LLC 某位买家请求删除，Xintech LLC 会将该通知视为抹除请求。
+          </p>
+          <p>
+            Xintech LLC 绝不会将许可证密钥、许可电子邮件地址或激活 ID 放入日志、管理页面、网址、分析、源代码管理或警报中。唯一的例外是 Stripe 结账链接中你已确认的电子邮件地址。DOL 的支持页面从不显示密钥，并且仅在隐去大部分内容的情况下显示已存储的地址。
+          </p>
+          <p>
+            当你在 Xintech LLC 的许可页面上输入电子邮件地址时，DOL 会加密该地址，并将其与一个查找码一起存储。它会记录你请求的目的和语言、提出请求的时间、到期时间、邮件中链接的代码，以及由此产生的许可证编号（如有）。用于申领、购买或确认地址的链接在 24 小时内有效。Mac 页面的链接在 1 小时内有效。
+          </p>
+          <p>
+            一旦某个请求不再可能产生许可证，DOL 会在一天内将其删除，包括其保存的你所输入电子邮件地址的副本。购买参考号在你按下购买按钮后 30 天内可产生许可证，付款待处理期间则更长。
+          </p>
+          <p>
+            DOL 将许可证记录与 Xin 账户分开存储，且不保留备份副本。它会无限期保留许可证记录及其订单、Mac 和支持操作记录，在许可证结束后也是如此，以便终身许可证继续有效，而已结束的密钥永远不再有效。你可以要求 Xintech LLC 抹除你的许可电子邮件地址和 Mac 名称。Xintech LLC 会先说明你将无法再通过电子邮件找回密钥。你的密钥将继续有效。
+          </p>
+          <p>
+            抹除会从许可证及任何相关记录（包括订单）中移除该地址、其查找码和 Mac 名称。DOL 会删除针对该地址的所有请求。此后，即使某台 Mac 或某项服务再次发送地址或 Mac 名称，许可证和订单也不会再存储它们。在 Xintech LLC 进行的抹除不影响 Lemon Squeezy 或 Stripe 自己的记录，这些记录受其各自的隐私政策约束。
+          </p>
+          <p>
+            要更正地址，支持团队需要独立证明（例如付款证明）以及来自新邮箱的确认。DOL 会替换密钥，并将新密钥通过电子邮件发送到新邮箱。旧密钥将不再被接受。请在每台 Mac 上输入新密钥，以保留其激活以及任何 Xin 账户关联。之后的导入和通知无法撤销该更正。更正和抹除都会立即取消尚未失效的找回链接、其他未完成的链接以及发往旧地址的未发送邮件。
+          </p>
+          <p>
+            如果你在 XHelpers Pro 中使用 DeskHelper Pro 密钥，可以将该许可证关联到 Xin 账户以使用暂存架同步。在你验证身份后，XHelpers Pro 会将密钥和激活 ID 发送到 Xintech LLC 的 XHelpers 账户服务。
+          </p>
+          <p>
+            账户服务根据 App 版本决定如何检查许可证。对于安装了许可更新的 App，DOL 会在其自有的许可证存储中验证密钥、许可证状态和活跃的 Mac，而无需询问 Lemon Squeezy。保存关联时，它会再次检查，即使中途发生中断也是如此。对于早期版本的 XHelpers Pro，DOL 会像以前一样通过 Lemon Squeezy 检查密钥。在更新可供下载后，DOL 将停止这样做，并拒绝来自早期版本的关联请求。从那时起，你必须先更新，才能关联或续期。
+          </p>
+          <p>
+            账户服务会存储许可证编号、激活 ID 的哈希值、许可证状态和结束日期以及验证结果。Xin 账户记录和发布证据中既不包含密钥，也不包含激活 ID 本身。一个许可证只能关联一个账户，一个账户也只能关联一个许可证。复制、申领、购买或找回许可证绝不会创建或转移关联。
+          </p>
+          <p>
+            迁移会保留现有的关联、暂存架同步额度和到期日期。你无需重新关联。删除你的 XHelpers 数据或 Xin 账户会移除关联。全额退款会终止在退款之后建立或续期的关联。争议败诉会终止在争议发起之后建立或续期的关联。即使 DOL 之后才得知结果，也同样适用。更早的关联保留其现有条款。
+          </p>
+          <p>
+            Auto Wi-Fi Switch 是可选功能。macOS 可能要求位置权限，App 才能查看 Wi-Fi 网络名称和接入点地址。DeskHelper Pro 仅将该权限用于菜单和 Auto Wi-Fi Switch 所用的 Wi-Fi 详情。它不会读取、存储或传输 Wi-Fi 密码。
+          </p>
         </section>
 
         <section class="support-section" id="feedback">
           <h2>错误报告、功能建议和反馈</h2>
-                  <p>
-                    “报告问题...”、“建议功能...”和“发送反馈...”菜单项会在你的默认邮件 App 中打开一封发给 Xintech LLC 的草稿。
-                    App 不会自动发送邮件。发送前你可以查看、编辑或删除草稿。
-                  </p>
-                  <p>
-                    草稿可能包含简短的诊断摘要，以便支持人员理解上下文：App 版本、macOS 版本、处理器架构、Auto Blackout 状态、内建镜像状态和当前 App 状态。
-                    只有当你发送邮件时，Xintech LLC 才能看到你的邮件地址。
-                  </p>
-                  <p>
-                    错误报告草稿还会包含 DeskHelper Pro 最近诊断日志的有限摘录。这些日志可能包括本地显示状态、App 状态详情、Wi-Fi 网络名称、接入点地址、
-                    信号强度和 Auto Wi-Fi Switch 决策。功能建议和一般反馈草稿不包含日志。
-                  </p>
-        </section>
-
-        <section class="support-section" id="diagnostics">
-          <h2>诊断和日志</h2>
-                  <p>
-                    DeskHelper Pro 会向 Apple 本地统一日志系统写入诊断消息，并保留一小段 App 本地诊断日志。这些日志存储在你的 Mac 本地。
-                    选择“报告问题...”会从 App 本地日志中收集仅限 DeskHelper Pro 的有限摘录，并插入邮件草稿。
-                  </p>
-                  <p>
-                    日志摘录会在可用时使用最近 20 分钟的 DeskHelper Pro 日志。如果近期条目太少，App 可能回看最多 24 小时，并包含最近的
-                    DeskHelper Pro 条目，最多 180 行和 16,000 个字符。除非你选择发送，否则不会发送任何内容，并且你可以先删除日志摘录。
-                  </p>
+          <p>
+            “报告问题...”、“建议功能...”和“发送反馈...”菜单项会在你的默认邮件 App 中打开一封发给 Xintech LLC 的草稿。App 不会自动发送邮件。发送前你可以查看、编辑或删除草稿。
+          </p>
+          <p>
+            错误报告草稿可能包含 DeskHelper Pro 最近诊断日志的有限摘录。功能建议和一般反馈草稿不包含日志。
+          </p>
         </section>
 
         <section class="support-section" id="choices">
           <h2>你的选择</h2>
-                  <ul>
-                    <li>你可以不发送反馈草稿，也可以编辑草稿或删除诊断详情。</li>
-                    <li>发送错误报告前，你可以删除诊断摘要或日志摘录。</li>
-                    <li>你可以在 Sparkle 更新偏好设置中关闭自动更新检查。</li>
-                    <li>你可以从 DeskHelper Pro 菜单开启或关闭 Auto Wi-Fi Switch。</li>
-                    <li>你可以在 macOS 系统设置中授予、拒绝或撤销 Wi-Fi 详情所需的位置权限。</li>
-                    <li>你可以在试用期间不激活许可证而使用 Pro 显示控制。</li>
-                    <li>你可以从许可证窗口停用这台 Mac。</li>
-                    <li>你可以使用 macOS 常规偏好设置管理工具移除本地 App 偏好设置。</li>
-                  </ul>
+          <ul>
+            <li>你可以不发送反馈草稿，也可以编辑草稿或删除诊断详情。</li>
+            <li>你可以在 Sparkle 更新偏好设置中关闭自动更新检查。</li>
+            <li>你可以从 DeskHelper Pro 菜单开启或关闭 Auto Wi-Fi Switch。</li>
+            <li>你可以在 macOS 系统设置中授予、拒绝或撤销 Wi-Fi 详情所需的位置权限。</li>
+            <li>你可以在 macOS 系统设置中授予、拒绝或撤销 Accessibility、Input Monitoring 和 System Audio Recording 权限。</li>
+            <li>你可以从 DeskHelper Pro 菜单或其设置窗口停用 Pointer Profiles、Scroll Speed & Acceleration、Key & Button Remapping、Active Window Highlight 和 Audio Mixer。</li>
+            <li>你可以在 macOS 设置中启用或停用 Finder 扩展。</li>
+            <li>如果 Finder 操作需要受保护的 macOS 位置，你可以从 DeskHelper Pro 打开 Full Disk Access 设置。</li>
+            <li>在 Lemon Squeezy 关闭之前，你可以从 DeskHelper Pro 许可证窗口停用这台 Mac。</li>
+            <li>你可以使用 macOS 常规偏好设置管理工具移除本地 App 偏好设置。</li>
+          </ul>
         </section>
 
         <section class="support-section" id="website-analytics">
@@ -237,13 +301,12 @@
         </section>
         <section class="support-section" id="contact">
           <h2>联系</h2>
-                  <p>
-                    如有隐私问题或需要支持，请联系 Xintech LLC：
-                    <a href="mailto:admin@xintechllc.com">admin@xintechllc.com</a>。
-                  </p>
-                  <p>
-                    如果 DeskHelper Pro 的行为发生变化，Xintech LLC 可能会更新本政策。政策变化时，上方生效日期也会更新。
-                  </p>
+          <p>
+            如有隐私问题或需要支持，请通过 <a class="text-link" href="mailto:admin@xintechllc.com">admin@xintechllc.com</a> 联系 Xintech LLC。
+          </p>
+          <p>
+            如果 DeskHelper Pro 的行为发生变化，Xintech LLC 可能会更新本政策。政策变化时，上方生效日期也会更新。
+          </p>
         </section>
       </div></main>
   </body>
