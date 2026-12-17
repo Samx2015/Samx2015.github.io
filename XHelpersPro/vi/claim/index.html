@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
-    <title>Sắp mở nhận giấy phép XHelpers Pro miễn phí</title>
-    <meta name="description" content="Việc nhận giấy phép miễn phí sẽ mở khi mọi giấy phép hiện có đã được chuyển khỏi Lemon Squeezy và bản cập nhật XHelpers Pro có thể tải xuống. Trước thời điểm đó, không thể nhận giấy phép miễn phí nào.">
+    <title>Nhận giấy phép XHelpers Pro miễn phí</title>
+    <meta name="description" content="Nhận giấy phép XHelpers Pro trọn đời miễn phí trong thời gian diễn ra ưu đãi công khai có thời hạn, đến 00:00 UTC ngày 18 tháng 9 năm 2027 hoặc đến khi ưu đãi đạt giới hạn 100,000 giấy phép, tùy điều kiện nào đến trước.">
     <link rel="canonical" href="https://xintechllc.com/XHelpersPro/vi/claim/">
     <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/claim/">
     <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/claim/">
@@ -369,19 +369,75 @@ a.button {
 
     <main id="top" tabindex="-1">
       <div class="support-main">
-        <section class="support-section" id="claims-opening-soon">
-          <h1>Sắp mở nhận giấy phép miễn phí</h1>
-          <div class="lic-callout">
-            <p class="lic-lead">Việc nhận giấy phép miễn phí sẽ mở khi mọi giấy phép hiện có đã được chuyển khỏi Lemon Squeezy và bản cập nhật XHelpers Pro có thể tải xuống. Trước thời điểm đó, không thể nhận giấy phép miễn phí nào.</p>
-            <p>Dự kiến mở: 2026-12-22. Nếu việc nhận giấy phép đã mở sớm hơn, hãy thử lại sau.</p>
+        <section class="support-section" id="claim-free-license">
+          <h1>Nhận giấy phép XHelpers Pro miễn phí</h1>
+          <p class="lic-lead">Trong thời gian diễn ra ưu đãi công khai có thời hạn của chúng tôi, bất kỳ ai cũng có thể nhận miễn phí giấy phép XHelpers Pro trọn đời. Giấy phép đã nhận không bao giờ hết hạn.</p>
+          <div class="lic-card">
+            <dl class="lic-facts">
+              <div>
+                <dt>Ưu đãi miễn phí công khai</dt>
+                <dd>Nhận trong thời gian ưu đãi công khai và giấy phép sẽ miễn phí trọn đời. Không cần thông tin thanh toán và không cần tài khoản Xin. Sau khi ưu đãi công khai kết thúc, giấy phép có giá $19.99 trả một lần, và người dùng XTimers vẫn có thể nhận miễn phí một giấy phép.</dd>
+              </div>
+              <div>
+                <dt>Áp dụng đến</dt>
+                <dd>00:00 UTC ngày 18 tháng 9 năm 2027, hoặc đến khi ưu đãi đạt giới hạn 100,000 giấy phép, tùy điều kiện nào đến trước.</dd>
+              </div>
+              <div>
+                <dt>Thời điểm kiểm tra điều kiện</dt>
+                <dd>Việc nhập địa chỉ email không giữ chỗ cho bất cứ thứ gì. Ngày kết thúc, theo đồng hồ trên máy chủ giấy phép của Xintech LLC, và giới hạn 100,000 được kiểm tra khi bạn nhấn nút trên trang xác nhận.</dd>
+              </div>
+            </dl>
+
+            <div class="lic-callout lic-callout-warn lic-target-note" id="busy" role="alert">
+              <p class="lic-target-note-title">Hiện có quá nhiều yêu cầu</p>
+              <p>Gần đây có quá nhiều yêu cầu từ mạng này, hoặc hôm nay dịch vụ gửi email đang bận. Không có gì được gửi cho yêu cầu này. Hãy chờ một lúc rồi thử lại.</p>
+            </div>
+            <div class="lic-callout lic-callout-warn lic-target-note" id="invalid" role="alert">
+              <p class="lic-target-note-title">Kiểm tra địa chỉ email của bạn</p>
+              <p>Chúng tôi không đọc được địa chỉ email đó. Hãy kiểm tra lỗi gõ hoặc ký tự thừa rồi thử lại.</p>
+            </div>
+            <form class="lic-form" method="post" action="https://license.xintechllc.com/xhelpers/licensing/v1/claim" accept-charset="utf-8">
+              <input type="hidden" name="lang" value="vi">
+              <div class="lic-field">
+                <label for="claim-email">Địa chỉ email</label>
+                <input
+                  class="lic-input"
+                  id="claim-email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  maxlength="254"
+                  autocomplete="email"
+                  inputmode="email"
+                  spellcheck="false"
+                  autocapitalize="off"
+                  required
+                  placeholder="name@example.com"
+                >
+                <p class="lic-hint">Chúng tôi sẽ gửi liên kết xác nhận qua email đến địa chỉ này. Liên kết có hiệu lực trong 24 giờ.</p>
+              </div>
+              <div class="lic-actions">
+                <button class="button button-primary" type="submit">Gửi email xác nhận</button>
+              </div>
+            </form>
+            <p class="lic-meta">Chúng tôi chỉ sử dụng địa chỉ email của bạn để xác nhận lượt nhận, đảm bảo mỗi địa chỉ chỉ nhận một giấy phép miễn phí, và gửi cũng như khôi phục khóa giấy phép của bạn. Hãy đọc <a class="text-link" href="https://xintechllc.com/XHelpersPro/vi/privacy.html">Chính sách quyền riêng tư</a> và <a class="text-link" href="https://xintechllc.com/XHelpersPro/vi/eula.html">Thỏa thuận cấp phép người dùng cuối</a>.</p>
           </div>
-          <p>Bạn có thể tải xuống XHelpers Pro ngay bây giờ và dùng thời gian dùng thử 14 ngày trước khi kích hoạt giấy phép.</p>
-          <p>Nếu bạn đã có giấy phép, bạn không cần nhận thêm giấy phép. Để giấy phép tiếp tục hoạt động sau khi Lemon Squeezy đóng cửa vào ngày 31 tháng 3 năm 2027, hãy cài đặt bản cập nhật XHelpers Pro trên từng máy Mac khi bản cập nhật được cung cấp.</p>
-          <div class="lic-actions">
-            <a class="button button-primary" href="https://xintechllc.com/XHelpersPro/download/">Tải xuống cho Mac</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/vi/recover/">Khôi phục khóa</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/vi/help/">Trợ giúp về giấy phép</a>
-          </div>
+        </section>
+
+        <section class="support-section" id="how-claiming-works">
+          <h2>Cách nhận giấy phép</h2>
+          <ol>
+            <li>Nhập địa chỉ email của bạn ở trên và nhấn nút.</li>
+            <li>Mở liên kết xác nhận trong email của bạn trong vòng 24 giờ.</li>
+            <li>Nhấn nút trên trang đó để nhận giấy phép. Khóa của bạn được hiển thị trên trang đó và được gửi cho bạn qua email.</li>
+          </ol>
+          <p>Giới hạn một giấy phép miễn phí cho mỗi địa chỉ email. Nếu địa chỉ của bạn đã có giấy phép trọn đời miễn phí đang hoạt động, chúng tôi sẽ gửi khóa đó qua email đến địa chỉ ghi trên giấy phép đó. Trang xác nhận không hiển thị khóa đó. Việc gửi lại khóa không được tính vào giới hạn 100,000. Giấy phép trả phí hoặc giấy phép có thời hạn không ngăn việc nhận giấy phép miễn phí.</p>
+          <p>Các khóa được cấp tại đây (ví dụ <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) yêu cầu XHelpers Pro 1.0.46 trở lên trên macOS 14 trở lên. Các khóa này không hoạt động trên các phiên bản cũ hơn của ứng dụng.</p>
+        </section>
+
+        <section class="support-section" id="lost-key">
+          <h2>Bạn đã có giấy phép?</h2>
+          <p>Hãy dùng <a class="text-link" href="https://xintechllc.com/XHelpersPro/vi/recover/">trang khôi phục khóa</a> để nhận các khóa hiện có qua email, hoặc xem <a class="text-link" href="https://xintechllc.com/XHelpersPro/vi/help/">Trợ giúp về giấy phép</a>.</p>
         </section>
       </div>
     </main>

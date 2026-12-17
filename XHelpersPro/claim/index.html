@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
-    <title>Free XHelpers Pro Claims Opening Soon</title>
-    <meta name="description" content="Free license claims open once every existing license has moved from Lemon Squeezy and the XHelpers Pro update can be downloaded. Until then, no free license can be claimed.">
+    <title>Claim a Free XHelpers Pro License</title>
+    <meta name="description" content="Claim a free lifetime XHelpers Pro license during the limited-time public offer, until September 18, 2027 at 00:00 UTC or until the offer reaches its limit of 100,000 licenses, whichever comes first.">
     <link rel="canonical" href="https://xintechllc.com/XHelpersPro/claim/">
     <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/claim/">
     <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/claim/">
@@ -369,19 +369,75 @@ a.button {
 
     <main id="top" tabindex="-1">
       <div class="support-main">
-        <section class="support-section" id="claims-opening-soon">
-          <h1>Free license claims open soon</h1>
-          <div class="lic-callout">
-            <p class="lic-lead">Free license claims open once every existing license has moved from Lemon Squeezy and the XHelpers Pro update can be downloaded. Until then, no free license can be claimed.</p>
-            <p>Expected opening: 2026-12-22. If claims were open earlier, try again later.</p>
+        <section class="support-section" id="claim-free-license">
+          <h1>Claim a free XHelpers Pro license</h1>
+          <p class="lic-lead">During our limited-time public offer, anyone can claim a lifetime XHelpers Pro license for free. Claimed licenses never expire.</p>
+          <div class="lic-card">
+            <dl class="lic-facts">
+              <div>
+                <dt>Public free offer</dt>
+                <dd>Claim during the public offer and the license is free for life. No payment details and no Xin account are needed. After the public offer ends, a license costs $19.99 once, and XTimers users can still claim one free.</dd>
+              </div>
+              <div>
+                <dt>Available until</dt>
+                <dd>September 18, 2027 at 00:00 UTC, or until the offer reaches its limit of 100,000 licenses, whichever comes first.</dd>
+              </div>
+              <div>
+                <dt>When eligibility is checked</dt>
+                <dd>Entering your email address reserves nothing. The end date, by the clock on Xintech LLC's license server, and the 100,000 limit are checked when you press the button on the confirmation page.</dd>
+              </div>
+            </dl>
+
+            <div class="lic-callout lic-callout-warn lic-target-note" id="busy" role="alert">
+              <p class="lic-target-note-title">Too many requests right now</p>
+              <p>Too many requests have come from this network recently, or email delivery is busy today. Nothing was sent for this request. Wait a while and try again.</p>
+            </div>
+            <div class="lic-callout lic-callout-warn lic-target-note" id="invalid" role="alert">
+              <p class="lic-target-note-title">Check your email address</p>
+              <p>We could not read that email address. Check it for typos or extra characters and try again.</p>
+            </div>
+            <form class="lic-form" method="post" action="https://license.xintechllc.com/xhelpers/licensing/v1/claim" accept-charset="utf-8">
+              <input type="hidden" name="lang" value="en">
+              <div class="lic-field">
+                <label for="claim-email">Email address</label>
+                <input
+                  class="lic-input"
+                  id="claim-email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  maxlength="254"
+                  autocomplete="email"
+                  inputmode="email"
+                  spellcheck="false"
+                  autocapitalize="off"
+                  required
+                  placeholder="name@example.com"
+                >
+                <p class="lic-hint">We will email a confirmation link to this address. The link works for 24 hours.</p>
+              </div>
+              <div class="lic-actions">
+                <button class="button button-primary" type="submit">Send confirmation email</button>
+              </div>
+            </form>
+            <p class="lic-meta">We use your email address only to confirm your claim, make sure each address gets one free license, and deliver and recover your license key. Read the <a class="text-link" href="https://xintechllc.com/XHelpersPro/privacy.html">Privacy Policy</a> and <a class="text-link" href="https://xintechllc.com/XHelpersPro/eula.html">End User License Agreement</a>.</p>
           </div>
-          <p>You can download XHelpers Pro now and use its 14-day trial before activating a license.</p>
-          <p>If you already have a license, you do not need to claim one. To keep it working after Lemon Squeezy closes on March 31, 2027, install the XHelpers Pro update on each Mac when it is offered.</p>
-          <div class="lic-actions">
-            <a class="button button-primary" href="https://xintechllc.com/XHelpersPro/download/">Download for Mac</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/recover/">Recover Key</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/help/">License Help</a>
-          </div>
+        </section>
+
+        <section class="support-section" id="how-claiming-works">
+          <h2>How claiming works</h2>
+          <ol>
+            <li>Enter your email address above and press the button.</li>
+            <li>Open the confirmation link in your email within 24 hours.</li>
+            <li>Press the button on that page to get your license. Your key is shown on that page and emailed to you.</li>
+          </ol>
+          <p>Limit one free license per email address. If your address already has a working free lifetime license, we email that key to the address on that license. The confirmation page does not show it. Sending the key again does not count toward the 100,000 limit. A paid or expiring license does not block a free claim.</p>
+          <p>Keys issued here (for example <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>) require XHelpers Pro 1.0.46 or later on macOS 14 or later. They do not work in older versions of the app.</p>
+        </section>
+
+        <section class="support-section" id="lost-key">
+          <h2>Already have a license?</h2>
+          <p>Use the <a class="text-link" href="https://xintechllc.com/XHelpersPro/recover/">key recovery page</a> to have your existing keys emailed to you, or see <a class="text-link" href="https://xintechllc.com/XHelpersPro/help/">License Help</a>.</p>
         </section>
       </div>
     </main>

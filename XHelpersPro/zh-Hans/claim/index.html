@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
-    <title>XHelpers Pro 免费领取即将开放</title>
-    <meta name="description" content="在所有现有许可证都已从 Lemon Squeezy 迁移且 XHelpers Pro 更新可供下载之后，免费许可证领取才会开放。在此之前，无法领取任何免费许可证。">
+    <title>领取免费的 XHelpers Pro 许可证</title>
+    <meta name="description" content="在限时公开优惠期间领取免费的 XHelpers Pro 永久许可证，直至 2027 年 9 月 18 日 00:00 UTC，或直至该优惠达到 100,000 份许可证的上限，以先到者为准。">
     <link rel="canonical" href="https://xintechllc.com/XHelpersPro/zh-Hans/claim/">
     <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/claim/">
     <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/claim/">
@@ -369,19 +369,75 @@ a.button {
 
     <main id="top" tabindex="-1">
       <div class="support-main">
-        <section class="support-section" id="claims-opening-soon">
-          <h1>免费许可证领取即将开放</h1>
-          <div class="lic-callout">
-            <p class="lic-lead">在所有现有许可证都已从 Lemon Squeezy 迁移且 XHelpers Pro 更新可供下载之后，免费许可证领取才会开放。在此之前，无法领取任何免费许可证。</p>
-            <p>预计开放时间：2026-12-22。如果领取此前已开放，请稍后再试。</p>
+        <section class="support-section" id="claim-free-license">
+          <h1>领取免费的 XHelpers Pro 许可证</h1>
+          <p class="lic-lead">在我们的限时公开优惠期间，任何人都可以免费领取 XHelpers Pro 永久许可证。已领取的许可证永不过期。</p>
+          <div class="lic-card">
+            <dl class="lic-facts">
+              <div>
+                <dt>公开免费优惠</dt>
+                <dd>在公开优惠期间领取，许可证即永久免费。无需付款详情，也无需 Xin 账户。公开优惠结束后，许可证需一次性支付 $19.99，XTimers 用户仍可免费领取一个。</dd>
+              </div>
+              <div>
+                <dt>截止时间</dt>
+                <dd>2027 年 9 月 18 日 00:00 UTC，或直至该优惠达到 100,000 份许可证的上限，以先到者为准。</dd>
+              </div>
+              <div>
+                <dt>何时检查领取资格</dt>
+                <dd>输入你的电子邮件地址不会为你预留任何东西。结束日期（以 Xintech LLC 许可证服务器上的时钟为准）和 100,000 份的上限会在你按下确认页面上的按钮时进行检查。</dd>
+              </div>
+            </dl>
+
+            <div class="lic-callout lic-callout-warn lic-target-note" id="busy" role="alert">
+              <p class="lic-target-note-title">当前请求过多</p>
+              <p>最近来自此网络的请求过多，或今天的电子邮件发送繁忙。此次请求未发送任何内容。请稍候再试。</p>
+            </div>
+            <div class="lic-callout lic-callout-warn lic-target-note" id="invalid" role="alert">
+              <p class="lic-target-note-title">请检查你的电子邮件地址</p>
+              <p>我们无法读取该电子邮件地址。请检查是否有拼写错误或多余字符，然后重试。</p>
+            </div>
+            <form class="lic-form" method="post" action="https://license.xintechllc.com/xhelpers/licensing/v1/claim" accept-charset="utf-8">
+              <input type="hidden" name="lang" value="zh-Hans">
+              <div class="lic-field">
+                <label for="claim-email">电子邮件地址</label>
+                <input
+                  class="lic-input"
+                  id="claim-email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  maxlength="254"
+                  autocomplete="email"
+                  inputmode="email"
+                  spellcheck="false"
+                  autocapitalize="off"
+                  required
+                  placeholder="name@example.com"
+                >
+                <p class="lic-hint">我们会向此地址发送一个确认链接。该链接在 24 小时内有效。</p>
+              </div>
+              <div class="lic-actions">
+                <button class="button button-primary" type="submit">发送确认邮件</button>
+              </div>
+            </form>
+            <p class="lic-meta">我们仅将你的电子邮件地址用于确认你的领取、确保每个地址只获得一个免费许可证，以及发送和找回你的许可证密钥。请阅读<a class="text-link" href="https://xintechllc.com/XHelpersPro/zh-Hans/privacy.html">隐私政策</a>和<a class="text-link" href="https://xintechllc.com/XHelpersPro/zh-Hans/eula.html">最终用户许可协议</a>。</p>
           </div>
-          <p>你现在就可以下载 XHelpers Pro，并在激活许可证之前使用其 14 天试用。</p>
-          <p>如果你已经拥有许可证，则无需领取。要让它在 Lemon Squeezy 于 2027 年 3 月 31 日关闭后继续有效，请在提供 XHelpers Pro 更新时，在每台 Mac 上安装该更新。</p>
-          <div class="lic-actions">
-            <a class="button button-primary" href="https://xintechllc.com/XHelpersPro/download/">下载 Mac 版</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/zh-Hans/recover/">找回密钥</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/zh-Hans/help/">许可证帮助</a>
-          </div>
+        </section>
+
+        <section class="support-section" id="how-claiming-works">
+          <h2>领取方式</h2>
+          <ol>
+            <li>在上方输入你的电子邮件地址，然后按下按钮。</li>
+            <li>在 24 小时内打开邮件中的确认链接。</li>
+            <li>按下该页面上的按钮以获取你的许可证。你的密钥会显示在该页面上，并通过电子邮件发送给你。</li>
+          </ol>
+          <p>每个电子邮件地址限领一个免费许可证。如果你的地址已拥有一个有效的免费永久许可证，我们会将该密钥通过电子邮件发送到该许可证上的地址。确认页面不会显示该密钥。再次发送密钥不计入 100,000 份的上限。付费或会到期的许可证不会妨碍免费领取。</p>
+          <p>此处签发的密钥（例如 <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>）需要在 macOS 14 或更高版本上运行 XHelpers Pro 1.0.46 或更高版本。它们在旧版本的 App 中无法使用。</p>
+        </section>
+
+        <section class="support-section" id="lost-key">
+          <h2>已有许可证？</h2>
+          <p>使用<a class="text-link" href="https://xintechllc.com/XHelpersPro/zh-Hans/recover/">密钥找回页面</a>，让我们通过电子邮件向你发送你现有的密钥，或参阅<a class="text-link" href="https://xintechllc.com/XHelpersPro/zh-Hans/help/">许可证帮助</a>。</p>
         </section>
       </div>
     </main>

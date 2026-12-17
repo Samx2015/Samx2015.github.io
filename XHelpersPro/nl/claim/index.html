@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
-    <title>Gratis claims voor XHelpers Pro gaan binnenkort open</title>
-    <meta name="description" content="Claims van gratis licenties gaan open zodra elke bestaande licentie van Lemon Squeezy is overgegaan en de update van XHelpers Pro kan worden gedownload. Tot die tijd kan er geen gratis licentie worden geclaimd.">
+    <title>Claim een gratis licentie voor XHelpers Pro</title>
+    <meta name="description" content="Claim een gratis levenslange licentie voor XHelpers Pro tijdens het tijdelijke openbare aanbod, tot 18 september 2027 om 00:00 UTC of totdat het aanbod zijn limiet van 100,000 licenties bereikt, afhankelijk van wat zich het eerst voordoet.">
     <link rel="canonical" href="https://xintechllc.com/XHelpersPro/nl/claim/">
     <link rel="alternate" hreflang="en" href="https://xintechllc.com/XHelpersPro/claim/">
     <link rel="alternate" hreflang="zh-Hans" href="https://xintechllc.com/XHelpersPro/zh-Hans/claim/">
@@ -369,19 +369,75 @@ a.button {
 
     <main id="top" tabindex="-1">
       <div class="support-main">
-        <section class="support-section" id="claims-opening-soon">
-          <h1>Claims van gratis licenties gaan binnenkort open</h1>
-          <div class="lic-callout">
-            <p class="lic-lead">Claims van gratis licenties gaan open zodra elke bestaande licentie van Lemon Squeezy is overgegaan en de update van XHelpers Pro kan worden gedownload. Tot die tijd kan er geen gratis licentie worden geclaimd.</p>
-            <p>Verwachte opening: 2026-12-22. Als claims eerder open waren, probeer het dan later opnieuw.</p>
+        <section class="support-section" id="claim-free-license">
+          <h1>Claim een gratis licentie voor XHelpers Pro</h1>
+          <p class="lic-lead">Tijdens ons tijdelijke openbare aanbod kan iedereen gratis een levenslange licentie voor XHelpers Pro claimen. Geclaimde licenties verlopen nooit.</p>
+          <div class="lic-card">
+            <dl class="lic-facts">
+              <div>
+                <dt>Openbaar gratis aanbod</dt>
+                <dd>Claim tijdens het openbare aanbod en de licentie is levenslang gratis. Er zijn geen betalingsgegevens en geen Xin-account nodig. Nadat het openbare aanbod is geëindigd, kost een licentie eenmalig $19.99, en gebruikers van XTimers kunnen er nog steeds gratis een claimen.</dd>
+              </div>
+              <div>
+                <dt>Beschikbaar tot</dt>
+                <dd>18 september 2027 om 00:00 UTC, of totdat het aanbod zijn limiet van 100,000 licenties bereikt, afhankelijk van wat zich het eerst voordoet.</dd>
+              </div>
+              <div>
+                <dt>Wanneer wordt gecontroleerd of je in aanmerking komt</dt>
+                <dd>Door je e-mailadres in te voeren, reserveer je niets. De einddatum, volgens de klok van de licentieserver van Xintech LLC, en de limiet van 100,000 worden gecontroleerd wanneer je op de knop op de bevestigingspagina drukt.</dd>
+              </div>
+            </dl>
+
+            <div class="lic-callout lic-callout-warn lic-target-note" id="busy" role="alert">
+              <p class="lic-target-note-title">Te veel verzoeken op dit moment</p>
+              <p>Er zijn onlangs te veel verzoeken vanaf dit netwerk gekomen, of de e-mailbezorging is vandaag druk. Voor dit verzoek is niets verzonden. Wacht een tijdje en probeer het opnieuw.</p>
+            </div>
+            <div class="lic-callout lic-callout-warn lic-target-note" id="invalid" role="alert">
+              <p class="lic-target-note-title">Controleer je e-mailadres</p>
+              <p>We konden dat e-mailadres niet lezen. Controleer het op typefouten of extra tekens en probeer het opnieuw.</p>
+            </div>
+            <form class="lic-form" method="post" action="https://license.xintechllc.com/xhelpers/licensing/v1/claim" accept-charset="utf-8">
+              <input type="hidden" name="lang" value="nl">
+              <div class="lic-field">
+                <label for="claim-email">E-mailadres</label>
+                <input
+                  class="lic-input"
+                  id="claim-email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  maxlength="254"
+                  autocomplete="email"
+                  inputmode="email"
+                  spellcheck="false"
+                  autocapitalize="off"
+                  required
+                  placeholder="name@example.com"
+                >
+                <p class="lic-hint">We e-mailen een bevestigingslink naar dit adres. De link werkt 24 uur.</p>
+              </div>
+              <div class="lic-actions">
+                <button class="button button-primary" type="submit">Bevestigingsmail versturen</button>
+              </div>
+            </form>
+            <p class="lic-meta">We gebruiken je e-mailadres alleen om je claim te bevestigen, ervoor te zorgen dat elk adres één gratis licentie krijgt, en je licentiesleutel te leveren en te herstellen. Lees het <a class="text-link" href="https://xintechllc.com/XHelpersPro/nl/privacy.html">Privacybeleid</a> en de <a class="text-link" href="https://xintechllc.com/XHelpersPro/nl/eula.html">Licentieovereenkomst voor eindgebruikers</a>.</p>
           </div>
-          <p>Je kunt XHelpers Pro nu downloaden en de proefperiode van 14 dagen gebruiken voordat je een licentie activeert.</p>
-          <p>Als je al een licentie hebt, hoef je er geen te claimen. Om die te laten blijven werken nadat Lemon Squeezy op 31 maart 2027 sluit, installeer je de update van XHelpers Pro op elke Mac zodra die wordt aangeboden.</p>
-          <div class="lic-actions">
-            <a class="button button-primary" href="https://xintechllc.com/XHelpersPro/download/">Download voor Mac</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/nl/recover/">Sleutel herstellen</a>
-            <a class="button button-secondary" href="https://xintechllc.com/XHelpersPro/nl/help/">Hulp bij licentie</a>
-          </div>
+        </section>
+
+        <section class="support-section" id="how-claiming-works">
+          <h2>Zo werkt claimen</h2>
+          <ol>
+            <li>Voer hierboven je e-mailadres in en druk op de knop.</li>
+            <li>Open binnen 24 uur de bevestigingslink in je e-mail.</li>
+            <li>Druk op de knop op die pagina om je licentie te krijgen. Je sleutel wordt op die pagina getoond en naar je gemaild.</li>
+          </ol>
+          <p>Maximaal één gratis licentie per e-mailadres. Als je adres al een werkende gratis levenslange licentie heeft, e-mailen we die sleutel naar het adres dat bij die licentie hoort. De bevestigingspagina toont hem niet. Het opnieuw versturen van de sleutel telt niet mee voor de limiet van 100,000. Een betaalde of aflopende licentie verhindert een gratis claim niet.</p>
+          <p>Sleutels die hier worden uitgegeven (bijvoorbeeld <code class="lic-code" dir="ltr">XHP-XXXXX-XXXXX-XXXXX-XXXXX-XXXXX</code>), vereisen XHelpers Pro 1.0.46 of later op macOS 14 of later. Ze werken niet in oudere versies van de app.</p>
+        </section>
+
+        <section class="support-section" id="lost-key">
+          <h2>Heb je al een licentie?</h2>
+          <p>Gebruik de <a class="text-link" href="https://xintechllc.com/XHelpersPro/nl/recover/">pagina voor sleutelherstel</a> om je bestaande sleutels naar je te laten e-mailen, of zie <a class="text-link" href="https://xintechllc.com/XHelpersPro/nl/help/">Hulp bij licentie</a>.</p>
         </section>
       </div>
     </main>
