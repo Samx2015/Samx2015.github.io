@@ -3,22 +3,23 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.46</title>
-            <pubDate>Wed, 16 Dec 2026 02:37:39 -0800</pubDate>
+            <title>1.0.47</title>
+            <pubDate>Sat, 19 Dec 2026 02:42:25 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>64</sparkle:version>
-            <sparkle:shortVersionString>1.0.46</sparkle:shortVersionString>
+            <sparkle:version>65</sparkle:version>
+            <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:criticalUpdate sparkle:version="64"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.46 (64)
+XHelpers Pro 1.0.47 (65)
 
-- License: XHelpers Pro now checks your license with Xintech LLC's license server instead of Lemon Squeezy, which closes on March 31, 2027. Open this version once while connected to the internet: it uses the key and activation already saved on your Mac, so there is nothing to enter. Older versions stop working about 7 days after their last successful check once Lemon Squeezy closes, so please install this update.
-- Manage License: shows how many activations your license uses, lets you release a Mac, and says what to do when the license server can't confirm a license.
-- Dictation: Whisper large-v3-turbo is now the default engine for a new profile on Apple silicon Macs with 8 GB or more of memory, in the languages it supports. Its model still downloads only when you choose to in Voice & Language, and existing profiles keep their engine.
+- Xin Atlas: adds Search Targets (`Tab`, `⌃Tab`, `⌘1`, `⌘2`) with a new macOS Settings tab to search and open System Settings panes directly, persists the active tab across close and relaunch, adds `Page Up`/`Page Down`/`Home`/`End` list navigation, clears search on `Escape`, enforces non-overlapping scrollbars, and refreshes the window with adaptive Light/Dark visuals and color-coded category badges.
+- Dictionary Look Up: sizes GPT-6 Luna's explanation card and follow-up responses to their content and expands the panel within available screen space so responses avoid unnecessary scrollbars and wasted space.
+- Display Shortcuts & Dimming: adds optional Disconnect External Displays First (`⌃⌘Z` undims displays without waking disconnected external monitors; Restore Disconnected Displays `⌃⌥⌘Z` reconnects them), assigns `⌃⌘B` to Blackout Built-in Display (moving Dim Displays Until Key Press to `⌃⇧⌘Z`), and adds an optional Open System Settings menu bar item.
+- Text Editor: `⌃⌘N` toggles the Text Editor window open or away, and `⌃⌘O` opens Open in Text Editor… directly.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.46/XHelpersPro-1.0.46-64-macOS.dmg" length="219712654" type="application/octet-stream" sparkle:edSignature="PtD3YbjeTiRdR7POJRnt2fkYgPhYFzLze0yv75SvBAu0ZEd5wtOSNrhqPohJLPSPHAeZELTvWMVjd+AHqw/MCA=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.47/XHelpersPro-1.0.47-65-macOS.dmg" length="220244986" type="application/octet-stream" sparkle:edSignature="NximDPxcFtscoaCJULqMxWDgsw8SYLhm4HJNiJfMKTZhLUs4XehUK0mKX3VIpDL9tIFl9Fmmvf2KbELQWjG5Bw=="/>
         </item>
     </channel>
 </rss>
