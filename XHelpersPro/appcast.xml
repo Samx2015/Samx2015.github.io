@@ -3,23 +3,21 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.47</title>
-            <pubDate>Sat, 19 Dec 2026 02:42:25 -0800</pubDate>
+            <title>1.0.48</title>
+            <pubDate>Sun, 20 Dec 2026 01:04:22 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>65</sparkle:version>
-            <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
+            <sparkle:version>66</sparkle:version>
+            <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:criticalUpdate sparkle:version="64"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.47 (65)
+XHelpers Pro 1.0.48 (66)
 
-- Xin Atlas: adds Search Targets (`Tab`, `⌃Tab`, `⌘1`, `⌘2`) with a new macOS Settings tab to search and open System Settings panes directly, persists the active tab across close and relaunch, adds `Page Up`/`Page Down`/`Home`/`End` list navigation, clears search on `Escape`, enforces non-overlapping scrollbars, and refreshes the window with adaptive Light/Dark visuals and color-coded category badges.
-- Dictionary Look Up: sizes GPT-6 Luna's explanation card and follow-up responses to their content and expands the panel within available screen space so responses avoid unnecessary scrollbars and wasted space.
-- Display Shortcuts & Dimming: adds optional Disconnect External Displays First (`⌃⌘Z` undims displays without waking disconnected external monitors; Restore Disconnected Displays `⌃⌥⌘Z` reconnects them), assigns `⌃⌘B` to Blackout Built-in Display (moving Dim Displays Until Key Press to `⌃⇧⌘Z`), and adds an optional Open System Settings menu bar item.
-- Text Editor: `⌃⌘N` toggles the Text Editor window open or away, and `⌃⌘O` opens Open in Text Editor… directly.
+- Dictation: generalizes first-party app handover across macOS 14 and later so prior approvals and handover stay active across macOS updates; surfaces missing "Share text from the field and window" and "What an app hands over" approvals directly on the floating and Review panels as amber Approve… actions; and labels dimmed handover checkboxes with "<App> · Not connected" when a cooperating app is disconnected.
+- Background efficiency: eliminates idle Accessibility polling and unnecessary background event taps on macOS 27.3 across System Health, Pointer & Scroll Features, Dictionary Look Up, and Dictation window read-ahead and web-content Accessibility.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.47/XHelpersPro-1.0.47-65-macOS.dmg" length="220244986" type="application/octet-stream" sparkle:edSignature="NximDPxcFtscoaCJULqMxWDgsw8SYLhm4HJNiJfMKTZhLUs4XehUK0mKX3VIpDL9tIFl9Fmmvf2KbELQWjG5Bw=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.48/XHelpersPro-1.0.48-66-macOS.dmg" length="220308859" type="application/octet-stream" sparkle:edSignature="vHxavQpoC6OBmehPCzpdAjS03xhHufeawkwou+gbKfZALFPrHd8Nr7iz4m3hsVcquft9zBmJGemHFO0tgefSDg=="/>
         </item>
     </channel>
 </rss>
