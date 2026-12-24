@@ -3,21 +3,29 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.49</title>
-            <pubDate>Wed, 23 Dec 2026 00:16:52 -0800</pubDate>
+            <title>1.0.50</title>
+            <pubDate>Wed, 23 Dec 2026 23:08:23 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>67</sparkle:version>
-            <sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
+            <sparkle:version>68</sparkle:version>
+            <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:criticalUpdate sparkle:version="64"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.49 (67)
+XHelpers Pro 1.0.50 (68)
 
-- Updated the archive engine (security).
-- Play Audio and Quick Video: sound files with unusual sample rates no longer quit the app, and Quick Video plays more camcorder and DVD movies (.mts, .m2ts, .vob, .dv).
+- Text Editor: earlier versions of your files, tabs and unsaved text that come back, a command palette, several cursors, Compare With, Replace in Files, change marks, Git information, split view, Markdown and CSV tables, Export as HTML with AI, themes and snippets.
+- Text Tools: a new window with more than 90 tools that need no AI, for JSON, CSV, dates, encoding, cleaning and sorting text. Tools can be joined into chains and saved.
+- Image Tools: browse a folder, Light & Color, backgrounds, Erase, Copy Subject, Find Private Text, new marks, straightening and flattening, and WebP and AVIF. Batch has presets, name patterns and Combine.
+- Large Text Viewer: CSV as a table and JSON as a tree at any size, log bars by time, bookmarks, highlights and Zstandard files. Binary Viewer: more file structures, a Summary page, and two files side by side.
+- Dictation: longer dictations, GPT-6.2 Sol with a choice of speed, the cost of each dictation, spoken marks in 21 languages, a new setup window, and a menu for when a word may be wrong. Polish Selection shows each change and can work on this Mac alone.
+- Audio Recorder: transcripts on this Mac in about 100 languages, speakers' names, marks with notes, your own audio files in the list, and export of a part.
+- Look Up: the Mac's dictionaries in Pro's panel, hearing a word, and a word library you can review and export. ⌃⌘D works again when nothing is selected.
+- Xin Atlas: folders by the names Finder shows, several results at once, text size, Get Info, and fewer questions from macOS.
+- AI cost history: a new window for what AI requests cost, and, if you turn it on, one history and one monthly cap for all Macs in your Xin account.
+- Also better: Extract Archive, Extract Audio, Play Audio, Quick Video, Make a PDF Smaller, Install Apps & Dev Tools, Manage Fonts and Speaking Coach.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.49/XHelpersPro-1.0.49-67-macOS.dmg" length="220505126" type="application/octet-stream" sparkle:edSignature="LM8KCmxGlQTScdqVwNT2LAY5ASBWp650vBGv/30fN9Pyy07YDPN2bbFJdwg/SNZXzvBGBzpBsfQa9YKKobOEDg=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.50/XHelpersPro-1.0.50-68-macOS.dmg" length="265904000" type="application/octet-stream" sparkle:edSignature="QmnIAEQZOl6y8jcLAKUeuP+hYNviR5w0si0Oezb8jgZSIFBR9vzcoQeFDih1Uc1SCGtamCEZTh0JJXswKncaAA=="/>
         </item>
     </channel>
 </rss>
