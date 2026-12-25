@@ -3,29 +3,35 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.50</title>
-            <pubDate>Wed, 23 Dec 2026 23:08:23 -0800</pubDate>
+            <title>1.0.51</title>
+            <pubDate>Fri, 25 Dec 2026 07:04:25 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>68</sparkle:version>
-            <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
+            <sparkle:version>70</sparkle:version>
+            <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:criticalUpdate sparkle:version="64"/>
+            <sparkle:criticalUpdate sparkle:version="70"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.50 (68)
+XHelpers Pro 1.0.51 (70)
 
-- Text Editor: earlier versions of your files, tabs and unsaved text that come back, a command palette, several cursors, Compare With, Replace in Files, change marks, Git information, split view, Markdown and CSV tables, Export as HTML with AI, themes and snippets.
-- Text Tools: a new window with more than 90 tools that need no AI, for JSON, CSV, dates, encoding, cleaning and sorting text. Tools can be joined into chains and saved.
-- Image Tools: browse a folder, Light & Color, backgrounds, Erase, Copy Subject, Find Private Text, new marks, straightening and flattening, and WebP and AVIF. Batch has presets, name patterns and Combine.
-- Large Text Viewer: CSV as a table and JSON as a tree at any size, log bars by time, bookmarks, highlights and Zstandard files. Binary Viewer: more file structures, a Summary page, and two files side by side.
-- Dictation: longer dictations, GPT-6.2 Sol with a choice of speed, the cost of each dictation, spoken marks in 21 languages, a new setup window, and a menu for when a word may be wrong. Polish Selection shows each change and can work on this Mac alone.
-- Audio Recorder: transcripts on this Mac in about 100 languages, speakers' names, marks with notes, your own audio files in the list, and export of a part.
-- Look Up: the Mac's dictionaries in Pro's panel, hearing a word, and a word library you can review and export. ⌃⌘D works again when nothing is selected.
-- Xin Atlas: folders by the names Finder shows, several results at once, text size, Get Info, and fewer questions from macOS.
-- AI cost history: a new window for what AI requests cost, and, if you turn it on, one history and one monthly cap for all Macs in your Xin account.
-- Also better: Extract Archive, Extract Audio, Play Audio, Quick Video, Make a PDF Smaller, Install Apps & Dev Tools, Manage Fonts and Speaking Coach.
+- Clipboard History: if you use it, please look through it once and delete what should not be there. After XHelpers Pro had pasted a text for you, the history could record a password it had left out before. That no longer happens, but this update does not delete old entries.
+- Dictation: words arrive in Safari's pages, and several lines go into a terminal without losing your clipboard. In languages other than English, everyday words no longer turn into punctuation. A text that went in shows a short note instead of a panel, and you choose how long the floating panels stay.
+- Audio Recorder: a recording goes on when its microphone is unplugged. Search takes several words and dates, and a corrected name can be changed everywhere at once.
+- Look Up: phrases such as "come up with" are shown with their word, and the meaning that fits the sentence comes first more often.
+- Polish Selection: Replace and Restore work in Notes and in web pages that change by themselves.
+- Xin Atlas: open apps and your own files come first, also those in iCloud Drive and other cloud folders.
+- Text Editor: Changes in This Project (⌃⇧G) shows all that differs from your last commit, suggestions come while you type code, Go to File… (⌥⌘P) opens a file by its name, and Replace in Files shows the new words beside the old.
+- Text Tools: Redact Private Details, formerly Redact Contact Details, now also covers card numbers, bank accounts and ID numbers.
+- Large Text Viewer: compare two logs or texts of any size side by side. Messages lists each kind of message in a log once, with its count.
+- Image Tools: the pictures you are marking come back after a crash, Keep for Later puts an unfinished one aside for seven days, several marks can be moved together, and K marks the pictures of a folder you want to keep.
+- Fixed (privacy): Dictation could send a text for AI review from an app you had set to Off, if you then chose a field in another app.
+- Fixed (privacy): Look Up could show a password from a web page that calls its password field a text box. With AI explanations on it could send it, and with the word library on keep it.
+- Fixed (privacy): Dictation, Polish Selection and Practice Selection could keep and send what a web page shows as dots, if the page does not call the field a password field. In Safari that no longer happens.
+- Fixed (privacy): a picture covered in Image Tools could be copied uncovered from a second window or go uncovered into a batch, and covered words could show again after a turn. Find Private Text missed a number that a cover hid only in part.
+- Fixed in Text Editor and Text Tools: what you typed right after the first save of a new Markdown or code file was lost, one ⌘Z could take back everything since the last click, Space in Compare took a change over into the other text, an empty result could replace your whole text, and after Replace in Files the cursor of an open file stood somewhere else.
+- Fixed: XHelpers Pro could quit by itself after many look-ups, when a dictation arrived while one of its dialogs was open, at ⌘Z in the Review panel, and on macOS 27 while the Binary Viewer's window was moved or resized. On macOS 14 it kept a processor core busy all the time.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.50/XHelpersPro-1.0.50-68-macOS.dmg" length="265904000" type="application/octet-stream" sparkle:edSignature="QmnIAEQZOl6y8jcLAKUeuP+hYNviR5w0si0Oezb8jgZSIFBR9vzcoQeFDih1Uc1SCGtamCEZTh0JJXswKncaAA=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.51/XHelpersPro-1.0.51-70-macOS.dmg" length="279081690" type="application/octet-stream" sparkle:edSignature="rzVD7ZpMQ0QWujN1uCGLPecJPWHAfsHPCGOxgrEJxX82QrGpu4YyMQGkPt3jlZ833h/ZoVAzHVPttDIJhxqwDg=="/>
         </item>
     </channel>
 </rss>
