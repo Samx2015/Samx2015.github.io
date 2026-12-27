@@ -3,15 +3,19 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.52</title>
-            <pubDate>Sat, 26 Dec 2026 00:39:13 -0800</pubDate>
+            <title>1.0.53</title>
+            <pubDate>Sat, 26 Dec 2026 17:55:42 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>71</sparkle:version>
-            <sparkle:shortVersionString>1.0.52</sparkle:shortVersionString>
+            <sparkle:version>72</sparkle:version>
+            <sparkle:shortVersionString>1.0.53</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:criticalUpdate sparkle:version="70"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.52 (71)
+XHelpers Pro 1.0.53 (72)
+
+- Dictation: the line that names the key for Return now glows softly for as long as a tap would press it. When that is over and the floating panel is still open, "Return pressed" or "A tap no longer presses Return" stands in its place, so the panel no longer shows an empty gap.
+
+New in 1.0.52:
 
 - Dictation: when one tap of a Dictation key would press Return in the app your text went into, the floating panel now names that key. As the panel closes, the line stays where it is, until you press any other key or click. That is also when the tap stops pressing Return, so it can only send what you have just seen go in. "Show which key presses Return" in Dictation's settings turns the line off.
 - AI Usage: Antigravity's 5-hour usage stands above its weekly usage, as with the other providers.
@@ -36,7 +40,7 @@ New in 1.0.51:
 - Fixed: XHelpers Pro could quit by itself after many look-ups, when a dictation arrived while one of its dialogs was open, at ⌘Z in the Review panel, and on macOS 27 while the Binary Viewer's window was moved or resized. On macOS 14 it kept a processor core busy all the time.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.52/XHelpersPro-1.0.52-71-macOS.dmg" length="279179326" type="application/octet-stream" sparkle:edSignature="0IJCH4O0rwIAyCoSUEXesVCfjojF6JjXUa4y2sUlkKJb0usOB+qgjqx2vhNQld7RWN/Y0/I9XUB43En0k7VgCQ=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.53/XHelpersPro-1.0.53-72-macOS.dmg" length="279200311" type="application/octet-stream" sparkle:edSignature="cGV2xF69HlX0pz+ElYs2f7EQFhlhxVm2M3wf1r4hFxu2rEsrFF789eJL7dAIXvhP8beUvFFqWp6MllwHjmLIBg=="/>
         </item>
     </channel>
 </rss>
