@@ -3,18 +3,24 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.54</title>
-            <pubDate>Sun, 27 Dec 2026 00:48:52 -0800</pubDate>
+            <title>1.0.55</title>
+            <pubDate>Sun, 27 Dec 2026 14:20:19 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>73</sparkle:version>
-            <sparkle:shortVersionString>1.0.54</sparkle:shortVersionString>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>1.0.55</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <sparkle:criticalUpdate sparkle:version="70"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.54 (73)
+XHelpers Pro 1.0.55 (74)
 
-- This version needs a Mac with Apple silicon (M1 or later). On a Mac with an Intel processor, XHelpers Pro stays at 1.0.53.
+- World Calendar has a new look: months on a calm paper-like page with a drawing for the season, and a panel that shows the day you choose, with the next holiday and what happened on that day. Show one month, a compact month or two months side by side, and hide the drawing or the panel if you like.
+- Dictation: with "Press Return automatically" on, one more tap of the Dictation key after you finish puts the text in without sending it, so you can edit it first. A second tap cancels the dictation. Before, one tap canceled it. If you dictate hands-free, that is a double press and a quick triple press. The floating panel names both while you speak.
+- Dictation: the note that appears the first time you dictate into an app now closes by itself after a few seconds.
+- XHelpers Pro needs a Mac with Apple silicon (M1 or later). On a Mac with an Intel processor it stays at 1.0.53.
+
+New in 1.0.54:
+
 - Dictation: "Press Return automatically" sends Return after your text has gone in, so a message is sent or a command runs without another key. It is off until you turn it on in Dictation's settings.
 - Dictation: while AI review is still working, one tap of the Dictation key puts your text in as it is and presses Return.
 - Shortcuts now work while one of XHelpers Pro's own menus or cards is open: the menu closes and the shortcut acts at once. A capture can include the open menu or card.
@@ -50,7 +56,7 @@ New in 1.0.51:
 - Fixed: XHelpers Pro could quit by itself after many look-ups, when a dictation arrived while one of its dialogs was open, at ⌘Z in the Review panel, and on macOS 27 while the Binary Viewer's window was moved or resized. On macOS 14 it kept a processor core busy all the time.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.54/XHelpersPro-1.0.54-73-macOS.dmg" length="173620105" type="application/octet-stream" sparkle:edSignature="NvncsVzv/MA5oHLWAHsnwHfjUftSFS23Ax/AEDIiQfL95qengf2+NeTYqGFU4QJf/5cT3yRzBSKMy0WHKSlFDg=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.55/XHelpersPro-1.0.55-74-macOS.dmg" length="173670065" type="application/octet-stream" sparkle:edSignature="7VjcBlYU/xpkp/71WSg3J+fxY3ZFTewHP3/izmN+IhQKmkbhRcee3tLbCZPAuU9tMDIFq4dflAHDN7NYWgo8Bg=="/>
         </item>
         <item>
             <title>1.0.53</title>
