@@ -3,6 +3,56 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
+            <title>1.0.54</title>
+            <pubDate>Sun, 27 Dec 2026 00:48:52 -0800</pubDate>
+            <link>https://xintechllc.com/XHelpersPro/</link>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>1.0.54</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:criticalUpdate sparkle:version="70"/>
+            <description sparkle:format="markdown"><![CDATA[
+XHelpers Pro 1.0.54 (73)
+
+- This version needs a Mac with Apple silicon (M1 or later). On a Mac with an Intel processor, XHelpers Pro stays at 1.0.53.
+- Dictation: "Press Return automatically" sends Return after your text has gone in, so a message is sent or a command runs without another key. It is off until you turn it on in Dictation's settings.
+- Dictation: while AI review is still working, one tap of the Dictation key puts your text in as it is and presses Return.
+- Shortcuts now work while one of XHelpers Pro's own menus or cards is open: the menu closes and the shortcut acts at once. A capture can include the open menu or card.
+- A new app icon, and 21 icons to choose from in Settings.
+- Fixed: after a dictation that went in before its AI review was back, the floating panel could stay open for up to half a minute.
+
+New in 1.0.53:
+
+- Dictation: the line that names the key for Return now glows softly for as long as a tap would press it. When that is over and the floating panel is still open, "Return pressed" or "A tap no longer presses Return" stands in its place, so the panel no longer shows an empty gap.
+
+New in 1.0.52:
+
+- Dictation: when one tap of a Dictation key would press Return in the app your text went into, the floating panel now names that key. As the panel closes, the line stays where it is, until you press any other key or click. That is also when the tap stops pressing Return, so it can only send what you have just seen go in. "Show which key presses Return" in Dictation's settings turns the line off.
+- AI Usage: Antigravity's 5-hour usage stands above its weekly usage, as with the other providers.
+
+New in 1.0.51:
+
+- Clipboard History: if you use it, please look through it once and delete what should not be there. After XHelpers Pro had pasted a text for you, the history could record a password it had left out before. That no longer happens, but this update does not delete old entries.
+- Dictation: words arrive in Safari's pages, and several lines go into a terminal without losing your clipboard. In languages other than English, everyday words no longer turn into punctuation. A text that went in shows a short note instead of a panel, and you choose how long the floating panels stay.
+- Audio Recorder: a recording goes on when its microphone is unplugged. Search takes several words and dates, and a corrected name can be changed everywhere at once.
+- Look Up: phrases such as "come up with" are shown with their word, and the meaning that fits the sentence comes first more often.
+- Polish Selection: Replace and Restore work in Notes and in web pages that change by themselves.
+- Xin Atlas: open apps and your own files come first, also those in iCloud Drive and other cloud folders.
+- Text Editor: Changes in This Project (⌃⇧G) shows all that differs from your last commit, suggestions come while you type code, Go to File… (⌥⌘P) opens a file by its name, and Replace in Files shows the new words beside the old.
+- Text Tools: Redact Private Details, formerly Redact Contact Details, now also covers card numbers, bank accounts and ID numbers.
+- Large Text Viewer: compare two logs or texts of any size side by side. Messages lists each kind of message in a log once, with its count.
+- Image Tools: the pictures you are marking come back after a crash, Keep for Later puts an unfinished one aside for seven days, several marks can be moved together, and K marks the pictures of a folder you want to keep.
+- Fixed (privacy): Dictation could send a text for AI review from an app you had set to Off, if you then chose a field in another app.
+- Fixed (privacy): Look Up could show a password from a web page that calls its password field a text box. With AI explanations on it could send it, and with the word library on keep it.
+- Fixed (privacy): Dictation, Polish Selection and Practice Selection could keep and send what a web page shows as dots, if the page does not call the field a password field. In Safari that no longer happens.
+- Fixed (privacy): a picture covered in Image Tools could be copied uncovered from a second window or go uncovered into a batch, and covered words could show again after a turn. Find Private Text missed a number that a cover hid only in part.
+- Fixed in Text Editor and Text Tools: what you typed right after the first save of a new Markdown or code file was lost, one ⌘Z could take back everything since the last click, Space in Compare took a change over into the other text, an empty result could replace your whole text, and after Replace in Files the cursor of an open file stood somewhere else.
+- Fixed: XHelpers Pro could quit by itself after many look-ups, when a dictation arrived while one of its dialogs was open, at ⌘Z in the Review panel, and on macOS 27 while the Binary Viewer's window was moved or resized. On macOS 14 it kept a processor core busy all the time.
+
+]]></description>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.54/XHelpersPro-1.0.54-73-macOS.dmg" length="173620105" type="application/octet-stream" sparkle:edSignature="NvncsVzv/MA5oHLWAHsnwHfjUftSFS23Ax/AEDIiQfL95qengf2+NeTYqGFU4QJf/5cT3yRzBSKMy0WHKSlFDg=="/>
+        </item>
+        <item>
             <title>1.0.53</title>
             <pubDate>Sat, 26 Dec 2026 17:55:42 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
