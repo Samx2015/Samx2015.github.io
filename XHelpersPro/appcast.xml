@@ -3,16 +3,27 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.55</title>
-            <pubDate>Sun, 27 Dec 2026 14:20:19 -0800</pubDate>
+            <title>1.0.56</title>
+            <pubDate>Tue, 29 Dec 2026 00:50:26 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>74</sparkle:version>
-            <sparkle:shortVersionString>1.0.55</sparkle:shortVersionString>
+            <sparkle:version>75</sparkle:version>
+            <sparkle:shortVersionString>1.0.56</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <sparkle:criticalUpdate sparkle:version="70"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.55 (74)
+XHelpers Pro 1.0.56 (75)
+
+- Speaking Coach can read a passage aloud in five new American and British voices. You can practice one word or phrase, replay and compare takes from the current round, and return to the sentences you marked for another try.
+- Speaking Coach can compare what Parakeet and Whisper heard, or use HuPER for a second opinion on individual sounds. The optional models run on your Mac. You can also turn notes into practice exercises and ask AI Coach follow-up questions.
+- In AI Settings, choose defaults for your AI model, writing preferences and explanation language. Your Xin account can sync these settings and your personal glossary across your Macs. You can still choose different settings for individual apps.
+- Dictation now records for up to five minutes by default. If you use automatic Return, hold the shortcut again to insert the first part without sending it and keep dictating.
+- World Calendar opens and switches views faster. Choose a theme and see moon phases and the 24 solar terms.
+- Screen Tools keeps capture and translation controls within reach in narrow windows and at larger text sizes.
+- Look Up improves British and American pronunciation. The Shelf shows recent pictures as soon as it opens.
+- XHelpers Pro requires a Mac with Apple silicon (M1 or later). Intel Macs stay on 1.0.53.
+
+New in 1.0.55:
 
 - World Calendar has a new look: months on a calm paper-like page with a drawing for the season, and a panel that shows the day you choose, with the next holiday and what happened on that day. Show one month, a compact month or two months side by side, and hide the drawing or the panel if you like.
 - Dictation: with "Press Return automatically" on, one more tap of the Dictation key after you finish puts the text in without sending it, so you can edit it first. A second tap cancels the dictation. Before, one tap canceled it. If you dictate hands-free, that is a double press and a quick triple press. The floating panel names both while you speak.
@@ -56,7 +67,7 @@ New in 1.0.51:
 - Fixed: XHelpers Pro could quit by itself after many look-ups, when a dictation arrived while one of its dialogs was open, at ⌘Z in the Review panel, and on macOS 27 while the Binary Viewer's window was moved or resized. On macOS 14 it kept a processor core busy all the time.
 
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.55/XHelpersPro-1.0.55-74-macOS.dmg" length="173670065" type="application/octet-stream" sparkle:edSignature="7VjcBlYU/xpkp/71WSg3J+fxY3ZFTewHP3/izmN+IhQKmkbhRcee3tLbCZPAuU9tMDIFq4dflAHDN7NYWgo8Bg=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.56/XHelpersPro-1.0.56-75-macOS.dmg" length="179213500" type="application/octet-stream" sparkle:edSignature="7QpcJED3HdcKAub4JMzirfA/T3sMeiT6sj1Rle9TzW11b1rLyQU/xHzJqIKy82yfn0cRoGneIJwX7eAVzJ2fDg=="/>
         </item>
         <item>
             <title>1.0.53</title>
