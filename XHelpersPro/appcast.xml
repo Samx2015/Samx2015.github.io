@@ -3,16 +3,29 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.56</title>
-            <pubDate>Tue, 29 Dec 2026 00:50:26 -0800</pubDate>
+            <title>1.0.57</title>
+            <pubDate>Tue, 29 Dec 2026 04:56:52 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>75</sparkle:version>
-            <sparkle:shortVersionString>1.0.56</sparkle:shortVersionString>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>1.0.57</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <sparkle:criticalUpdate sparkle:version="70"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.56 (75)
+XHelpers Pro 1.0.57 (76)
+
+- In Image Tools, the built-in Web and Email presets now remove location information from the copies they make. You can still choose Preserve when sharing an unmarked photo. Your saved presets keep their metadata settings. A picture with a redaction, blur or pixelated cover always leaves without source metadata.
+- Add room for a note, remove a strip from the middle of a screenshot, group marks, add styled text and stamps, measure distances and copy at 1×. Sample a palette and check the contrast between two colours.
+- Select pixels, refine a cutout, make a colour transparent, crop to a shape, heal a blemish or save a look. Compare two pictures side by side, with an overlay or by highlighting changed pixels.
+- Add a text or logo watermark to a copy. In Batch, include subfolders, keep the folder layout, choose names and make several sizes or formats in one run. Retry a failed output without replacing the copies that finished.
+- Save watermark text with a Batch preset and use it again after reopening XHelpers Pro. The text stays on this Mac until you delete the preset. Choose logo files again each time.
+- In Shortcuts on macOS 15 or later, add Make Image Copies. Choose a preset and confirm each original and the destination in XHelpers Pro. Shortcuts receives the number of copies made.
+- When Dictation Review offers Insert only, press Option-Return to insert without sending. Shift-Return adds a new line. Return still inserts and sends.
+- Capture & Explain makes it easier to return to the latest answer. Small pins keep their opacity control, and the Shelf keeps the selected item in view as you move through it with the keyboard.
+- Speaking Coach gives readings more room and improves keyboard navigation in word details and Help.
+- XHelpers Pro requires a Mac with Apple silicon (M1 or later). Intel Macs stay on 1.0.53.
+
+New in 1.0.56:
 
 - Speaking Coach can read a passage aloud in five new American and British voices. You can practice one word or phrase, replay and compare takes from the current round, and return to the sentences you marked for another try.
 - Speaking Coach can compare what Parakeet and Whisper heard, or use HuPER for a second opinion on individual sounds. The optional models run on your Mac. You can also turn notes into practice exercises and ask AI Coach follow-up questions.
@@ -47,27 +60,8 @@ New in 1.0.52:
 - Dictation: when one tap of a Dictation key would press Return in the app your text went into, the floating panel now names that key. As the panel closes, the line stays where it is, until you press any other key or click. That is also when the tap stops pressing Return, so it can only send what you have just seen go in. "Show which key presses Return" in Dictation's settings turns the line off.
 - AI Usage: Antigravity's 5-hour usage stands above its weekly usage, as with the other providers.
 
-New in 1.0.51:
-
-- Clipboard History: if you use it, please look through it once and delete what should not be there. After XHelpers Pro had pasted a text for you, the history could record a password it had left out before. That no longer happens, but this update does not delete old entries.
-- Dictation: words arrive in Safari's pages, and several lines go into a terminal without losing your clipboard. In languages other than English, everyday words no longer turn into punctuation. A text that went in shows a short note instead of a panel, and you choose how long the floating panels stay.
-- Audio Recorder: a recording goes on when its microphone is unplugged. Search takes several words and dates, and a corrected name can be changed everywhere at once.
-- Look Up: phrases such as "come up with" are shown with their word, and the meaning that fits the sentence comes first more often.
-- Polish Selection: Replace and Restore work in Notes and in web pages that change by themselves.
-- Xin Atlas: open apps and your own files come first, also those in iCloud Drive and other cloud folders.
-- Text Editor: Changes in This Project (⌃⇧G) shows all that differs from your last commit, suggestions come while you type code, Go to File… (⌥⌘P) opens a file by its name, and Replace in Files shows the new words beside the old.
-- Text Tools: Redact Private Details, formerly Redact Contact Details, now also covers card numbers, bank accounts and ID numbers.
-- Large Text Viewer: compare two logs or texts of any size side by side. Messages lists each kind of message in a log once, with its count.
-- Image Tools: the pictures you are marking come back after a crash, Keep for Later puts an unfinished one aside for seven days, several marks can be moved together, and K marks the pictures of a folder you want to keep.
-- Fixed (privacy): Dictation could send a text for AI review from an app you had set to Off, if you then chose a field in another app.
-- Fixed (privacy): Look Up could show a password from a web page that calls its password field a text box. With AI explanations on it could send it, and with the word library on keep it.
-- Fixed (privacy): Dictation, Polish Selection and Practice Selection could keep and send what a web page shows as dots, if the page does not call the field a password field. In Safari that no longer happens.
-- Fixed (privacy): a picture covered in Image Tools could be copied uncovered from a second window or go uncovered into a batch, and covered words could show again after a turn. Find Private Text missed a number that a cover hid only in part.
-- Fixed in Text Editor and Text Tools: what you typed right after the first save of a new Markdown or code file was lost, one ⌘Z could take back everything since the last click, Space in Compare took a change over into the other text, an empty result could replace your whole text, and after Replace in Files the cursor of an open file stood somewhere else.
-- Fixed: XHelpers Pro could quit by itself after many look-ups, when a dictation arrived while one of its dialogs was open, at ⌘Z in the Review panel, and on macOS 27 while the Binary Viewer's window was moved or resized. On macOS 14 it kept a processor core busy all the time.
-
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.56/XHelpersPro-1.0.56-75-macOS.dmg" length="179213500" type="application/octet-stream" sparkle:edSignature="7QpcJED3HdcKAub4JMzirfA/T3sMeiT6sj1Rle9TzW11b1rLyQU/xHzJqIKy82yfn0cRoGneIJwX7eAVzJ2fDg=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.57/XHelpersPro-1.0.57-76-macOS.dmg" length="181233096" type="application/octet-stream" sparkle:edSignature="x/Vbh4Jt1iCUq3IGktMok+CYSoOckZ8e1laOyvL+Gxu0WB8O4H1tG3dFEomaxVf9GYWli9mONmYbCWCljqfiAQ=="/>
         </item>
         <item>
             <title>1.0.53</title>
