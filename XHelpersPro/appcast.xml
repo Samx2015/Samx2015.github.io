@@ -3,16 +3,26 @@
     <channel>
         <title>XHelpers Pro</title>
         <item>
-            <title>1.0.58</title>
-            <pubDate>Tue, 29 Dec 2026 22:37:18 -0800</pubDate>
+            <title>1.0.59</title>
+            <pubDate>Wed, 30 Dec 2026 22:19:20 -0800</pubDate>
             <link>https://xintechllc.com/XHelpersPro/</link>
-            <sparkle:version>77</sparkle:version>
-            <sparkle:shortVersionString>1.0.58</sparkle:shortVersionString>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <sparkle:criticalUpdate sparkle:version="70"/>
             <description sparkle:format="markdown"><![CDATA[
-XHelpers Pro 1.0.58 (77)
+XHelpers Pro 1.0.59 (78)
+
+- Speaking Coach expands live practice word checks with best-effort coverage for UK spellings, numbers, abbreviations, hyphenated words, and estimated pronunciations, with clear provenance labels, calibrated-first critique ordering, and independent sound scoring.
+- Shelf Sync now syncs across your Macs near-instantly using live change notifications, uploading newest items first while protecting local on-disk edits.
+- Text recognition and subject extraction now run in an isolated, automatically recyclable Vision worker so Look Up (⌃⌘D), Screen Tools, and Image Tools recover automatically if macOS evicts system ML caches instead of stopping until app restart.
+- Audio Recorder adds Select mode with checkboxes, Shift-click range selection, and batch actions to delete, export audio copies or transcripts, move unsaved takes to your folder, generate transcripts, reveal in Finder, or open in Play Audio.
+- Dictation no longer holds text over unrelated background list or title changes while you speak, and with "Insert at the current cursor" enabled, delivers finished text to the field where your cursor is by then.
+- Text Editor preview search now searches as you type, highlights all matches, and shows inline occurrence counts with Previous/Next buttons. World Calendar leaves Command-` window cycling to macOS, user-requested windows come forward reliably past macOS activation refusals, and status menu controls and section headers align cleanly.
+- XHelpers Pro requires a Mac with Apple silicon (M1 or later). Intel Macs stay on 1.0.53.
+
+New in 1.0.58:
 
 - Speaking Coach adds long recording review: start with your top priorities, jump directly to supporting moments anywhere in a talk, and explore remaining evidence by problem or timeline. Analysis is resumable, keeps corrections and omissions, and lets you isolate one speaker across playback, advice, and practice. Optional AI advice requires separate approval with exact previews and cost caps; drills stay private and progress stays local and opt-in.
 - In Finder, right-click Markdown or HTML files and choose Convert to PDF to create sibling PDFs for up to 50 files at once without overwriting existing files.
@@ -60,12 +70,8 @@ New in 1.0.54:
 - A new app icon, and 21 icons to choose from in Settings.
 - Fixed: after a dictation that went in before its AI review was back, the floating panel could stay open for up to half a minute.
 
-New in 1.0.53:
-
-- Dictation: the line that names the key for Return now glows softly for as long as a tap would press it. When that is over and the floating panel is still open, "Return pressed" or "A tap no longer presses Return" stands in its place, so the panel no longer shows an empty gap.
-
 ]]></description>
-            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.58/XHelpersPro-1.0.58-77-macOS.dmg" length="183668278" type="application/octet-stream" sparkle:edSignature="bZjqZQ6Ii0SD3yzSdfpR378hMN+1yzbKnfHokYcqxuNqvg0M6mFnJSyT649o2Gcep+t5qFl7H0tJWIKXxT7ICA=="/>
+            <enclosure url="https://github.com/Samx2015/Samx2015.github.io/releases/download/v1.0.59/XHelpersPro-1.0.59-78-macOS.dmg" length="186984986" type="application/octet-stream" sparkle:edSignature="DnDTstKnHxZO3rIPAugMufIXGDRd4x9PNQ13WQ+pYJYH7lyHLj7vN2nq/2q6R1DRJ2utWUfzcyWYBtS772EuDg=="/>
         </item>
         <item>
             <title>1.0.53</title>
